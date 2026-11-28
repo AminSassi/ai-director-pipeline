@@ -226,3 +226,5 @@ Professional location reference sheet, full-frame photographs, no borders, no ma
     1. Real-world surnames in prompt text (e.g., 'Barry Wolf'). Always use @TAG + anonymous title ('senior managing partner', 'executive chair') in both Start Frames and Video Prompts.
     2. High-risk legal/judicial event tokens: 'federal courthouse', 'courtroom double doors', 'forensic investigators', 'government restructuring officials'.
     3. Replacement playbook: Use neutral high-prestige corporate/architectural terms: 'monumental neoclassical financial facade', 'grand oak doors', 'senior legal counsel', 'corporate restructuring team', 'advisory war room'.
+
+- [2026-11-28] INSIGHT: SUNO MUSIC PROMPT DARK TONE ENFORCEMENT. Never use soft/warm adjectives ("warm low cello", "soft analog") or generic "piano/cello" without explicit dark minor-key, industrial, and true-crime tags—Suno interprets "warm/soft" as upbeat, happy, or quirky. Always use the exact verified Insolvent/True-Crime structure (`dark ambient, industrial metal, experimental rock, orchestral, true crime, heist, corruption, cold precision, deep bass drones, uneven string stabs, explosive metallic percussion`).
