@@ -234,3 +234,9 @@ Professional location reference sheet, full-frame photographs, no borders, no ma
   * Routing between **Motion Graphics (`THREE.JS / AE`)** and **AI Cinematic (`Grok 15s`)** must ALWAYS be assigned at the **WHOLE 15-SECOND CHUNK LEVEL (`00:00-00:15`, `00:15-00:30`, `00:30-00:45`, etc.)**:
     - Every **Motion Graphics Chunk** = **Full 15.0 seconds**.
     - Every **AI Cinematic Gap** = **Full 15.0 seconds** (or an exact multiple of 15s: 15s, 30s, 45s = 1, 2, or 3 full 15-second AI chunks).
+
+- [2026-11-29] CRITICAL DIRECTOR RULE — ZERO UNVERIFIED IMAGE SCRAPING (100% ASSET IDENTITY VERIFICATION):
+  * NEVER blindly download images from unverified search engine HTML scrapes (like anonymous Bing/DDG image search), which return poisoned fallback images (e.g. movie posters) when rate-limited or blocked. Using the wrong person or wrong asset in a documentary is dangerous and unacceptable.
+  * When downloading reference photos or assets for a project folder:
+    1. Only pull from **verified Wikipedia `pageimages` API**, **Wikimedia Commons with strict filename/title validation**, or **extract HD frames directly via `ffmpeg` from verified documentary/news/interview video files**.
+    2. ALWAYS inspect and verify the actual filenames/subjects after downloading before telling the director the folder is ready.
