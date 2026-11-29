@@ -228,3 +228,9 @@ Professional location reference sheet, full-frame photographs, no borders, no ma
     3. Replacement playbook: Use neutral high-prestige corporate/architectural terms: 'monumental neoclassical financial facade', 'grand oak doors', 'senior legal counsel', 'corporate restructuring team', 'advisory war room'.
 
 - [2026-11-28] INSIGHT: SUNO MUSIC PROMPT DARK TONE ENFORCEMENT. Never use soft/warm adjectives ("warm low cello", "soft analog") or generic "piano/cello" without explicit dark minor-key, industrial, and true-crime tags—Suno interprets "warm/soft" as upbeat, happy, or quirky. Always use the exact verified Insolvent/True-Crime structure (`dark ambient, industrial metal, experimental rock, orchestral, true crime, heist, corruption, cold precision, deep bass drones, uneven string stabs, explosive metallic percussion`).
+
+- [2026-11-29] CRITICAL DIRECTOR RULE — FULL 15-SECOND CHUNK ROUTING (ZERO SUB-CHUNK SPLITTING BETWEEN MOTION GRAPHICS & AI CINEMATIC):
+  * NEVER split a 15-second chunk in half (e.g., 5s Motion Graphics + 10s AI Cinematic). Doing so leaves irregular 6s, 8s, or 10s gaps on the Premiere Pro timeline where a full 15-second AI video clip cannot fit cleanly!
+  * Routing between **Motion Graphics (`THREE.JS / AE`)** and **AI Cinematic (`Grok 15s`)** must ALWAYS be assigned at the **WHOLE 15-SECOND CHUNK LEVEL (`00:00-00:15`, `00:15-00:30`, `00:30-00:45`, etc.)**:
+    - Every **Motion Graphics Chunk** = **Full 15.0 seconds**.
+    - Every **AI Cinematic Gap** = **Full 15.0 seconds** (or an exact multiple of 15s: 15s, 30s, 45s = 1, 2, or 3 full 15-second AI chunks).
