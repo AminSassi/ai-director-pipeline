@@ -248,3 +248,14 @@ Professional location reference sheet, full-frame photographs, no borders, no ma
        - Chunk 08 (no tag), Chunk 10 (`@MIAMI_ARENA` only), and Chunk 11 (1 out of 2 variations) passed, while Chunk 04 & Chunk 06 (`@SBF` tag) were 100% blocked!
     3. **The Permanent Fix for Famous People in Google Flow:**
        - **Never name a tag after a real famous person (`@SBF`, `@TOM_BRADY`, `@LARRY_DAVID`, `@CZ`, `@ELLISON`, `@JOHN_RAY`).** If locking a reference image in Google Flow UI, name the ingredient a neutral role code (`@FOUNDER`, `@COMEDIAN`, `@ATHLETE`, `@TRADER`, `@EXEC`, `@AUDITOR`) OR generate the Start Frame **without the famous-person tag** using a rich physical description / moderation-safe framing (Rule #44: OTS, three-quarter profile, backlit silhouette, or physical trait likeness description) so Google Flow's Prominent People text/face filter never triggers!
+
+- [2026-12-10] CRITICAL DIRECTOR PLAYBOOK — DB COOPER BENCHMARK (~70% DOC MOTION GRAPHICS / ~30% AI CINEMATIC + DEEP PRE-PRODUCTION ASSET HARVEST):
+  1. **Deep Verified Internet Harvest Into Desktop Story Folder BEFORE Starting (`C:\Users\ma267\Desktop\<StoryName>`):**
+     * Before generating motion graphics or AI prompts, gather a comprehensive, 100% identity-verified archive inside `Desktop\<StoryName>` (`00_project_files`, `01_characters`, `02_locations`, `03_documents_and_exhibits`, `04_videos_broll`, `05_doc_edit_style_references`), including real historical dossiers, verbatim quotes/posts/chat logs, Wikimedia/court exhibits, `yt-dlp` YouTube news/documentary/interview MP4s, and `ffmpeg`-verified HD character frames.
+  2. **The ~70% Doc Motion Graphics / ~30% AI Cinematic Whole-15s Split:**
+     * Route **~70% of whole 15-second chunks** to **Documentary Motion Graphics (`After Effects + Three.js 2.5D/3D`)** anchored to the 4 `Doc Edit Styles` pillars (`C:\Users\ma267\Downloads\Doc Edit Styles\Doc Edit Styles`):
+       - *Tactile Archival Paper-Collage & B&W Halftone Cutouts* (warm paper grain, contact drop-shadows, cursor drag boxes, brush-marker highlights on real quotes/posts/documents, crimson-accented data charts)
+       - *3D Detective Corkboard & Red-String Camera* (overhead tungsten desk-lamp spotlight panning across Polaroids, clippings, maps, pushpins, and red yarn strings)
+       - *Vox Color-Block Split-Screens & Callout Tags* (2.5D parallax timelines, duotone split panels, crisp yellow/red pointer labels)
+       - *Macro Currency / Evidence Match-Cut Montages*
+     * Reserve the remaining **~30% of whole 15-second chunks** exclusively for the highest-impact **35mm Fincher AI Cinematic physical drama scenes** (`Nano Banana 2 + Grok 15s`), keeping 100% whole-15s boundaries so every Premiere Pro gap is an exact multiple of 15.0 seconds.
