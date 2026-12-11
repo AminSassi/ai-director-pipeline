@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 — Real-Footage TV Break Rule (SilkRoad)
+
+### Added
+- **Rule #48 (`knowledge/critical-rules.md`):** real footage in every video, played inside a 3D TV. Never cut the narrator mid-sentence. Never cut footage mid-speech. Never split an MG or AI chunk around footage. No dead air at the TV power-on and power-off. Music pauses for footage and continues after it. One main sequence.
+- **Learnings (2026-12-11):** lessons from the SilkRoad correction round.
+- **SilkRoad artifacts (`output/`):** the Suno prompt, the routing, the pre-production notes, and the final footage-break plan with AI slot positions.
+
 ## v2.0.0 — 2026-10-17 (Forensic Anti-Slop & Cinematography Upgrade)
 
 ### Added

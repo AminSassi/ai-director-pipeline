@@ -33,6 +33,13 @@ Accumulated corrections and discoveries from live production sessions. Updated a
   2. ESCAPE THE 4-WALLS TRAP: Never trap multiple chunks in generic offices, boardrooms, or analyst bullpens leaning over papers and screens. Expand the visual canvas to the external physical reality of the story: neon-drenched financial avenues, subterranean telecommunications vaults, monumental neoclassical central bank facades, cold storage blast vaults, crowded transit terminals, and geopolitical corridors.
   3. STRICT BAN ON FINE MOTOR MECHANICS: Remember Rule #40 — NEVER prompt fine finger/tool mechanics (typing on keyboards, writing with pens/highlighters, pressing rubber stamps, holding magnifying loupes). Keep documents and displays already static, and use bold gross-motor actions (walking stairs, boarding trains, turning from windows, closing doors).
 
+- [2026-12-11] SILKROAD (Verion) — REAL-FOOTAGE + 3D MG CORRECTION ROUND, LESSONS:
+  1. Real footage is now a standing part of every video (Rule #48). The director rejected footage "appearing in front of" the TV: the camera must push INTO a recessed screen until the footage fills the frame.
+  2. The director rejected three placement errors: the narrator cut mid-sentence; MG scenes split in half around a footage break; and footage ending while someone was still talking. All three are now enforced by script: word-level SRT gaps, chunk-boundary asserts, and a faster-whisper re-transcription of every cut clip.
+  3. The director called "basic boxes", plain cards and floating labels in 3D MG "so basic". Use detailed working props (escrow machine with a bolt, parcel with flaps, locker wall, case book with a hidden badge, puppets, theatre stage, chain-reaction finale). Objects never vanish or pop; they move somewhere visible.
+  4. When placing a video file's audio on an audio track in Premiere (`overwriteClip`), its picture also lands on V2 and covers the TV scene. Always clear V2.
+  5. Dead air at the TV power-off (1–2 s) felt bad. Fill it with source pre-roll and post-roll audio, TV sounds and matched loudness.
+
 
 ### CHARACTER REFERENCE SHEET TEMPLATE
 ```

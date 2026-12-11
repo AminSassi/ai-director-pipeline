@@ -27,6 +27,7 @@ Before printing any batch of 6 chunks, you MUST print this exact verification ma
 
 ### A. Anti-Monotony & Creative Staging Checks
 - [ ] **Instant Script-to-Screen Action Sync (Rule #47):** Is what is spoken on VO instantly understood and seen in the video? Are characters placed in dynamic action events (walkouts, negotiations, trade halts, confrontations, revelations) rather than passively sitting or staring?
+- [ ] **Real-Footage Breaks (Rule #48):** Does every part have real-footage TV breaks? Does each break sit between two whole chunks, right after the narrator finishes the sentence the footage pays off? Does every footage clip start and end on a full sentence? Are the TV power-on and power-off free of dead air, with music paused for the footage and continuing after it?
 - [ ] **Zero Aimless Camera Wandering & Scenic Wallpaper (Rule #46):** Are there ZERO cameras wandering down streets, drifting in empty libraries, or gazing at books, binders, lamps, or stationary objects? Every frame must show active human narrative purpose.
 - [ ] **`SHOT 1` Slow Push-In Cap:** Is `"slow push in"` used in `SHOT 1` **at most ONCE** across all 6 chunks in this batch? (If 2+ chunks use `slow push in` in `SHOT 1`, STOP and rewrite using lateral tracking, crane rise, dolly out, overhead 90° drift, or foreground-occluded glide).
 - [ ] **Opening Archetype Diversity:** Does every chunk in the batch open with a distinct framing archetype from `camera/angles.md`? Zero consecutive `Cinematic medium shot` openings.

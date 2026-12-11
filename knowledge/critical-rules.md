@@ -276,3 +276,19 @@ Every Start Frame AND every individual Video Shot (`SHOT 1` through `SHOT 4/6`) 
   - Never write prompts that merely "sound cinematic" while ignoring the specific narrative beat of that chunk.
   - Audit every single prompt against the exact words of the narration before presenting it.
 
+---
+
+### Rule #48 — Real-Footage TV Breaks in EVERY Video (Standing Director Mandate, 2026-12-11)
+- **ALWAYS use real footage.** Every documentary gets real news, interview or event clips, played **inside a 3D TV** in the motion-graphics set. Breaks go in **every part** of the video, not only the last. The camera pushes into the TV until the footage fills the frame, then pulls back when it ends. Never paste footage in front of the TV.
+- **48a — Never cut the narrator mid-sentence.** A break begins only after the narrator **finishes the sentence that sets up the footage** ("…guilty on all seven counts." → the verdict coverage; "…there is no parole." → CBS on the life sentence). Check every cut by script against the word-level SRT, never by ear.
+- **48b — Never cut the footage while someone in it is talking.** Each footage window starts on the first word of a sentence and ends after the last word of one, joins inside a multi-part clip included. Transcribe the source with faster-whisper before cutting, then transcribe the result again to confirm.
+- **48c — Never split a chunk.** Never stop an MG scene or an AI cinematic shot halfway, play footage, then continue the same shot. Breaks sit **only between two whole 15 s chunks** (this extends the whole-chunk routing rule). If the sentence ends up to about 1.2 s after the boundary, the narrator finishes over the TV's dark lead-in, and the next chunk starts whole and in sync.
+- **48d — Zero dead air at the TV power-on and power-off.**
+  - Pre-roll and post-roll from the source's own audio: fade in under the power-on, fade out under the power-off and pull-back, until the narrator is back. Use crowd applause from the same source if the speaker pauses.
+  - TV sounds: a knob click, a CRT power-on static burst, and a power-off zip and click.
+  - Footage loudness is matched to just under the narrator (-21 LUFS).
+  - Measure the mix: no quiet run over about 0.5 s around any break.
+- **48e — Background music steps aside for the footage.** Music follows the narrator's segments. It pauses for each footage break and continues afterwards from where it stopped, moved forward and never restarted.
+- **48f — One main sequence.** Rebuild the whole film on one sequence. Rename backups "OLD … (do not use)" and open the new cut, so the director never reviews the wrong version.
+- Implementation (code, scripts and TV scene): `after-effects-motion-workflows` repo, doc 28, and `projects/silkroad-threejs-documentary/` (`cut_footage.sh`, `make_footage_beds.py`, `gen_main_plan.py`, `scripts/rebuild_main.jsx`).
+
