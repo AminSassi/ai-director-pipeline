@@ -41,6 +41,7 @@ Accumulated corrections and discoveries from live production sessions. Updated a
   5. Dead air at the TV power-off (1–2 s) felt bad. Fill it with source pre-roll and post-roll audio, TV sounds and matched loudness.
   6. Never overwrite a render that is already in the Premiere project under the same file name. Premiere caches frame indexes by path, so a re-render with a different length throws "Frame substitution recursion attempt aborting". Give every re-render a new name (`_v2`, `_v3`) and place the new file.
   7. A timeline rebuild must NEVER clear tracks it doesn't own. A full wipe deleted the director's background music. Only clear the tracks the plan fills, and work the director's music into the plan (it pauses for the footage and continues after it, Rule #48e).
+  8. The word-level SRT timings drifted up to about 1 s from the real VO audio, so three footage cuts landed mid-word. The director heard it immediately ("the narrator was talking and you cut to TV"). Cut points now come from the real audio: an energy silence map plus faster-whisper on the VO around each cut. The cut goes in the middle of the measured silence after the sentence's full stop.
 
 
 ### CHARACTER REFERENCE SHEET TEMPLATE
