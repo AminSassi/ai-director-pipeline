@@ -39,6 +39,7 @@ Accumulated corrections and discoveries from live production sessions. Updated a
   3. The director called "basic boxes", plain cards and floating labels in 3D MG "so basic". Use detailed working props (escrow machine with a bolt, parcel with flaps, locker wall, case book with a hidden badge, puppets, theatre stage, chain-reaction finale). Objects never vanish or pop; they move somewhere visible.
   4. When placing a video file's audio on an audio track in Premiere (`overwriteClip`), its picture also lands on V2 and covers the TV scene. Always clear V2.
   5. Dead air at the TV power-off (1–2 s) felt bad. Fill it with source pre-roll and post-roll audio, TV sounds and matched loudness.
+  6. Never overwrite a render that is already in the Premiere project under the same file name. Premiere caches frame indexes by path, so a re-render with a different length throws "Frame substitution recursion attempt aborting". Give every re-render a new name (`_v2`, `_v3`) and place the new file.
 
 
 ### CHARACTER REFERENCE SHEET TEMPLATE
