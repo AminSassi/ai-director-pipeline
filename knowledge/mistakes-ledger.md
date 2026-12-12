@@ -95,3 +95,10 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Audit stills **with the captions on**: the lower third (y > 0.8 of the frame) is caption territory. No label or key action goes there, and nothing gets cut by the frame edge.
 → Hero props must read in size: a gavel, key or keycard fills at least 1/6 of the frame at its moment, and is held up or moving, never lying flat.
 → This applies to OLD scenes too: when re-auditing a video, re-check every chunk with this test, not only the ones just rebuilt.
+
+## H · Export and delivery
+
+**M-022 · 2026-12-12 · SilkRoad Long export (self-caught).** The first full export (`exportAsMediaDirect`) gave a file with the right duration, but its video stopped decoding at about 87 s ("Invalid NAL unit size"). The Media Encoder retry died at 3:07 with "Bad allocation while creating disk aligned video frame". The real cause: drive C: had 0 MB free (Premiere 13 GB RAM plus 19 GB of render copies on C:).
+→ Before any long export, check free disk space on the target AND the temp drive (`df -h`). Export to D:, not to the Desktop on C:.
+→ For a 20+ min sequence, export in 3-minute ENCODE_IN_TO_OUT segments, check that each frame count is exactly 5400, then join them with ffmpeg: video by stream copy, audio through the concat filter re-encoded to AAC 320k (no clicks at the joins).
+→ A correct duration in ffprobe proves NOTHING. Count the packets (`-count_packets`) and do a full `-f null` decode. Both must be clean before calling a file delivered.
