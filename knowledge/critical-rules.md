@@ -292,3 +292,8 @@ Every Start Frame AND every individual Video Shot (`SHOT 1` through `SHOT 4/6`) 
 - **48f — One main sequence.** Rebuild the whole film on one sequence. Rename backups "OLD … (do not use)" and open the new cut, so the director never reviews the wrong version.
 - Implementation (code, scripts and TV scene): `after-effects-motion-workflows` repo, doc 28, and `projects/silkroad-threejs-documentary/` (`cut_footage.sh`, `make_footage_beds.py`, `gen_main_plan.py`, `scripts/rebuild_main.jsx`).
 
+
+### Rule #49 — Learn From Every Correction: the Mistakes Ledger (Standing Owner Mandate, 2026-12-12)
+- `knowledge/mistakes-ledger.md` is read **FIRST** on every load, before any other file. Every entry is a mistake the owner already had to correct once. Repeating one is the worst failure.
+- **Every time the owner corrects something** (in any project or conversation), add a new `M-NNN` entry IN THE SAME SESSION: what went wrong → the rule from now on → how to check it. Commit and push without being asked. The owner must never have to repeat a correction.
+- Before saying "done", check the work against the ledger entries that apply (audio → section A, footage → B, MG → C, Premiere → D, finishing → E, prompts and repos → F).

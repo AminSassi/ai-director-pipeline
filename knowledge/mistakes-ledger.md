@@ -1,0 +1,89 @@
+# MISTAKES LEDGER: read this FIRST, every session
+
+Each entry is a mistake the agent made that the owner had to correct. **Never repeat one.**
+The standing rule is #49 in `critical-rules.md`: whenever the owner corrects something, add an entry here IN THE SAME SESSION and push it, without being asked.
+
+Format: **M-NNN · date · project.** What went wrong → the rule from now on → how to check it.
+
+---
+
+## A · Audio and voice-over
+
+**M-001 · 2026-12-12 · SilkRoad.** Moving the narrator from A1 to A5 left a stray source out-point (5:45) on the VO project item. Every piece after 9:36 played the wrong, repeated words. I reported "done" without listening, and the owner found it twice ("captions not synced", then "you repeated a VO").
+→ After ANY move, copy, rebuild or shift of the narrator, clear the project item's in/out points (`clearInPoint/clearOutPoint`). Then **export the narrator track and transcribe the whole thing** against the script: 0 mismatches and 0 repeated 6-word runs, before saying it is done.
+→ Answer honestly when asked "did you delete anything?". Say "copies placed, originals removed; Ctrl+Z restores", not "just moved".
+
+**M-002 · 2026-12-11 · SilkRoad.** Footage joins (N2, F1, F2) clipped words, and narrator cuts landed mid-word because I trusted the SRT.
+→ Cut only in measured word gaps (faster-whisper word times plus a 10 ms RMS minimum). Re-transcribe the result to confirm (Rule #48a/b).
+
+**M-003 · 2026-12-11 · SilkRoad.** I told the owner the SRT drift was about 1 s, but I hadn't measured it (the median was −0.02 s).
+→ Never state a number I haven't measured. Measure first, then report.
+
+**M-004 · SilkRoad.** I put AI clip audio and music levels where the owner had to fix them by hand (AI clip voice → −25 dB).
+→ The defaults for the user's AI clip audio: −25 dB on its own track. Music sits under the VO (around −18 dB) and pauses for footage.
+
+## B · Real footage (TV breaks)
+
+**M-005 · 2026-12-12 · SilkRoad.** N1 looked small because the source was 640×480 with the film letterboxed inside, and I placed it uncropped.
+→ Run `cropdetect` on EVERY footage source and crop off the black bars, so the footage fills the TV screen and the full frame.
+
+**M-006 · 2026-12-12 · SilkRoad.** N2 ran 40 s. The owner said "end it here, no need to make it that long".
+→ Keep each break short: end the footage on the payoff line or card (often 15–25 s). Don't play the whole report.
+
+## C · Motion-graphics scenes
+
+**M-007 · 2026-12-12 · SilkRoad.** The owner called chunks 9, 14 and 22 "so bad, bad concept to watch": they were flat cards, labels and abstract props.
+→ Every beat of the VO is a **physical working prop doing the action** (a shutter slams, coins drop through a trapdoor, a split-flap board flips the name, a keycard turns the LED green), filmed by a moving camera. No standalone text cards.
+→ Before rendering, render a **stills contact sheet** (`sheet.sh`) and audit it for these, all found on SilkRoad:
+  - objects floating above the desk (the coin);
+  - props passing through each other (mask through the nameplate, mask straps through the lid);
+  - old floor labels piling up under new ones (lift the old label when the next one drops);
+  - unreadable cards washed out by the light;
+  - a prop that reads as a blob (the flat red mask → stand it up, bigger).
+
+**M-008 · FTX / Insolvent (earlier).** Rejected: slam words, stamps, cracks, phones, calendars, plinth rows, labelled boxes, flat infographics, repetitive layouts.
+→ Use 3D camera moves, orbit cameras, match cuts and physical metaphors (see the motion-workflows repo, doc 25, and Rule #38).
+
+## D · Premiere timeline safety
+
+**M-009 · 2026-12-12 · SilkRoad.** A full MAIN rebuild clears every plan-owned track, and V1 now holds the owner's 22 AI clips.
+→ Once the owner has put their own clips on a track, **never run a full rebuild**. Patch in place: swap the clip at the same start, shift later clips on ALL tracks (moving left in ascending start order, moving right in descending order), and make a backup sequence first. Then compare every clip with the plan.
+
+**M-010 · SilkRoad.** Premiere caches media by path, so a re-render saved under the same name kept showing the old frames.
+→ Every re-render gets a new versioned filename (`_v2`, `_v3`, …).
+
+**M-011 · SilkRoad.** After timing shifts, a caption sat over footage.
+→ After ANY shift, re-map the captions by the same shift and check: 0 captions over footage (apart from the TV lead-in) and 0 overlaps.
+
+**M-012 · 2026-12-11/12.** "Premiere not connected": two Claude sessions each start the bridge, and the other one held port 8097.
+→ Check who owns port 8097. Stop the other session's `server.js` only when the owner asks. Mine is the one under my own claude.exe parent chain.
+
+**M-013 · 2026-12-12.** Shifting 1000+ clips outlasts the bridge timeout.
+→ A timeout does not mean it failed. Re-query until the clip counts settle. Never re-run the move blindly, or it will be applied twice.
+
+## E · Finishing and branding
+
+**M-014 · 2026-12-12 · SilkRoad.** I didn't apply the disclaimer, logo and subscribe until the owner asked ("as we usually do").
+→ Apply the channel finishing pass at the end of EVERY video, unasked: the 3.2 s disclaimer with everything shifted, the logo top-right at 17 % opacity, and the keyed subscribe animation on each VO "subscribe" line.
+  - Check the publish pack for the channel (SilkRoad = VERION).
+  - Method and asset table: motion-workflows `docs/29-channel-finishing-pass.md`.
+
+**M-015 · 2026-12-12.** Ultra Key added through the scripting API did not key (the default key colour was wrong).
+→ Set Key Color to the sampled green (RGB 10,254,0 for Verion and Insolvent), then check with a frame export.
+
+## F · Prompts and repos
+
+**M-016 · SilkRoad.** Real names nearly went into the Flow and Grok prompts.
+→ Never put real names in image or video prompts. Use role tags (@FOUNDER, @SITE_ADMIN …).
+
+**M-017 · 2026-12-11.** I pushed the SilkRoad director work only to after-effects-motion-workflows. The owner was upset: director rules belong in THIS repo.
+→ Director rules, mistakes and episode artifacts go here. Code and how-tos go in motion-workflows. Link the two.
+
+**M-018 · YouTube metadata (earlier).** `<` and `>` in titles and descriptions break uploads.
+→ Never use chevrons in metadata; use → instead. `grep [<>]` must return 0. Ship 2 thumbnail prompts with every metadata file.
+
+**M-019 · general (earlier).** The edit had boring silences and dead air.
+→ Tighten VO pauses before staging, and cut dead air from finished renders.
+
+**M-020 · general (earlier).** I placed files in Premiere before QA-ing the encoded file.
+→ Do a full QA of the encoded file (frame count, a contact sheet, audio) before anything goes on the timeline.

@@ -20,7 +20,8 @@ ai-director-pipeline/
 ├── DESIGN.md                        # Repository philosophy & invariants
 ├── CHANGELOG.md                     # Version history
 ├── knowledge/
-│   ├── critical-rules.md            # Rules #1–#44 from live production
+│   ├── mistakes-ledger.md           # READ FIRST: every owner correction (Rule #49)
+│   ├── critical-rules.md            # Rules #1–#49 from live production
 │   ├── additional-rules.md          # 3-plane depth, transitions, and batch gates
 │   ├── learnings.md                 # Harmonized production insights
 │   ├── session-postmortems.md       # Forensic post-mortems (#001–#004)
