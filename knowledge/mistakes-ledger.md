@@ -108,3 +108,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Audit the WHOLE Short on a contact sheet (one frame every 4 s) before saying it's ready, not 4 spot frames.
 → Caption groups never cross a sentence end.
 → ffmpeg `scale=-2` can leave a sample aspect like 5120:5121; Premiere then reads the clip at 0.56 PAR and squeezes it. Add `setsar=1` to the filter chain, or set the clip's interpretation to PAR 1.0 before exporting.
+
+**M-024 · 2026-12-12 · SilkRoad chunks 9 / 14 / 22 (owner: "BRO WHAT THE HELL IS THIS… the chunks I told you to correct, you didn't correct").** My "rebuilds" swapped one basic idea for another basic idea built from primitives: the Tor onion was two smooth orange half-spheres around a floating laptop. Chunk 14 used a black capsule as a money bag. Chunk 22 was a plain glass box of coins. I never ran the M-021 1-second test on my OWN rebuilds, then rendered the full video to the Desktop and called it ready. The owner found it while preparing to upload.
+→ A rebuild counts only if a stranger names the object instantly. Primitives (spheres, capsules, plain boxes) are not props. Model the real object's detail (onion = layered skins, root tuft, papery peel, cut rings), or use a real asset / real footage.
+→ Never deliver a final render the owner hasn't reviewed in Premiere. Workflow: fix → put on MAIN → owner watches in Premiere → owner says render → render.
+→ Before saying "done", re-audit every chunk the owner flagged, from the CURRENT timeline, at 1.5 s intervals.
