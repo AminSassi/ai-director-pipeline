@@ -102,3 +102,9 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Before any long export, check free disk space on the target AND the temp drive (`df -h`). Export to D:, not to the Desktop on C:.
 → For a 20+ min sequence, export in 3-minute ENCODE_IN_TO_OUT segments, check that each frame count is exactly 5400, then join them with ffmpeg: video by stream copy, audio through the concat filter re-encoded to AAC 320k (no clicks at the joins).
 → A correct duration in ffprobe proves NOTHING. Count the packets (`-count_packets`) and do a full `-f null` decode. Both must be clean before calling a file delivered.
+
+**M-023 · 2026-12-12 · SilkRoad Short (owner asked "are both good to go?").** I called the 9:16 Short ready, but a plain centre crop cut the labels off every motion-graphics shot ("ENCRYPTE…", "…ARED DER-YEGHIAYAN"). One caption group also ran across a sentence end ("CALLED BELLO IT").
+→ For 9:16 cuts of a 16:9 video, map every span first: **live-action clips = full-screen crop; motion graphics / text = the whole 16:9 frame centred over a blurred, darkened copy of itself.** Captions sit in the blur band below the frame.
+→ Audit the WHOLE Short on a contact sheet (one frame every 4 s) before saying it's ready, not 4 spot frames.
+→ Caption groups never cross a sentence end.
+→ ffmpeg `scale=-2` can leave a sample aspect like 5120:5121; Premiere then reads the clip at 0.56 PAR and squeezes it. Add `setsar=1` to the filter chain, or set the clip's interpretation to PAR 1.0 before exporting.
