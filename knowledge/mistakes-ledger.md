@@ -113,3 +113,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → A rebuild counts only if a stranger names the object instantly. Primitives (spheres, capsules, plain boxes) are not props. Model the real object's detail (onion = layered skins, root tuft, papery peel, cut rings), or use a real asset / real footage.
 → Never deliver a final render the owner hasn't reviewed in Premiere. Workflow: fix → put on MAIN → owner watches in Premiere → owner says render → render.
 → Before saying "done", re-audit every chunk the owner flagged, from the CURRENT timeline, at 1.5 s intervals.
+
+**M-025 · 2026-12-12 · SilkRoad finishing pass (owner: "I WANT THE BG MUSIC TO START from the disclaimer always").** When I added the 3.2 s disclaimer I shifted EVERY track +3.2 s, the music included, so the disclaimer played in silence.
+→ Finishing pass: the disclaimer goes at 0, the VO / picture / SFX shift +3.2 s, but the **background music starts at 0:00 under the disclaimer**. Slide the first music clip back to 0 with in-point 0, keep its END where it was, and leave every later music segment untouched (sync to the VO and the footage breaks stays intact).
+→ Check: export 0–8 s and confirm music under 0–3.2 s.
