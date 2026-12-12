@@ -87,3 +87,11 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 
 **M-020 · general (earlier).** I placed files in Premiere before QA-ing the encoded file.
 → Do a full QA of the encoded file (frame count, a contact sheet, audio) before anything goes on the timeline.
+
+## G · Audit method
+
+**M-021 · 2026-12-12 · SilkRoad chunk 59.** The "US government auctioned the Bitcoin" beat shipped as a brown box with a sticker. The gavel was a tiny flat stick, coins lay loose on the floor, there were no bidders, and the label was cut off under the caption. The owner asked "wtf is that and how did it pass your audit". It passed because my audit only checked "frame count OK, prop rendered, text readable", never whether the shot SAYS the VO line.
+→ **The 1-second test, on every beat:** look at the still with the VO line beside it and ask whether a stranger names the action in one second (auction = bidders raise paddles + gavel strikes + lot is sold). If the prop could be mistaken for a box, it fails.
+→ Audit stills **with the captions on**: the lower third (y > 0.8 of the frame) is caption territory. No label or key action goes there, and nothing gets cut by the frame edge.
+→ Hero props must read in size: a gavel, key or keycard fills at least 1/6 of the frame at its moment, and is held up or moving, never lying flat.
+→ This applies to OLD scenes too: when re-auditing a video, re-check every chunk with this test, not only the ones just rebuilt.
