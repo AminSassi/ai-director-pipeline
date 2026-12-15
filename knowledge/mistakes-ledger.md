@@ -117,3 +117,21 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 **M-025 · 2026-12-12 · SilkRoad finishing pass (owner: "I WANT THE BG MUSIC TO START from the disclaimer always").** When I added the 3.2 s disclaimer I shifted EVERY track +3.2 s, the music included, so the disclaimer played in silence.
 → Finishing pass: the disclaimer goes at 0, the VO / picture / SFX shift +3.2 s, but the **background music starts at 0:00 under the disclaimer**. Slide the first music clip back to 0 with in-point 0, keep its END where it was, and leave every later music segment untouched (sync to the VO and the footage breaks stays intact).
 → Check: export 0–8 s and confirm music under 0–3.2 s.
+
+## I · Tutorials (JustTheFix, Claude-Tutorials-Skill)
+
+**M-026 · 2026-12-14 · Canva Cora tutorial (owner: "the 5 parts text file, don't give me like that… give me the full raw voiceover so I can copy paste it").** I handed over the voiceover split into parts with "Part 1 / Part 2…" headings, so the owner would have had to strip the titles before pasting into ElevenLabs.
+→ Deliver the voiceover as ONE paste-ready raw text (VOICEOVER_FULL.txt): no part headings, no stage notes, nothing to delete. Keep the 4-part split for myself (internal file / cut at the "Step" lines after transcription).
+→ Check: open the file and confirm the first and last lines are spoken words and there is not a single "Part" heading in it.
+
+**M-027 · 2026-12-14 · Canva Cora tutorial (owner: "where did you create the folder with everything we need in it?").** I wrote the script, fact sheet and voiceover into the app's temporary session folder instead of the usual tutorial folder.
+→ Every tutorial lives in `Desktop\<Tool> Tutorial\` from the first file: script, VOICEOVER_FULL.txt, fact sheet, the README OBS guide, later `edit\` (kit, rec, Rendered_Scenes), metadata and thumbnail prompts. Create it before writing anything.
+→ Check: every path I give the owner starts with `Desktop\<Tool> Tutorial\`.
+
+**M-028 · 2026-12-14 · Canva Cora tutorial (owner: "where is the usual recording step by step guide… did you read how we usually do it in the git repo?").** I gave a recording checklist inside the fact sheet instead of the channel's usual standalone OBS step-by-step guide.
+→ Pre-production always ships `README - <Tool> Tutorial (OBS Recording Guide).txt`: OBS setup, then numbered shots in recording order matched to the VO lines, what to click, what to say on screen, and the privacy traps (name greeting, avatar, e-mail, bookmarks, script window). Pull Claude-Tutorials-Skill first and follow its docs (01 pre-production, 06 formats, 10 value-over-features).
+→ Check: the tutorial folder has script + VOICEOVER_FULL + fact sheet + README OBS guide before I say pre-production is done.
+
+**M-029 · 2026-12-14 · Canva Cora tutorial (owner: "bro its open and connected").** I told the owner I was "still waiting on Premiere" without testing the connection, while Premiere was open and the MCP bridge was connected.
+→ Never report an app as not ready from memory or an old failure: call the Premiere MCP (get_project_info / get_sequences) first and report what it returns. If it truly fails, follow the one-connector rule (another session holding port 8097).
+→ Check: any "waiting on Premiere" message must quote the actual tool error from this turn.
