@@ -154,3 +154,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Before pitching any idea, read the full upload list of the owner's channel (videos and Shorts), then compare every candidate, main pick and backups, against it. Local folders and memory are not the channel.
 → If the list can't be read, say so and ask for it. Don't pitch from a partial list.
 → Check: the pitch says how many uploads were compared and that the tool is in none of their titles.
+
+**M-034 · 2026-12-16 · Argus tutorial, SHORT (owner: "bro no need to test lets do that folder").** After the owner picked the tool I gave them a 15-minute test to run first. They had already refused the same kind of test on the Handy video.
+→ Once a tool is picked, build the full `Desktop\<Tool> Tutorial\` folder straight away. No separate test step for the owner.
+→ The recordings are the test: record first, voice after. Put the "tell me if this looks different" checks inside the recording steps, and take button names from the app's own text files for that version.
+→ Check: the first delivery after a pick is the finished folder, and the fact sheet says what hasn't been seen live.
