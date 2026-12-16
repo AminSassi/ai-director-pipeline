@@ -140,3 +140,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → When the owner picks a tutorial idea, read this ledger and Claude-Tutorials-Skill BEFORE writing a line, then create `Desktop\<Tool> Tutorial\`. The rule is now SKILL.md Step 0.2, for SHORT and LONG.
 → Read the tool's licence during the test, before the script.
 → Check: list the folder and confirm the 6 files + logo before saying pre-production is done.
+
+**M-031 · 2026-12-16 · WizTree tutorial (owner: "this part in guide always make it yourself, don't tell me to do it in all videos").** The OBS guide opened with a "BEFORE YOU START" list telling the owner to make a 5 GB junk video and duplicate files. They couldn't, and I could do it in one command.
+→ Claude does all the recording prep (demo files, sample text, test folders, clean state) before handing over the guide. The guide opens with "ALREADY DONE FOR YOU", then Recording 1.
+→ Only what I truly can't do goes to the owner, as a step inside the recording that needs it.
+→ Check: search the README for "BEFORE YOU START" = 0 hits, and every demo file it names exists on the PC.
