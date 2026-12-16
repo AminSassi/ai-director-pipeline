@@ -159,3 +159,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Once a tool is picked, build the full `Desktop\<Tool> Tutorial\` folder straight away. No separate test step for the owner.
 → The recordings are the test: record first, voice after. Put the "tell me if this looks different" checks inside the recording steps, and take button names from the app's own text files for that version.
 → Check: the first delivery after a pick is the finished folder, and the fact sheet says what hasn't been seen live.
+
+**M-035 · 2026-12-16 · Kevin Mitnick, Verion (owner: "BRO NO this is the script dont change it").** I fact-edited and compressed the script down to 1,424 words for a new voiceover, while the owner's script was final and its voiceover was already recorded (16:36).
+→ At the Channel Gate, also ask: "Is this script final, and is the voiceover already recorded?" If yes, skip Phases 0 to 0.4 and work from the recording.
+→ Once a recorded VO or its SRT arrives, it IS the script. Never edit, compress or re-time it. Report fact problems in one short list, and handle them only in the visuals.
+→ Check: every narration line used in routing and prompts is copied word for word from the owner's SRT.
