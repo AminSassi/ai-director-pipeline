@@ -149,3 +149,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 **M-032 · 2026-12-16 · WizTree tutorial (owner: "Cut the wrong words").** Two voiceover lines didn't match the screen: "about seven seconds" (the app says 2.55 s) and "pick the delete that says Recycle Bin, not the other one" (the right-click menu has a single Delete). I took the time from a command-line test and the menu wording without seeing it in the app, then the owner paid for the voice.
 → Any number, button name or menu wording in the VO must be read off the real app window before the voice is generated. If it can't be checked, write the line without it.
 → Check: for each VO line that names a button, menu or number, the fact sheet says where it was seen on screen.
+
+**M-033 · 2026-12-16 · JustTheFix, choosing the next topic (owner: "bro you didnt check my channel videos ? i already did that tool").** I pitched Stirling PDF, which the channel already covers. I only looked at the tutorial folders on the PC, and those hold just the latest videos.
+→ Before pitching any idea, read the full upload list of the owner's channel (videos and Shorts), then compare every candidate, main pick and backups, against it. Local folders and memory are not the channel.
+→ If the list can't be read, say so and ask for it. Don't pitch from a partial list.
+→ Check: the pitch says how many uploads were compared and that the tool is in none of their titles.
