@@ -169,3 +169,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Production order: motion graphics and 3D scenes first, AI cinematic prompts last. The owner generates the AI clips at the end.
 → "Start chunk N" means the first motion-graphics or 3D chunk from N onward. Skip AI chunks and leave their full 15 s gap on the timeline.
 → Check: no AI prompt is delivered until every motion-graphics and 3D chunk is approved, unless the owner asks for one.
+
+**M-037 · 2026-12-16 · Kevin Mitnick, Verion (owner: "I found some mistakes ... I wonder how they passed the audit").** Chunks were passed after looking at 20 thumbnails of 400 px each plus an automatic check for black frames, jumps and length. That missed a cutout with its head sliced off, a light on an empty part of the map, and a cord swinging across the lens.
+→ Audit every finished chunk on 48 frames at 640 px with the time burned in (`audit.py`), BEFORE placing it. Look for: contact and clipping, cut-off heads and text, what the light is on, near-black or empty moments, objects crossing the lens, shots that stop moving.
+→ Fix only the bad frames with `patch.sh` (frame range), never the whole chunk unless the fault runs through all of it. Owner fixes go ahead of the queue.
+→ Check: each chunk has a written list of findings, or "none", before it goes into Premiere. Say plainly that sound was not judged by ear.
