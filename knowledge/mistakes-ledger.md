@@ -135,3 +135,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 **M-029 · 2026-12-14 · Canva Cora tutorial (owner: "bro its open and connected").** I told the owner I was "still waiting on Premiere" without testing the connection, while Premiere was open and the MCP bridge was connected.
 → Never report an app as not ready from memory or an old failure: call the Premiere MCP (get_project_info / get_sequences) first and report what it returns. If it truly fails, follow the one-connector rule (another session holding port 8097).
 → Check: any "waiting on Premiere" message must quote the actual tool error from this turn.
+
+**M-030 · 2026-12-16 · WizTree tutorial, SHORT (owner: "you didn't put everything in a folder. You just gave me the script").** Repeat of M-027. I wrote three script versions in chat without opening the tutorial repo or this ledger first. The folder rule was only written under LONG in docs/01, so nothing covered SHORT. The chat script also missed the SHORT word count and didn't say that WizTree has a permanent delete option.
+→ When the owner picks a tutorial idea, read this ledger and Claude-Tutorials-Skill BEFORE writing a line, then create `Desktop\<Tool> Tutorial\`. The rule is now SKILL.md Step 0.2, for SHORT and LONG.
+→ Read the tool's licence during the test, before the script.
+→ Check: list the folder and confirm the 6 files + logo before saying pre-production is done.
