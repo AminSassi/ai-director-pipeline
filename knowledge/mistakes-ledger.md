@@ -164,3 +164,8 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → At the Channel Gate, also ask: "Is this script final, and is the voiceover already recorded?" If yes, skip Phases 0 to 0.4 and work from the recording.
 → Once a recorded VO or its SRT arrives, it IS the script. Never edit, compress or re-time it. Report fact problems in one short list, and handle them only in the visuals.
 → Check: every narration line used in routing and prompts is copied word for word from the owner's SRT.
+
+**M-036 · 2026-12-16 · Kevin Mitnick, Verion (owner: "leave ai cinematic videos aside they are the last thing").** Told to start chunk 1, I wrote its AI video prompt first, because chunk 1 was routed as an AI clip.
+→ Production order: motion graphics and 3D scenes first, AI cinematic prompts last. The owner generates the AI clips at the end.
+→ "Start chunk N" means the first motion-graphics or 3D chunk from N onward. Skip AI chunks and leave their full 15 s gap on the timeline.
+→ Check: no AI prompt is delivered until every motion-graphics and 3D chunk is approved, unless the owner asks for one.
