@@ -145,3 +145,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Claude does all the recording prep (demo files, sample text, test folders, clean state) before handing over the guide. The guide opens with "ALREADY DONE FOR YOU", then Recording 1.
 → Only what I truly can't do goes to the owner, as a step inside the recording that needs it.
 → Check: search the README for "BEFORE YOU START" = 0 hits, and every demo file it names exists on the PC.
+
+**M-032 · 2026-12-16 · WizTree tutorial (owner: "Cut the wrong words").** Two voiceover lines didn't match the screen: "about seven seconds" (the app says 2.55 s) and "pick the delete that says Recycle Bin, not the other one" (the right-click menu has a single Delete). I took the time from a command-line test and the menu wording without seeing it in the app, then the owner paid for the voice.
+→ Any number, button name or menu wording in the VO must be read off the real app window before the voice is generated. If it can't be checked, write the line without it.
+→ Check: for each VO line that names a button, menu or number, the fact sheet says where it was seen on screen.
