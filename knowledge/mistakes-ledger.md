@@ -169,3 +169,45 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Production order: motion graphics and 3D scenes first, AI cinematic prompts last. The owner generates the AI clips at the end.
 → "Start chunk N" means the first motion-graphics or 3D chunk from N onward. Skip AI chunks and leave their full 15 s gap on the timeline.
 → Check: no AI prompt is delivered until every motion-graphics and 3D chunk is approved, unless the owner asks for one.
+
+**M-037 · 2026-12-16 · Kevin Mitnick, Verion (owner: "I found some mistakes ... I wonder how they passed the audit").** Chunks were passed after looking at 20 thumbnails of 400 px each plus an automatic check for black frames, jumps and length. That missed a cutout with its head sliced off, a light on an empty part of the map, and a cord swinging across the lens.
+→ Audit every finished chunk on 48 frames at 640 px with the time burned in (`audit.py`), BEFORE placing it. Look for: contact and clipping, cut-off heads and text, what the light is on, near-black or empty moments, objects crossing the lens, shots that stop moving.
+→ Fix only the bad frames with `patch.sh` (frame range), never the whole chunk unless the fault runs through all of it. Owner fixes go ahead of the queue.
+→ Check: each chunk has a written list of findings, or "none", before it goes into Premiere. Say plainly that sound was not judged by ear.
+
+**M-038 · 2026-12-17 · client UGC ad (owner: "see the premiere pro timeline first", then "Intro first").** Asked to fix mistakes in an open timeline, I started rebuilding the whole ad (B-roll, captions) before going through the owner's timeline with them.
+→ A "check and fix" job starts with the open timeline: list its mistakes with timecodes, agree the scope, then build. Do the intro first, then the rest once the style is approved.
+→ Check: the owner has seen a timecoded mistake list before any new asset is made.
+
+**M-039 · 2026-12-17 · client UGC ad (owner: "stuff coming out behind me ... seems premium", "remove the bg music it sucks", "scratches on the outline").** I removed the behind-the-body effect because the old version was unreadable, added music nobody asked for, and shipped captions with spiky outlines.
+→ Fix a broken effect, don't delete it. On talking heads, watches, logos and giant words come out from behind the speaker (body mask on top), placed so they still read.
+→ No background music on a UGC ad unless the owner asks.
+→ Arabic caption outlines use a round ring of shadows, never `-webkit-text-stroke`.
+→ Check: zoom one caption to full size and look at its outline before rendering them all.
+
+**M-040 · 2026-12-17 · client UGC ad (owner: "this shot sucks so bad and not in its right place").** To add wrist shots, I used a 0.6 s moment where the arm moves out of frame and the watch is half cut off, over the word "أكيد", which has nothing to do with the watch.
+→ An inserted shot must show the product whole and steady for its full length, and sit on words it illustrates (the watch arriving, "what I liked most", "nice").
+→ Check: before placing a shot, look at its first, middle and last frame at full size. If the product is cropped or moving out of frame on any of them, don't use it.
+
+**M-041 · 2026-12-17 · Kevin Mitnick, Verion (owner: "you overused a lot that red figure and that red line").** Chunk 1's approved red thread and red paper doll became the answer for every chunk. Ropes threaded through ID badges, safes and hearts, ropes curled into question marks and spirals, and the doll stood or lay in most shots, so the film looked like one idea repeated.
+→ An approved look sets the world: the desk, the board, the lighting and the materials. It does not set a prop that must appear in every shot. The red thread is a callback for key turns only, at most about one chunk in five. The doll appears only when Mitnick has to be on screen and no better stand-in exists.
+→ Each chunk needs its own central object or action taken from its narration line (the payphone being dialled, the bus ride, the manuals being carried out), not a symbol tied to it with rope.
+→ Check: before writing a scene, count the thread and doll appearances in the last 5 chunks. If either is in 2 or more, this chunk uses neither.
+
+**M-042 · 2026-12-17 · Kevin Mitnick, Verion (owner: "the 3d characters you used why you didnt animate them properly").** The rigged people (Frank, Jake, Ivan, Marina, Military_Survivalist, which come with Idle, Walk, Talk and Phone_Talk clips) were imported by `char()`, which bakes them into frozen meshes. They stood stiff in T-like poses or slid across the floor.
+→ A human on screen is always animated: import with the armature, play the matching clip (Idle when standing, Walk with feet matched to the move speed, Talk when speaking, Phone_Talk on a phone), and loop it across the chunk.
+→ Check: on the audit sheet, every person changes pose between frames, and walking feet don't slide against the floor.
+
+**M-043 · 2026-12-17 · Kevin Mitnick, Verion (owner's screenshots of chunks 04–17).** Shots passed the audit because nothing was broken, even though they were dull: a dark payphone with nothing happening, a plain padlock, a red phone floating on the desk, two meaningless discs in the DEC hall, a white cabinet hung with silver rings, a doll lying on a couch.
+→ The audit also judges the idea. Each sheet must show a clear action that a viewer could describe from the frames, and something must happen in every 3 seconds. A prop that just sits there, lit or unlit, fails.
+→ Check: write one sentence per chunk on what the viewer sees happening. If it's "an object sits there" or "a rope moves", redesign before rendering.
+
+### M-044 (2026-12-18) — Audit thumbnails hid physical errors; chunks placed unaudited
+Owner caught: floating caller with a handset through his head (04), a cart moving with no hands on it (10), the password card passing through the opening vault door (09), and characters far too small next to the bus and phone (06, 04). They passed because the audit was 48 small thumbnails, judged only on "empty / broken / matches words", and several chunks (10, 12, 13, 14, 08 v3, 04 v4) were placed after one still or no sheet at all.
+**Rule:** before any render, render FULL-SIZE stills at every contact, collision and scale moment (hands on what they move, feet on floor, doors and objects not passing through each other, size against bus/door/phone) and look at each one. No chunk is placed without its own full audit sheet viewed.
+
+### M-045 (2026-12-18) — Fix what the screenshot shows; do not add 3D people
+Owner sent screenshots of specific faults (desk phone handset floating, vault door through the card). I answered almost every one by putting an animated 3D person in the shot, even behind the phone. **Rule:** for each screenshot, write down the exact fault first and fix that object or idea. Add a person only when the narration needs one.
+
+### M-046 (2026-12-18) — Cast the character the story describes
+A bearded adult (Jake) was scaled down to play 12-year-old Kevin; Frank (a young Black man) was used as Kevin, who was white. **Rule:** match age, race, era and props (no cell phones in the 1970s–90s) to the real person at that moment. Never shrink an adult into a child. If no fitting model exists, say so and tell the moment without a body (objects, hands, shadows, real photos).
