@@ -224,3 +224,8 @@ Check the render side by side with the reference photo before using it.
 → When the owner says the material is on his timeline or in an edited file, work only from that. Raw camera files are a last resort, and only after asking.
 → If Premiere is blocked, ask which file the timeline uses. Don't guess from the camera folder.
 → Check: the first transcript of an episode names its source file, and that file is the one on the owner's timeline.
+
+**M-042 · 2026-12-18 · client UGC ad, video 2 (owner: "this wrong يفسدو فيسع", "the app i mean the smartwatch app in phone is bad not in smartwatch").** An ASR guess ("في ساعة") went into a caption, and I drew the frozen app on the watch screen when he meant the companion app on the phone.
+→ Tunisian words the ASR splits or "corrects" into standard Arabic (فيسع = quickly) get flagged for the owner, not silently written in standard form.
+→ Before animating a claim, settle WHERE it happens (phone app vs watch, strap vs screen) from the script's meaning. If it's unclear, show it on the device the viewer knows: the "application" is the phone app.
+→ Check: list each animated claim with its device in the audit before rendering.
