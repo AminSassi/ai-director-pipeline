@@ -20,6 +20,7 @@ Read these files in order:
 5. `camera/angles.md` — 12 documentary framing archetypes & anti-monotony caps
 6. `style/rules.md` — visual style, domain color palettes, and 4-layer persistence
 7. `prompts/quality-checklist.md` — Mandatory 6-Chunk Pre-Generation Audit Matrix
+10. `knowledge/strategic-plan-motion-3d.md` — **root causes of the Mitnick 3D failures and the 10 strategies that prevent them**
 9. `knowledge/3d-audit-protocol.md` — **mandatory 7-gate audit for every 3D / motion-graphics chunk (concept, cast, contacts, automatic physcheck, full-size stills)**
 8. `knowledge/golden-reference-mladic.md` & `knowledge/golden-reference-aurora.md` — gold standard production benchmarks
 
