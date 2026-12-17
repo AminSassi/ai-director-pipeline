@@ -188,3 +188,16 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 **M-040 · 2026-12-17 · client UGC ad (owner: "this shot sucks so bad and not in its right place").** To add wrist shots, I used a 0.6 s moment where the arm moves out of frame and the watch is half cut off, over the word "أكيد", which has nothing to do with the watch.
 → An inserted shot must show the product whole and steady for its full length, and sit on words it illustrates (the watch arriving, "what I liked most", "nice").
 → Check: before placing a shot, look at its first, middle and last frame at full size. If the product is cropped or moving out of frame on any of them, don't use it.
+
+**M-041 · 2026-12-17 · Kevin Mitnick, Verion (owner: "you overused a lot that red figure and that red line").** Chunk 1's approved red thread and red paper doll became the answer for every chunk. Ropes threaded through ID badges, safes and hearts, ropes curled into question marks and spirals, and the doll stood or lay in most shots, so the film looked like one idea repeated.
+→ An approved look sets the world: the desk, the board, the lighting and the materials. It does not set a prop that must appear in every shot. The red thread is a callback for key turns only, at most about one chunk in five. The doll appears only when Mitnick has to be on screen and no better stand-in exists.
+→ Each chunk needs its own central object or action taken from its narration line (the payphone being dialled, the bus ride, the manuals being carried out), not a symbol tied to it with rope.
+→ Check: before writing a scene, count the thread and doll appearances in the last 5 chunks. If either is in 2 or more, this chunk uses neither.
+
+**M-042 · 2026-12-17 · Kevin Mitnick, Verion (owner: "the 3d characters you used why you didnt animate them properly").** The rigged people (Frank, Jake, Ivan, Marina, Military_Survivalist, which come with Idle, Walk, Talk and Phone_Talk clips) were imported by `char()`, which bakes them into frozen meshes. They stood stiff in T-like poses or slid across the floor.
+→ A human on screen is always animated: import with the armature, play the matching clip (Idle when standing, Walk with feet matched to the move speed, Talk when speaking, Phone_Talk on a phone), and loop it across the chunk.
+→ Check: on the audit sheet, every person changes pose between frames, and walking feet don't slide against the floor.
+
+**M-043 · 2026-12-17 · Kevin Mitnick, Verion (owner's screenshots of chunks 04–17).** Shots passed the audit because nothing was broken, even though they were dull: a dark payphone with nothing happening, a plain padlock, a red phone floating on the desk, two meaningless discs in the DEC hall, a white cabinet hung with silver rings, a doll lying on a couch.
+→ The audit also judges the idea. Each sheet must show a clear action that a viewer could describe from the frames, and something must happen in every 3 seconds. A prop that just sits there, lit or unlit, fails.
+→ Check: write one sentence per chunk on what the viewer sees happening. If it's "an object sits there" or "a rope moves", redesign before rendering.
