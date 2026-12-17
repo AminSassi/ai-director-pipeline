@@ -219,3 +219,8 @@ Western Electric 2500 touch-tone desk phone), study them (proportions, curves, p
 and build the 3D object FROM THE PHOTO: correct silhouette, rounded forms, real details, real materials.
 Fit it to the video's context and animation, but it must be finished and well made, never a guess.
 Check the render side by side with the reference photo before using it.
+
+**M-041 · 2026-12-18 · client UGC ad, video 2 (owner: "That's not my video. That's the raw footage ... The real video is here").** The owner said the talking shots were on his Premiere timeline. Premiere wasn't reachable, so I started transcribing the raw camera files (IMG_0814/0815, 11 min with errors) instead of his cleaned edit.
+→ When the owner says the material is on his timeline or in an edited file, work only from that. Raw camera files are a last resort, and only after asking.
+→ If Premiere is blocked, ask which file the timeline uses. Don't guess from the camera folder.
+→ Check: the first transcript of an episode names its source file, and that file is the one on the owner's timeline.
