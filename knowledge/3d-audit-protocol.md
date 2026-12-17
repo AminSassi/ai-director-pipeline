@@ -15,6 +15,11 @@ a skipped check costs the owner hours of renders.
 4. Never solve a correction by adding a character. Never paste a body into motion built for a prop (doll hops, jitters, slides).
 5. Repetition caps: any one motif (red doll, red thread, the same character model) at most 1 chunk in 5. Check the last 5 chunks.
 
+## Gate 1b: Reference photo for every object (FIRST BIG RULE)
+
+For every 3D object in the chunk: find real photos online (right era, right model), build from them,
+and compare the render side by side with the photo. No object is modeled from imagination.
+
 ## Gate 2: Cast check (only if a person is used)
 
 | Must match the real person at that moment | Fail examples |
