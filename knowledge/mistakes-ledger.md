@@ -174,3 +174,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Audit every finished chunk on 48 frames at 640 px with the time burned in (`audit.py`), BEFORE placing it. Look for: contact and clipping, cut-off heads and text, what the light is on, near-black or empty moments, objects crossing the lens, shots that stop moving.
 → Fix only the bad frames with `patch.sh` (frame range), never the whole chunk unless the fault runs through all of it. Owner fixes go ahead of the queue.
 → Check: each chunk has a written list of findings, or "none", before it goes into Premiere. Say plainly that sound was not judged by ear.
+
+**M-038 · 2026-12-17 · client UGC ad (owner: "see the premiere pro timeline first", then "Intro first").** Asked to fix mistakes in an open timeline, I started rebuilding the whole ad (B-roll, captions) before going through the owner's timeline with them.
+→ A "check and fix" job starts with the open timeline: list its mistakes with timecodes, agree the scope, then build. Do the intro first, then the rest once the style is approved.
+→ Check: the owner has seen a timecoded mistake list before any new asset is made.
