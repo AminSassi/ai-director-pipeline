@@ -18,9 +18,15 @@ and `mistakes-ledger.md` (the individual mistakes).
 | 5 | **The style drifted.** No rule kept later chunks in the intro's language. | Generic hallways with mannequins instead of the tabletop world |
 | 6 | **The audit looked at the wrong things.** 48 thumbnails, judged on "empty / matches words". | Physical errors invisible until the owner watched |
 | 7 | **No motif budget.** Nothing counted the red doll and red thread across chunks. | The red figure and red line in most chunks |
+| 9 | **Objects modeled from imagination.** No reference photo. | A desk phone that is a box with a bar on blocks |
 | 8 | **Full renders before anyone saw the idea.** Every idea went straight to a 450-frame render. | Bad ideas cost hours instead of minutes |
 
 ## Strategies
+
+### S0. FIRST BIG RULE: real reference before any 3D object
+Before modeling any object, find real-life photos of it on the internet (right era and model). Build from the photos:
+silhouette, proportions, curves, parts, materials. Compare the render side by side with the photo. Never model from imagination.
+(Owner, 2026-12-18, after the invented desk phone.)
 
 ### S1. Speed comes from the machine, never from skipping checks
 - Two Blenders (`render.sh`), close Premiere while rendering, patch only the changed frame range.

@@ -211,3 +211,11 @@ Owner sent screenshots of specific faults (desk phone handset floating, vault do
 
 ### M-046 (2026-12-18) — Cast the character the story describes
 A bearded adult (Jake) was scaled down to play 12-year-old Kevin; Frank (a young Black man) was used as Kevin, who was white. **Rule:** match age, race, era and props (no cell phones in the 1970s–90s) to the real person at that moment. Never shrink an adult into a child. If no fitting model exists, say so and tell the moment without a body (objects, hands, shadows, real photos).
+
+### M-047 (2026-12-18) — 3D objects invented from imagination look awful
+Owner, on the rebuilt desk phone: a box with a bar on two blocks is lazy and ugly. **FIRST BIG RULE for every 3D object:**
+before modeling, search the internet for real photos of that exact object (right era, right model, e.g. a 1970s
+Western Electric 2500 touch-tone desk phone), study them (proportions, curves, parts, materials, how parts connect),
+and build the 3D object FROM THE PHOTO: correct silhouette, rounded forms, real details, real materials.
+Fit it to the video's context and animation, but it must be finished and well made, never a guess.
+Check the render side by side with the reference photo before using it.
