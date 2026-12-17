@@ -184,3 +184,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → No background music on a UGC ad unless the owner asks.
 → Arabic caption outlines use a round ring of shadows, never `-webkit-text-stroke`.
 → Check: zoom one caption to full size and look at its outline before rendering them all.
+
+**M-040 · 2026-12-17 · client UGC ad (owner: "this shot sucks so bad and not in its right place").** To add wrist shots, I used a 0.6 s moment where the arm moves out of frame and the watch is half cut off, over the word "أكيد", which has nothing to do with the watch.
+→ An inserted shot must show the product whole and steady for its full length, and sit on words it illustrates (the watch arriving, "what I liked most", "nice").
+→ Check: before placing a shot, look at its first, middle and last frame at full size. If the product is cropped or moving out of frame on any of them, don't use it.
