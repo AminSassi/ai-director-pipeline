@@ -201,3 +201,13 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 **M-043 · 2026-12-17 · Kevin Mitnick, Verion (owner's screenshots of chunks 04–17).** Shots passed the audit because nothing was broken, even though they were dull: a dark payphone with nothing happening, a plain padlock, a red phone floating on the desk, two meaningless discs in the DEC hall, a white cabinet hung with silver rings, a doll lying on a couch.
 → The audit also judges the idea. Each sheet must show a clear action that a viewer could describe from the frames, and something must happen in every 3 seconds. A prop that just sits there, lit or unlit, fails.
 → Check: write one sentence per chunk on what the viewer sees happening. If it's "an object sits there" or "a rope moves", redesign before rendering.
+
+### M-044 (2026-12-18) — Audit thumbnails hid physical errors; chunks placed unaudited
+Owner caught: floating caller with a handset through his head (04), a cart moving with no hands on it (10), the password card passing through the opening vault door (09), and characters far too small next to the bus and phone (06, 04). They passed because the audit was 48 small thumbnails, judged only on "empty / broken / matches words", and several chunks (10, 12, 13, 14, 08 v3, 04 v4) were placed after one still or no sheet at all.
+**Rule:** before any render, render FULL-SIZE stills at every contact, collision and scale moment (hands on what they move, feet on floor, doors and objects not passing through each other, size against bus/door/phone) and look at each one. No chunk is placed without its own full audit sheet viewed.
+
+### M-045 (2026-12-18) — Fix what the screenshot shows; do not add 3D people
+Owner sent screenshots of specific faults (desk phone handset floating, vault door through the card). I answered almost every one by putting an animated 3D person in the shot, even behind the phone. **Rule:** for each screenshot, write down the exact fault first and fix that object or idea. Add a person only when the narration needs one.
+
+### M-046 (2026-12-18) — Cast the character the story describes
+A bearded adult (Jake) was scaled down to play 12-year-old Kevin; Frank (a young Black man) was used as Kevin, who was white. **Rule:** match age, race, era and props (no cell phones in the 1970s–90s) to the real person at that moment. Never shrink an adult into a child. If no fitting model exists, say so and tell the moment without a body (objects, hands, shadows, real photos).
