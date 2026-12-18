@@ -248,3 +248,9 @@ Check the render side by side with the reference photo before using it.
 
 **M-051 · 2026-12-18 · Mitnick c06/c08.** Booleans: a cutter with inverted winding produced a hollow bus with no inside faces, and un-hiding a parent's children also showed its hidden boolean cutters (black diamonds on the key).
 → After every boolean, count the inside faces. When showing a prop, show only children that are not cutters.
+
+**M-044 · 2026-12-18 · client UGC ad, video 2 (owner: "We didn't show it at all in the video, the clips I made", "the box ... is covering me and half of my face", "don't export it, bro. I will see it first").** Video 2 leaned on talking head + drawn cards. The owner's own watch B-roll was barely used, the cards were too big over his face, and I re-exported a 77 s video (~25 min) without being asked.
+→ A product ad must show the REAL product often: at least one owner-shot B-roll cutaway every ~8-10 s, matched to the line. Drawn cards support the B-roll; they don't replace it.
+→ Overlays stay in the lower third, under the face (card ≤ 576 px tall, bottom-anchored). Captions must not sit on the product: frame B-roll so the watch screen is above the caption band.
+→ Default to timeline-only changes. Export only when the owner asks, after he has watched it in Premiere.
+→ Check: a contact sheet at 1 fps shows the product in at least 30% of frames, and no caption crosses the watch screen.
