@@ -280,3 +280,12 @@ Check the render side by side with the reference photo before using it.
 → **No AI cinematic clips.** Every chunk is built in the motion-graphics / 3D object style (no Grok / Kling / Seedance / VEO slots). Routing never reserves AI slots; former AI slots are filled in the same style as their neighbours.
 → **No disclaimer.** The video starts directly on chunk 1. No disclaimer still, no +3.2 s shift. The disclaimer images were removed from the client Assets folder (Recycle Bin).
 → Check: before the finishing pass, V1 starts at 0.00 with chunk 1 and there are no gaps in V1.
+
+**M-058 · 2026-12-18 · Mitnick c15/c19 (caught when placing in Premiere).** Chunk folders live on D: through junctions, so `../kit/sfxkit.py` from inside a chunk folder resolves on D:, where kit did not exist. finish.sh wrote the picture but silently produced no `chunk_NN_sfx.wav`, and the "rendered" line still went into queue_done.txt.
+→ Fixed: junction `D:\KevinMitnick_renders\kit` → the real kit folder. After any finish step, check that BOTH `chunk_NN_vV.mp4` and `chunk_NN_sfx.wav` exist before placing; A2 clip count must rise with V1.
+
+**M-059 · 2026-12-18 · Mitnick c07/c42/c25 (repeat of M-052).** Wrote helper builders (tpunch, phone stacks) that set scale and then called grow() on the same object; and a popup() + hide() pair on the same pivot fought at frame 0, so a "?" showed from the start.
+→ kit.grow() now prints `GROW-SCALE WARNING (M-052)` when the object is scaled: grep blog.txt for it after every still pass. Hide keys go on the popup pivot's parent, never on the pivot popup() keys.
+
+**M-060 · 2026-12-18 · Mitnick finishing pass (no-AI / no-disclaimer era).** Captions are one transparent overlay (`07_captions/captions_overlay.mov`, PNG-in-MOV with alpha, built by `make_caps.py` from the locked VO SRT: Montserrat Bold 50 px, white, soft shadow, centred at y 1010 — matched to the Silk Road export). One clip on V4, starting at 0.00, instead of 743 graphics.
+→ The finished film is built on a clone ("<Name> - MAIN"); the owner's sequence stays untouched. Logo V3 0.00→end (scale 40, opacity 17), subscribe V2 keyed with sound on A3, no disclaimer.
