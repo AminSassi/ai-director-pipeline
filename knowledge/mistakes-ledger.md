@@ -220,6 +220,21 @@ and build the 3D object FROM THE PHOTO: correct silhouette, rounded forms, real 
 Fit it to the video's context and animation, but it must be finished and well made, never a guess.
 Check the render side by side with the reference photo before using it.
 
+**M-041 · 2026-12-18 · client UGC ad, video 2 (owner: "That's not my video. That's the raw footage ... The real video is here").** The owner said the talking shots were on his Premiere timeline. Premiere wasn't reachable, so I started transcribing the raw camera files (IMG_0814/0815, 11 min with errors) instead of his cleaned edit.
+→ When the owner says the material is on his timeline or in an edited file, work only from that. Raw camera files are a last resort, and only after asking.
+→ If Premiere is blocked, ask which file the timeline uses. Don't guess from the camera folder.
+→ Check: the first transcript of an episode names its source file, and that file is the one on the owner's timeline.
+
+**M-042 · 2026-12-18 · client UGC ad, video 2 (owner: "this wrong يفسدو فيسع", "the app i mean the smartwatch app in phone is bad not in smartwatch").** An ASR guess ("في ساعة") went into a caption, and I drew the frozen app on the watch screen when he meant the companion app on the phone.
+→ Tunisian words the ASR splits or "corrects" into standard Arabic (فيسع = quickly) get flagged for the owner, not silently written in standard form.
+→ Before animating a claim, settle WHERE it happens (phone app vs watch, strap vs screen) from the script's meaning. If it's unclear, show it on the device the viewer knows: the "application" is the phone app.
+→ Check: list each animated claim with its device in the audit before rendering.
+
+**M-043 · 2026-12-18 · client UGC ad, video 2 part 2 (owner: "كشيت → كي جيت", then "dont rexport the full part bro just fix it").** The ASR merged the Tunisian "كي جيت" (when I came to) into one wrong word, "كشيت", and I put it in a caption. This is the same kind of mistake as M-042. When fixing it, I started a full re-export the owner didn't want.
+→ Before rendering, read every caption word aloud as Tunisian. Any word that isn't a real word (كشيت) is an ASR merge: split it or flag it to the owner.
+→ A small fix means re-rendering only the overlay and swapping it on the timeline. Don't re-export the video unless the owner asks.
+→ Check: the caption list is sent to the owner, or checked word by word against the audio, before the caption render.
+
 **M-048 · 2026-12-18 · Mitnick c04 v5 (found by my own video audit, before the owner saw it).** The camera grazed a mountain, rocks, rooftops and a banner (1.6 cm from a surface at 11.4 s). Physcheck only tested objects against objects, and the stills were sampled at camera keys, so the fly-throughs between keys were never seen.
 → The camera is an object too. physcheck now has a CAMERA CLEARANCE test: rays in 15 directions from the lens on every 3rd frame, flagging anything nearer than `CAMC` (env var, default 6 cm; use 25 cm for city-scale sets) and lens-inside-a-closed-mesh.
 → Draft stills go every 0.5 s across the WHOLE chunk (not only at keys) before the final render. Then audit the rendered mp4 sheet; it showed what the stills missed.
@@ -234,6 +249,16 @@ Check the render side by side with the reference photo before using it.
 **M-051 · 2026-12-18 · Mitnick c06/c08.** Booleans: a cutter with inverted winding produced a hollow bus with no inside faces, and un-hiding a parent's children also showed its hidden boolean cutters (black diamonds on the key).
 → After every boolean, count the inside faces. When showing a prop, show only children that are not cutters.
 
+**M-044 · 2026-12-18 · client UGC ad, video 2 (owner: "We didn't show it at all in the video, the clips I made", "the box ... is covering me and half of my face", "don't export it, bro. I will see it first").** Video 2 leaned on talking head + drawn cards. The owner's own watch B-roll was barely used, the cards were too big over his face, and I re-exported a 77 s video (~25 min) without being asked.
+→ A product ad must show the REAL product often: at least one owner-shot B-roll cutaway every ~8-10 s, matched to the line. Drawn cards support the B-roll; they don't replace it.
+→ Overlays stay in the lower third, under the face (card ≤ 576 px tall, bottom-anchored). Captions must not sit on the product: frame B-roll so the watch screen is above the caption band.
+→ Default to timeline-only changes. Export only when the owner asks, after he has watched it in Premiere.
+→ Check: a contact sheet at 1 fps shows the product in at least 30% of frames, and no caption crosses the watch screen.
+
+**M-045 · 2026-12-18 · client UGC ad, video 2 (owner: "here that orange circle goes out of the box").** The orange glow behind the watch on the screen card was a hard circle (r 250) with no clip, so it spilled past the card's rounded edge.
+→ Every element inside a card is clipped to the card shape (clipPath with the card's rect and rx). Glows are soft radial gradients, never solid circles.
+→ Check: on every card still, look at the card's edges. Nothing may cross the border.
+
 **M-052 · 2026-12-18 · Mitnick c14/c17 (caught in my own draft stills).** `grow()` animates an object's scale from 0 to 1, so it silently threw away the size I gave a prop (payphone .26 → 1.0, padlock .16 → 1.0): props popped in at full size, towering over the map.
 → Never call grow/popup on an object that carries its own scale. Put it under an empty parent and grow the parent.
 → Check: in the draft sheet, every grown prop is compared with its neighbours for size, not only for presence.
@@ -242,3 +267,13 @@ Check the render side by side with the reference photo before using it.
 → The person is shown by what they leave behind: an empty swivel chair that turns to face us, a mug, a desk lamp, a fake staff badge flipping face up, a password sticky note peeling off a terminal, a backpack filling with manuals, a computer sitting on a therapist's couch on an IV drip.
 → The off-screen person is implied by light or sound only (a night watchman's torch beam that stops on the backpack; headlights of parked sedans switching on one by one).
 → One consistent "voice" language for the whole film: the amber pulse that rides phone lines. Investigators get a cool blue trace pulse, never the red thread.
+
+**M-054 · 2026-12-18 · Mitnick render queue (caught in my own logs).** Background jobs wait for a line like `patched c41_raleigh 41 v2` in queue_done.txt. Chunk 41 already had v2–v4 from an earlier session, so the chunk 39 job matched the old line and started at once, in parallel. Earlier the same mistake left chunk 17 with 24 of 450 frames and a job waiting forever.
+→ Before choosing a version number: `ls chunk_NN_*` and `grep cNN queue_done.txt`. Use the first version that appears in neither.
+→ Any job that waits for frames must also have a way to fail; check `ls frames | wc -l` before trusting it.
+
+**M-055 · 2026-12-18 · Mitnick c55/c57/c60 (caught in my own draft stills).** Scenes inherited from the doll era keep doll-scale props (desk phones at 1.2–1.5 on 1.2 m desks) and doll-driven animation (a handset keyed to a hand that is gone, left hanging in mid-air).
+→ When a person is removed, check every prop and key that served them: rescale props to the furniture (desk phone ≈ .4–.8), and delete or re-aim any key that only made sense with a hand.
+
+**M-056 · 2026-12-18 · Mitnick c17 (caught in audit).** "3 YEARS" stood behind the leash post, so the post and padlock hid letters from the camera. Moving the text sideways cut it at the frame edge.
+→ Title text must not share a sightline with foreground props: lift it above them or put it clear of them, then check the frames where the camera is lowest.
