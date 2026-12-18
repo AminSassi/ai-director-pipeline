@@ -254,3 +254,7 @@ Check the render side by side with the reference photo before using it.
 → Overlays stay in the lower third, under the face (card ≤ 576 px tall, bottom-anchored). Captions must not sit on the product: frame B-roll so the watch screen is above the caption band.
 → Default to timeline-only changes. Export only when the owner asks, after he has watched it in Premiere.
 → Check: a contact sheet at 1 fps shows the product in at least 30% of frames, and no caption crosses the watch screen.
+
+**M-045 · 2026-12-18 · client UGC ad, video 2 (owner: "here that orange circle goes out of the box").** The orange glow behind the watch on the screen card was a hard circle (r 250) with no clip, so it spilled past the card's rounded edge.
+→ Every element inside a card is clipped to the card shape (clipPath with the card's rect and rx). Glows are soft radial gradients, never solid circles.
+→ Check: on every card still, look at the card's edges. Nothing may cross the border.
