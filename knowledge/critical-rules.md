@@ -297,3 +297,8 @@ Every Start Frame AND every individual Video Shot (`SHOT 1` through `SHOT 4/6`) 
 - `knowledge/mistakes-ledger.md` is read **FIRST** on every load, before any other file. Every entry is a mistake the owner already had to correct once. Repeating one is the worst failure.
 - **Every time the owner corrects something** (in any project or conversation), add a new `M-NNN` entry IN THE SAME SESSION: what went wrong → the rule from now on → how to check it. Commit and push without being asked. The owner must never have to repeat a correction.
 - Before saying "done", check the work against the ledger entries that apply (audio → section A, footage → B, MG → C, Premiere → D, finishing → E, prompts and repos → F).
+
+### Rule #50 — No AI Cinematic Clips, No Disclaimer (Standing Client Mandate, 2026-12-18)
+- **No AI cinematic videos, ever.** The client rejected them ("they suck"). Every chunk of every film is motion graphics / 3D objects in the house style (objects and contact points, no 3D people by default). Routing no longer reserves AI slots. Grok / Kling / Seedance / VEO prompts are not produced for documentaries.
+- **No disclaimer at the start.** The film starts directly on chunk 1 at 0:00. No disclaimer still, no +3.2 s shift; captions, logo and music all start from 0:00.
+- See `mistakes-ledger.md` M-057.
