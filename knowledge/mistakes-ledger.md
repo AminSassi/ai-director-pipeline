@@ -229,3 +229,8 @@ Check the render side by side with the reference photo before using it.
 → Tunisian words the ASR splits or "corrects" into standard Arabic (فيسع = quickly) get flagged for the owner, not silently written in standard form.
 → Before animating a claim, settle WHERE it happens (phone app vs watch, strap vs screen) from the script's meaning. If it's unclear, show it on the device the viewer knows: the "application" is the phone app.
 → Check: list each animated claim with its device in the audit before rendering.
+
+**M-043 · 2026-12-18 · client UGC ad, video 2 part 2 (owner: "كشيت → كي جيت", then "dont rexport the full part bro just fix it").** The ASR merged the Tunisian "كي جيت" (when I came to) into one wrong word, "كشيت", and I put it in a caption. This is the same kind of mistake as M-042. When fixing it, I started a full re-export the owner didn't want.
+→ Before rendering, read every caption word aloud as Tunisian. Any word that isn't a real word (كشيت) is an ASR merge: split it or flag it to the owner.
+→ A small fix means re-rendering only the overlay and swapping it on the timeline. Don't re-export the video unless the owner asks.
+→ Check: the caption list is sent to the owner, or checked word by word against the audio, before the caption render.
