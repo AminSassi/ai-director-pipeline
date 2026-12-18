@@ -324,8 +324,8 @@ The film had to be re-rendered and re-exported.
   - The V1 chunk files for picture.
   - The exported mix for sound, with 40–60 ms fades at each cut.
 → **Layout** (M-023): the whole 16:9 frame (1080×608) centred over a blurred, darkened copy of itself. On the blur:
-  - top: the red channel logo and a two-line hook title;
-  - below the frame: big captions, retimed from the VO SRT.
+  - below the frame: big captions, retimed from the VO SRT;
+  - **nothing else.** No logo, no title, no added text. The owner rejected an added logo and a "HE HACKED THE WRONG MAN" title: never add elements that weren't asked for.
   - Add `setsar=1`.
 → **Before saying it's ready:** check a contact sheet (one frame every 4 s) and do a full `-f null` decode.
 → Reusable script: `Desktop/<Film>/09_short/build.py`.
