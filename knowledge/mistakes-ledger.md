@@ -64,7 +64,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 ## E · Finishing and branding
 
 **M-014 · 2026-12-12 · SilkRoad.** I didn't apply the disclaimer, logo and subscribe until the owner asked ("as we usually do").
-→ Apply the channel finishing pass at the end of EVERY video, unasked: the 3.2 s disclaimer with everything shifted, the logo top-right at 17 % opacity, and the keyed subscribe animation on each VO "subscribe" line.
+→ Apply the channel finishing pass at the end of EVERY video, unasked: captions, the logo top-right at 17 % opacity from 0:00, and the keyed subscribe animation on each VO "subscribe" line. **NO disclaimer (client rule, 2026-12-18, see M-057): the video starts directly on chunk 1.**
   - Check the publish pack for the channel (SilkRoad = VERION).
   - Method and asset table: motion-workflows `docs/29-channel-finishing-pass.md`.
 
@@ -114,9 +114,7 @@ Format: **M-NNN · date · project.** What went wrong → the rule from now on �
 → Never deliver a final render the owner hasn't reviewed in Premiere. Workflow: fix → put on MAIN → owner watches in Premiere → owner says render → render.
 → Before saying "done", re-audit every chunk the owner flagged, from the CURRENT timeline, at 1.5 s intervals.
 
-**M-025 · 2026-12-12 · SilkRoad finishing pass (owner: "I WANT THE BG MUSIC TO START from the disclaimer always").** When I added the 3.2 s disclaimer I shifted EVERY track +3.2 s, the music included, so the disclaimer played in silence.
-→ Finishing pass: the disclaimer goes at 0, the VO / picture / SFX shift +3.2 s, but the **background music starts at 0:00 under the disclaimer**. Slide the first music clip back to 0 with in-point 0, keep its END where it was, and leave every later music segment untouched (sync to the VO and the footage breaks stays intact).
-→ Check: export 0–8 s and confirm music under 0–3.2 s.
+**M-025 · SUPERSEDED by M-057 (2026-12-18).** The opening disclaimer is gone for good, so there is no +3.2 s shift. The music simply starts at 0:00 with the VO and picture.
 
 ## I · Tutorials (JustTheFix, Claude-Tutorials-Skill)
 
@@ -277,3 +275,8 @@ Check the render side by side with the reference photo before using it.
 
 **M-056 · 2026-12-18 · Mitnick c17 (caught in audit).** "3 YEARS" stood behind the leash post, so the post and padlock hid letters from the camera. Moving the text sideways cut it at the frame edge.
 → Title text must not share a sightline with foreground props: lift it above them or put it clear of them, then check the frames where the camera is lowest.
+
+**M-057 · 2026-12-18 · Mitnick (client: "we will never do AI cinematic videos again", "we will never do the disclaimer at the start again").** Two standing client rules from now on, every channel:
+→ **No AI cinematic clips.** Every chunk is built in the motion-graphics / 3D object style (no Grok / Kling / Seedance / VEO slots). Routing never reserves AI slots; former AI slots are filled in the same style as their neighbours.
+→ **No disclaimer.** The video starts directly on chunk 1. No disclaimer still, no +3.2 s shift. The disclaimer images were removed from the client Assets folder (Recycle Bin).
+→ Check: before the finishing pass, V1 starts at 0.00 with chunk 1 and there are no gaps in V1.

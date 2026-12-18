@@ -13,7 +13,7 @@ When the user says this command, execute the following bootstrap sequence:
 ### Step 1 — Read Core Files
 Read these files in order:
 0. `knowledge/mistakes-ledger.md` — **READ FIRST: every mistake the owner already corrected. Never repeat one. Add new corrections here in the same session (Rule #49).**
-1. `knowledge/critical-rules.md` — hard rules from live production (Rules #1–#49)
+1. `knowledge/critical-rules.md` — hard rules from live production (Rules #1–#50)
 2. `knowledge/additional-rules.md` — production workflow, 3-plane depth, and prompt format
 3. `knowledge/learnings.md` — accumulated insights and discoveries
 4. `knowledge/session-postmortems.md` — forensic post-mortems (#001–#004)
