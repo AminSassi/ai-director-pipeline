@@ -298,3 +298,18 @@ Check the render side by side with the reference photo before using it.
 → **Furnish every set and prop.** Sets must look lived-in and finished, not a few basic blocks on a table. Spend the time on detail before animating.
 → **When an idea is cut, remove it everywhere.** The red thread/rope was dropped, but it stayed in some scenes. After any "stop using X", grep every scene.py for X and re-render the chunks that still have it.
 → **No recurring house concept across videos.** The small white/amber light orb standing in for the main character must not become the default. Each episode gets its own visual idea, drawn from its story; decide it at the concept stage and write it down.
+
+**M-063 · 2026-12-19 · Mitnick (owner, after export: "the white logo of Verion is the old logo… now it's the red one").** Three places used the retired white logo:
+- the corner overlay (`logo.png`),
+- the subscribe animation (`Verion NEWSUB.mp4`),
+- the 3D end badge in c67 (`tex/logo_dark.png`).
+
+The film had to be re-rendered and re-exported.
+→ **Verion brand assets:**
+  - Logo: `Assets/Verion_Subscribe_Glass/verion_logo_red.png`.
+  - Subscribe: `Verion_Subscribe_Glass_GreenScreen_RedLogo.mp4`, keyed at RGB 0,178,61.
+  - The white logo is retired everywhere.
+→ **Before the finishing pass and before any export:**
+  - Grep every scene and texture folder for "logo" and "verion", and look at each logo image found.
+  - Check the overlay and subscribe files against the client's newest logo in the Assets folder (newest file wins).
+  - When in doubt, ask the owner which logo is current.
