@@ -50,6 +50,9 @@ blender -b --factory-startup -P kit/physcheck.py -- <chunk_dir> scene.py 3
 - **FEET:** none floating or sinking
 - **HANDS HOVERING:** none (a hand 3–18 cm from a moving object it should hold)
 - **DECLARED CONTACTS BROKEN:** none
+- **CAMERA CLEARANCE:** ok. Run with `CAMC=.25` for city or landscape sets and the default 6 cm for tabletop sets. It flags the lens near any surface or inside a mesh (M-048).
+
+Then render draft stills every 0.5 s across the whole chunk, not only at camera keys, and look at the sheet before the final render.
 
 Any line in those lists is fixed and the check re-run. Proven 2026-12-18: on the old c09 it caught the vault door passing
 through the password card at frame 198, and floating people, none of which showed on the thumbnail sheets.

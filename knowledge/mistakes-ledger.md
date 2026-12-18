@@ -234,3 +234,17 @@ Check the render side by side with the reference photo before using it.
 → Before rendering, read every caption word aloud as Tunisian. Any word that isn't a real word (كشيت) is an ASR merge: split it or flag it to the owner.
 → A small fix means re-rendering only the overlay and swapping it on the timeline. Don't re-export the video unless the owner asks.
 → Check: the caption list is sent to the owner, or checked word by word against the audio, before the caption render.
+
+**M-048 · 2026-12-18 · Mitnick c04 v5 (found by my own video audit, before the owner saw it).** The camera grazed a mountain, rocks, rooftops and a banner (1.6 cm from a surface at 11.4 s). Physcheck only tested objects against objects, and the stills were sampled at camera keys, so the fly-throughs between keys were never seen.
+→ The camera is an object too. physcheck now has a CAMERA CLEARANCE test: rays in 15 directions from the lens on every 3rd frame, flagging anything nearer than `CAMC` (env var, default 6 cm; use 25 cm for city-scale sets) and lens-inside-a-closed-mesh.
+→ Draft stills go every 0.5 s across the WHOLE chunk (not only at keys) before the final render. Then audit the rendered mp4 sheet; it showed what the stills missed.
+→ Check: physcheck CAMERA CLEARANCE "ok" at the set's scale, plus a 0.5 s draft sheet, before any final render.
+
+**M-049 · 2026-12-18 · Mitnick c04.** The mountain was a heightfield whose skin ramped down to zero across the tunnel mouth, so a sheet of "mountain" sat inside the tunnel entrance where the camera flies.
+→ A terrain that covers a tunnel, door or arch must leave a hole there (skip those faces) or stay above it. Never let a generated surface run through a path the camera or an object travels.
+
+**M-050 · 2026-12-18 · Mitnick c05.** physcheck crashed because the scene reused the kit's global name `CT`.
+→ Kit globals get long, unique names (`CONTACTS`). A checker that crashes is a failed gate, not a skipped one.
+
+**M-051 · 2026-12-18 · Mitnick c06/c08.** Booleans: a cutter with inverted winding produced a hollow bus with no inside faces, and un-hiding a parent's children also showed its hidden boolean cutters (black diamonds on the key).
+→ After every boolean, count the inside faces. When showing a prop, show only children that are not cutters.

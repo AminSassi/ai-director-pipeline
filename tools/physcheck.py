@@ -1,15 +1,17 @@
 # Physical audit, runs WITHOUT rendering:  blender -b --factory-startup -P kit/physcheck.py -- <chunk_dir> [scene.py] [step]
 # Finds: objects passing through each other, people floating or sinking, hands hovering near things they should hold,
 # declared contacts that break, shrunk adults / wrong cast. Writes <dir>/physcheck.txt and physcheck_frames.txt.
-import bpy,sys,math
+import bpy,sys,math,os
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 A=sys.argv[sys.argv.index('--')+1:];D=A[0].rstrip('/');SF=A[1] if len(A)>1 else 'scene.py';STEP=int(A[2]) if len(A)>2 else 3
 sys.argv=['x','--','none']
 _PD,_SF,_ST=D,SF,STEP
-exec(open(D+'/'+SF,encoding='utf-8').read().split('\nfinish(')[0])
+_src=open(D+'/'+SF,encoding='utf-8').read().split('\nfinish(')[0];_k=_src.rfind("exec(S[S.index('# ---- render')");_src=_src[:_k] if _k>0 else _src
+__file__=os.path.abspath(D+'/'+SF)
+exec(_src)
 D,SF,STEP=_PD,_SF,_ST
-sc=bpy.context.scene;NF=globals().get('N',450);FR=list(range(0,NF,STEP))
+sc=bpy.context.scene;NF=globals().get('N',450);FB=sc.frame_start if sc.frame_start>1 else 0;FR=list(range(FB,FB+NF,STEP))
 CAST={'Jake':'adult man, beard','Frank':'young adult Black man','Grace':'adult woman','Ivan':'young adult white man, NO arm bones, holds phone in mesh','Marina':'adult woman, NO arm bones','Military_Survivalist':'adult soldier'}
 def vis(o):
     if o.hide_render: return False
@@ -109,15 +111,35 @@ for f in FR:
             if .03<best[0]<.18: HOV.append((f,an,b,best[1],best[0]))
 # declared contacts
 CF=[]
-for a,b,t0,t1,tol in globals().get('CT',[]):
+for a,b,t0,t1,tol in globals().get('CONTACTS',[]):
     tgt=[m for m in ([b]+list(b.children_recursive)) if m.type in('MESH','CURVE','FONT')]
     for f in FR:
-        if not(t0*30<=f<=t1*30): continue
+        if not(FB+t0*30<=f<=FB+t1*30): continue
         sc.frame_set(f);dg=bpy.context.evaluated_depsgraph_get()
         if isinstance(a,tuple): AR,bn=a;pt_=AR.matrix_world@AR.pose.bones[bn].tail;nm=bn
         else: pt_=a.matrix_world.translation;nm=a.name
         d=min((t_.find_nearest(pt_)[3] for t_ in (bvh(m,dg) for m in tgt if vis(m)) if t_ and t_.find_nearest(pt_)[0] is not None),default=9)
         if d>tol: CF.append((f,nm,b.name,d));EV.add(f)
+# camera clearance: the lens must never graze, enter or fly through anything (owner screenshots: rocks, banner, rooftops)
+CAMC=float(os.environ.get('CAMC','.06'));CAMBAD=[]
+def _cast(dg,o,d,dist):
+    for _ in range(8):
+        hit,loc,nor,idx,ob,mx=sc.ray_cast(dg,o,d,distance=dist)
+        if not hit: return None
+        if ob.hide_render or ob.name.startswith(('rim','lamp')): o=loc+d*1e-4;dist-=(loc-o).length;continue
+        return loc,nor,ob
+    return None
+DIRS=[Vector(v).normalized() for v in((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1),(1,1,1),(1,1,-1),(1,-1,1),(1,-1,-1),(-1,1,1),(-1,1,-1),(-1,-1,1),(-1,-1,-1))]
+if sc.camera:
+    for f in range(FB,FB+NF):
+        sc.frame_set(f);dg=bpy.context.evaluated_depsgraph_get();M=sc.camera.matrix_world;o=M.translation.copy();fw=(M.to_3x3()@Vector((0,0,-1))).normalized()
+        near=9;who=None
+        for d in DIRS+[fw]:
+            r=_cast(dg,o,d,.6)
+            if r and (r[0]-o).length<near: near=(r[0]-o).length;who=r[2].name
+        ins=None;a_=_cast(dg,o,fw,50);b_=_cast(dg,o,-fw,50)
+        if a_ and b_ and a_[2]==b_[2] and a_[1].dot(fw)>0 and b_[1].dot(-fw)>0 and a_[2].type=='MESH' and len(a_[2].data.polygons)>6: ins=a_[2].name
+        if near<CAMC or ins: CAMBAD.append((f,near,who,ins));EV.add(f)
 out=['PHYSCHECK '+D+' / '+SF+'  (frames 0-%d step %d)'%(NF-1,STEP),'']
 out.append('== CAST (confirm each against the narration: age, race, era, props) ==')
 for o in sc.objects:
@@ -140,5 +162,12 @@ for f,an,b,p,d in HOV: runs.setdefault((an,b,p),[]).append((f,d))
 for (an,b,p),L in runs.items():
     if len(L)>=4: out.append('  %s %s near %s  %d frames, e.g. f%d %.0f cm'%(an,b,p,len(L),L[len(L)//2][0],L[len(L)//2][1]*100));EV.add(L[len(L)//2][0])
 out+=['','== DECLARED CONTACTS BROKEN ==']+['  f%d %s -> %s gap %.0f cm'%(f,a,b,d*100) for f,a,b,d in CF]+(['  ok'] if not CF else [])
+out+=['','== CAMERA CLEARANCE (lens closer than %.0f cm to a surface, or inside an object) =='%(CAMC*100)]
+_r=[];prev=None
+for f,n_,w_,i_ in CAMBAD:
+    if prev is not None and f==prev+1: _r[-1][1]=f;_r[-1][2]=min(_r[-1][2],n_)
+    else: _r.append([f,f,n_,w_,i_])
+    prev=f
+out+=['  f%d-%d (%.1f-%.1fs) nearest %.1f cm to %s%s'%(a,b,(a-FB)/30,(b-FB)/30,n*100,w,('  INSIDE '+i) if i else '') for a,b,n,w,i in _r]+(['  ok'] if not _r else [])
 open(D+'/physcheck.txt','w').write('\n'.join(out));open(D+'/physcheck_frames.txt','w').write(' '.join(str(f) for f in sorted(EV)))
 print('\n'.join(out))
