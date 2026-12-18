@@ -293,3 +293,8 @@ Check the render side by side with the reference photo before using it.
 **M-061 · 2026-12-18 · Mitnick finishing pass (caught in my own final gap check).** overwriteClip() of the subscribe .mp4 on V2 also drops its linked audio on A2 and cuts the chunk sound effects underneath (37/38, 66/67). Removing the "NEWSUB" audio afterwards left 4–8 s holes in A2.
 → After placing anything with linked audio, re-lay the sound effects it touched in full, then run the gap check on EVERY track (V1 and A2: one clip per chunk starting at (N-1)*15, no gaps), not just V1.
 → Also: qnew.sh exits as soon as every line is done and qnew_end exists, so a chunk rejected AFTER it went quiet is never re-rendered. After rejecting, check the queue is still alive (`ps`) or start newchunk.sh directly.
+
+**M-062 · 2026-12-19 · Mitnick wrap-up (owner's review of the finished film).** Verdict: creative and good, but not detailed enough.
+→ **Furnish every set and prop.** Sets must look lived-in and finished, not a few basic blocks on a table. Spend the time on detail before animating.
+→ **When an idea is cut, remove it everywhere.** The red thread/rope was dropped, but it stayed in some scenes. After any "stop using X", grep every scene.py for X and re-render the chunks that still have it.
+→ **No recurring house concept across videos.** The small white/amber light orb standing in for the main character must not become the default. Each episode gets its own visual idea, drawn from its story; decide it at the concept stage and write it down.
