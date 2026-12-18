@@ -267,3 +267,13 @@ Check the render side by side with the reference photo before using it.
 → The person is shown by what they leave behind: an empty swivel chair that turns to face us, a mug, a desk lamp, a fake staff badge flipping face up, a password sticky note peeling off a terminal, a backpack filling with manuals, a computer sitting on a therapist's couch on an IV drip.
 → The off-screen person is implied by light or sound only (a night watchman's torch beam that stops on the backpack; headlights of parked sedans switching on one by one).
 → One consistent "voice" language for the whole film: the amber pulse that rides phone lines. Investigators get a cool blue trace pulse, never the red thread.
+
+**M-054 · 2026-12-18 · Mitnick render queue (caught in my own logs).** Background jobs wait for a line like `patched c41_raleigh 41 v2` in queue_done.txt. Chunk 41 already had v2–v4 from an earlier session, so the chunk 39 job matched the old line and started at once, in parallel. Earlier the same mistake left chunk 17 with 24 of 450 frames and a job waiting forever.
+→ Before choosing a version number: `ls chunk_NN_*` and `grep cNN queue_done.txt`. Use the first version that appears in neither.
+→ Any job that waits for frames must also have a way to fail; check `ls frames | wc -l` before trusting it.
+
+**M-055 · 2026-12-18 · Mitnick c55/c57/c60 (caught in my own draft stills).** Scenes inherited from the doll era keep doll-scale props (desk phones at 1.2–1.5 on 1.2 m desks) and doll-driven animation (a handset keyed to a hand that is gone, left hanging in mid-air).
+→ When a person is removed, check every prop and key that served them: rescale props to the furniture (desk phone ≈ .4–.8), and delete or re-aim any key that only made sense with a hand.
+
+**M-056 · 2026-12-18 · Mitnick c17 (caught in audit).** "3 YEARS" stood behind the leash post, so the post and padlock hid letters from the camera. Moving the text sideways cut it at the frame edge.
+→ Title text must not share a sightline with foreground props: lift it above them or put it clear of them, then check the frames where the camera is lowest.
