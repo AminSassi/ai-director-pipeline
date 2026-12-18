@@ -233,3 +233,12 @@ Check the render side by side with the reference photo before using it.
 
 **M-051 · 2026-12-18 · Mitnick c06/c08.** Booleans: a cutter with inverted winding produced a hollow bus with no inside faces, and un-hiding a parent's children also showed its hidden boolean cutters (black diamonds on the key).
 → After every boolean, count the inside faces. When showing a prop, show only children that are not cutters.
+
+**M-052 · 2026-12-18 · Mitnick c14/c17 (caught in my own draft stills).** `grow()` animates an object's scale from 0 to 1, so it silently threw away the size I gave a prop (payphone .26 → 1.0, padlock .16 → 1.0): props popped in at full size, towering over the map.
+→ Never call grow/popup on an object that carries its own scale. Put it under an empty parent and grow the parent.
+→ Check: in the draft sheet, every grown prop is compared with its neighbours for size, not only for presence.
+
+**M-053 · 2026-12-18 · Mitnick c09–c17 rebuild (owner's "no 3D people, tell it with objects").** What worked, so do it by default:
+→ The person is shown by what they leave behind: an empty swivel chair that turns to face us, a mug, a desk lamp, a fake staff badge flipping face up, a password sticky note peeling off a terminal, a backpack filling with manuals, a computer sitting on a therapist's couch on an IV drip.
+→ The off-screen person is implied by light or sound only (a night watchman's torch beam that stops on the backpack; headlights of parked sedans switching on one by one).
+→ One consistent "voice" language for the whole film: the amber pulse that rides phone lines. Investigators get a cool blue trace pulse, never the red thread.
