@@ -1,0 +1,267 @@
+1
+00:00:00,000 --> 00:00:15,000
+On Christmas Day, 1994, someone broke into the computers of one of the best security experts in America. 52 days later, that same expert helped the FBI find and arrest the man they believed was behind it,
+
+2
+00:00:15,000 --> 00:00:30,000
+in a quiet apartment in Raleigh, North Carolina. The intruder had picked the one victim in the country who knew exactly how to hunt him down. His name was Kevin Mitnick. For more than two years, he had been a fugitive, moving through
+
+3
+00:00:30,000 --> 00:00:45,000
+phone networks and computer systems that were supposed to be locked. Prosecutors would later accuse him of causing millions of dollars in damage to some of the biggest technology companies on Earth. His supporters would launch a campaign demanding his freedom. And one
+
+4
+00:00:45,000 --> 00:01:00,000
+of the strangest claims of the whole case would be the idea that he could start a nuclear war with nothing more than a pay phone and his own voice. This is the story of how a teenager who loved to trick the system became the most famous hacker in
+
+5
+00:01:00,000 --> 00:01:15,000
+America, how a single Christmas break-in ended his run, and what was really behind the legend. Kevin David Mitnick was born on August 6th, 1963, in Los Angeles. His parents divorced when he was three,
+
+6
+00:01:15,000 --> 00:01:30,000
+and his mother raised him. Long before he ever touched a computer, he discovered something about the world around him. Systems are built by people, and people can be persuaded. At 12 years old, he wanted to ride the Los Angeles buses for
+
+7
+00:01:30,000 --> 00:01:45,000
+free. So he talked to a bus driver and got the man to tell him where to buy the same kind of hole punch used on transfer slips. Then he collected used transfers that had been thrown away, punched them himself, and rode wherever he wanted.
+
+8
+00:01:45,000 --> 00:02:00,000
+Nobody broke a lock, nobody was hurt. A kid had simply asked the right question in the right way. That idea would follow him for the rest of his life. Later, the world would have a name for it, social engineering. He would call a
+
+9
+00:02:00,000 --> 00:02:15,000
+company, pretend to be an employee from another department, use the right words and the right confidence, and walk away with a password or a piece of information that should never have been shared. The technology was often the easy part. The weak point was human
+
+10
+00:02:15,000 --> 00:02:30,000
+trust. As a teenager, he was already in trouble for it. He was caught taking technical manuals from a Pacific Bell office in Los Angeles, the phone company that ran the network he was obsessed with. Most kids his age were learning to drive.
+
+11
+00:02:30,000 --> 00:02:45,000
+Kevin Mitnick was learning how the biggest machine in the world, the telephone system, really worked. In 1979, at 16, he gained access to a computer system called the Ark, used by Digital Equipment Corporation,
+
+12
+00:02:45,000 --> 00:03:00,000
+one of the giant computer companies of that era, to develop its operating system. He copied the company's software. And it would not be the last time he went after that company. In 1987 and 1988, Mitnick and a close
+
+13
+00:03:00,000 --> 00:03:15,000
+friend named Lenny DiCicco went back after Digital Equipment, night after night, launching their attacks partly from the small company in Calabasas, California, where DiCicco worked. Their target was source code, the secret heart of
+
+14
+00:03:15,000 --> 00:03:30,000
+the company's operating system. Scientists at Digital's lab noticed the attacks, but tracing them was another story. Mitnick was manipulating the phone network itself to hide where the calls were really coming from. He was almost impossible to catch
+
+15
+00:03:30,000 --> 00:03:45,000
+from the outside. So the end came from the inside. In December 1988, Lenny DiCicco went to Digital's security staff and the FBI. Then, he arranged to meet Mitnick in a parking lot. When Mitnick arrived,
+
+16
+00:03:45,000 --> 00:04:00,000
+federal agents were waiting. The person who knew his secrets best was the one who handed him over. The case drew national attention for a reason no one expected. As part of an unusual plea deal, Mitnick agreed to one year in prison and a
+
+17
+00:04:00,000 --> 00:04:15,000
+counseling program for what was described as an addiction to computers. It was one of the first times a hacker had been treated by a court almost like an addict. He was also placed on three years of supervised release. For most people, that would have been
+
+18
+00:04:15,000 --> 00:04:30,000
+the end of the story. For Kevin Mitnick, it was the beginning of a much bigger one. Near the end of that supervised release, investigators said he had broken into Pacific Bell's voicemail systems. A warrant was issued. And Kevin Mitnick
+
+19
+00:04:30,000 --> 00:04:45,000
+did something that turned a hacker into a manhunt. He ran. And the way he ran tells you everything about him. Before he disappeared, in 1992, Mitnick became suspicious of a new hacker friend who called himself Eric.
+
+20
+00:04:45,000 --> 00:05:00,000
+Eric was secretive, never gave out his number, and asked a lot of questions. By Mitnick's own account, he broke into the local cell phone company and used its records to see which phones in Los Angeles were calling this man. In his telling, the trail led
+
+21
+00:05:00,000 --> 00:05:15,000
+to the government. Eric was an informant, sent to trap him. The hunter had been spotted before he could even begin. For about two and a half years, he lived as a fugitive. According to the Justice Department, during that time, he got into
+
+22
+00:05:15,000 --> 00:05:30,000
+dozens of computer networks, used cloned cell phones to hide where he really was, copied proprietary software, and read private emails. The companies named in the case read like a list of the biggest names in technology at the time. Motorola,
+
+23
+00:05:30,000 --> 00:05:45,000
+Nokia, Sun Microsystems, Fujitsu, Novell, and NEC. Much of what he went after was source code, the secret instructions behind cell phones and computer systems. For a while, he hid in Denver, Colorado.
+
+24
+00:05:45,000 --> 00:06:00,000
+He gave himself a new name, Eric Weiss. It was not a random choice. Erik Weisz was the birth name of Harry Houdini, the greatest escape artist who ever lived, and Mitnick later said it was his tribute to his favorite magician.
+
+25
+00:06:00,000 --> 00:06:15,000
+Under that name, he got a job at a law firm, working with the office computers. His co-workers had no idea the quiet computer guy was one of the most wanted men in America. From Denver, in 1992, he went after one of the most advanced cell
+
+26
+00:06:15,000 --> 00:06:30,000
+phones of the time, the Motorola MicroTAC Ultra Lite. He wanted its source code so he could change the identifying data on his own phone and stay invisible to anyone listening. He did not need a sophisticated attack. He picked up the phone, called
+
+27
+00:06:30,000 --> 00:06:45,000
+Motorola, asked for the people working on the project, and talked his way from one employee to the next until someone agreed to send him the code. A secret worth a fortune to Motorola, handed over because a stranger on the phone sounded like he belonged.
+
+28
+00:06:45,000 --> 00:07:00,000
+Then, on July 4th, 1994, his name landed in the New York Times. Reporter John Markoff wrote about the hacker who was still on the run from several law enforcement agencies. Overnight, Kevin Mitnick was no longer just a problem for a
+
+29
+00:07:00,000 --> 00:07:15,000
+few investigators. He was a national story. His supporters would later argue that Markoff's articles exaggerated what he had done, and that the media helped turn a hacker into a monster. Either way, the pressure to catch him had never been higher.
+
+30
+00:07:15,000 --> 00:07:30,000
+Eventually, he moved again, this time to Raleigh, North Carolina, under another name, Glenn Case. He was not stealing money from bank accounts. That is one of the details that made this case so unusual. Later, he would describe his crimes as simple
+
+31
+00:07:30,000 --> 00:07:45,000
+trespass. In his words, he wanted to know as much as he could find out about how phone networks worked. At one point, investigators found a file on his computer containing about 20,000 credit card numbers, but there was no evidence
+
+32
+00:07:45,000 --> 00:08:00,000
+that he ever used any of them. To his supporters, he was a curious mind who went too far. To prosecutors, he was one of the most dangerous intruders the country had ever chased. But a fugitive who lives inside phone lines leaves
+
+33
+00:08:00,000 --> 00:08:15,000
+traces. And on December 25th, 1994, someone made a choice that would bring the whole chase to an end. While most of America was opening presents, an intruder launched an attack against the home computer systems of a man
+
+34
+00:08:15,000 --> 00:08:30,000
+named Tsutomu Shimomura in San Diego. Shimomura was a physicist and a senior research fellow at the San Diego Supercomputer Center. He was also one of the top computer security experts in the country. The attack used a technique that,
+
+35
+00:08:30,000 --> 00:08:45,000
+at the time, existed mostly on paper. The intruder faked the identity of a trusted computer, predicted how the target machine would respond, and slipped inside without ever seeing the replies directly. It was clever. It was also a
+
+36
+00:08:45,000 --> 00:09:00,000
+terrible mistake. The day after Christmas, Shimomura got a call from a colleague. His machines had been broken into. Files had been taken. According to a federal official involved in the case, Shimomura had followed Mitnick's exploits with interest for
+
+37
+00:09:00,000 --> 00:09:15,000
+a long time, but he only decided to get personally involved after the intrusion landed on his own computers. Now, it was personal. If you're enjoying this story, take one second to subscribe to Verion Story. We dig into real hacker
+
+38
+00:09:15,000 --> 00:09:30,000
+cases and manhunts like this one. And the next part is where the hunter starts closing in. Shimomura did not wait for the case to move through normal channels. Working alongside the FBI and New York Times reporter John Markoff, he started following the trail
+
+39
+00:09:30,000 --> 00:09:45,000
+himself. Together with the FBI, he set up round- the-clock monitoring, waiting for the intruder to come back and touch the stolen files again. Every return visit left another clue. The trail ran through internet service providers, through local
+
+40
+00:09:45,000 --> 00:10:00,000
+and long-distance phone companies, and through at least two cellular carriers. Remember those cloned cell phones Mitnick used to stay invisible? In the end, they helped give him away. Investigators used cellular signal tracking to narrow the search, street
+
+41
+00:10:00,000 --> 00:10:15,000
+by street, until it pointed to one apartment complex in Raleigh, North Carolina. Shimomura later said that it took only about four days of intense work in California to trace Mitnick to Raleigh. On February 15th, 1995,
+
+42
+00:10:15,000 --> 00:10:30,000
+FBI agents arrested Kevin Mitnick in his apartment. Inside, they found cloned cell phones, more than 100 cloned phone codes, and false identification. Shimomura was there. Fifty-two days after
+
+43
+00:10:30,000 --> 00:10:45,000
+Christmas, the hunter and the hunted were finally in the same place. Soon after, the two men stood in the same federal courtroom. Mitnick, 31 years old, in handcuffs, unable for the first time in more than two years to reach a keyboard.
+
+44
+00:10:45,000 --> 00:11:00,000
+Across the room, the man whose computer he was accused of breaking into. The capture made headlines everywhere. And that is where the second story begins. The story of what happened after the arrest. For many people, it became
+
+45
+00:11:00,000 --> 00:11:15,000
+even more controversial than the hacking itself. Mitnick was charged with 14 counts of wire fraud, eight counts of possessing unauthorized access devices, and further charges including intercepting communications, unauthorized access to a federal
+
+46
+00:11:15,000 --> 00:11:30,000
+computer, and causing damage to a computer. He was held without bail. And then he waited. Not for weeks, for years. He spent about four and a half years in custody before his case was resolved. During that
+
+47
+00:11:30,000 --> 00:11:45,000
+time, he also spent months in solitary confinement. Why? This is where the legend comes in. Mitnick said that law enforcement had convinced a judge that he could start a nuclear war by whistling into a payphone. Years later,
+
+48
+00:11:45,000 --> 00:12:00,000
+the CEO of the security company where Mitnick worked described the same story, saying officials feared he could trigger a missile launch just by whistling into a phone. It sounds impossible. And that is exactly why it became famous. There is no public
+
+49
+00:12:00,000 --> 00:12:15,000
+evidence that he could do anything like that. But the story came to represent how much fear his name created at a time when most people did not understand computers at all. Outside the prison walls, a movement was growing. Supporters launched a campaign
+
+50
+00:12:15,000 --> 00:12:30,000
+called Free Kevin. They argued that his punishment was excessive, that many of the charges were inflated, and that the companies were claiming losses that never really happened. Even mainstream reporting after his death noted that federal prosecutors had difficulty
+
+51
+00:12:30,000 --> 00:12:45,000
+gathering evidence of major crimes. In March 1999, Mitnick made a deal. He pleaded guilty to four counts of wire fraud, two counts of computer fraud, and one count of illegally intercepting a wire communication. He
+
+52
+00:12:45,000 --> 00:13:00,000
+admitted that he broke into computer systems and stole software belonging to companies including Motorola, Novell, Fujitsu, and Sun Microsystems. In August 1999, Judge Mariana Pfaelzer sentenced him to 46 months
+
+53
+00:13:00,000 --> 00:13:15,000
+in prison, plus another 22 months for violating his earlier supervised release. Because of all the time he had already spent behind bars, the end was finally close. On January 21, 2000, Kevin
+
+54
+00:13:15,000 --> 00:13:30,000
+Mitnick walked out of prison. He had been in custody for nearly five years. But freedom came with rules that seemed almost unbelievable. Until 2003, he was under supervised release and the court restricted his access to computers
+
+55
+00:13:30,000 --> 00:13:45,000
+and communication technology. At first, he was limited to landline phones. The most famous hacker in the world was not even allowed to freely use the tools he had built his life around. He was also barred from profiting for seven years from
+
+56
+00:13:45,000 --> 00:14:00,000
+films or books about his crimes. Then something happened that few people expected. The man the government had chased across the country started working for the other side. When he spoke before Congress, he described how years earlier,
+
+57
+00:14:00,000 --> 00:14:15,000
+before 1992, he had used nothing but phone calls to get information out of the IRS and the Social Security Administration. He called employees, sounded like he belonged, and got them to reveal the names of their computer systems and the commands they used
+
+58
+00:14:15,000 --> 00:14:30,000
+to pull protected taxpayer information. Government agencies, he was telling lawmakers, could be breached by a voice on the phone. In 2002, he co- founded a security company. He later ran his own firm, Mitnick Security Consulting,
+
+59
+00:14:30,000 --> 00:14:45,000
+and testified before a committee of the U.S. House of Representatives. He became chief hacking officer at KnowBe4, a company that trains employees to recognize the same tricks he once used. Companies paid him to break into their systems legally so
+
+60
+00:14:45,000 --> 00:15:00,000
+they could fix the holes before someone else found them. He wrote books about the art of deception and the art of intrusion, and his memoir was titled Ghost in the Wires, My Adventures as the World's Most Wanted Hacker. The skill had never changed,
+
+61
+00:15:00,000 --> 00:15:15,000
+only the side he was playing on. In 2022, he married Kimberley, an Australian woman he had met in Australia, and together they ran a penetration testing business. Life, for the first time in a long time, looked calm.
+
+62
+00:15:15,000 --> 00:15:30,000
+It did not last. Kevin Mitnick was diagnosed with pancreatic cancer. After a 14-month battle, he died on July 16th, 2023. He was 59 years old. At the time of his death, his
+
+63
+00:15:30,000 --> 00:15:45,000
+wife was pregnant with their first child, a son he would never meet. So who was Kevin Mitnick? A criminal who stole software from some of the biggest companies in the world and admitted it in federal court? A curious kid who never
+
+64
+00:15:45,000 --> 00:16:00,000
+stopped asking how things worked and who paid for it with nearly five years of his life? Or a warning, the first real proof that the weakest part of any security system is not the computer, but the person sitting in front of it?
+
+65
+00:16:00,000 --> 00:16:15,000
+Maybe he was all three. What we know for sure is this. The boy who rode Los Angeles buses for free by asking one bus driver the right question grew up to show the world that a single phone call can be more powerful than any line of code.
+
+66
+00:16:15,000 --> 00:16:30,000
+And the one time he chose the wrong target, on a quiet Christmas day in 1994, the system finally found him. If this story kept you watching until the end, subscribe to Verion Story and turn on notifications.
+
+67
+00:16:30,000 --> 00:16:36,640
+And tell us in the comments, was Kevin Mitnick a dangerous criminal or a curious mind who was punished too hard?
