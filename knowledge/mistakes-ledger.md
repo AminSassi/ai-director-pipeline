@@ -333,3 +333,10 @@ The film had to be re-rendered and re-exported.
 **M-065 · 2026-12-19 · Filee tutorial (owner: "no bro take it and go edi", then "oculante is done bro edit filee").** I parked a finished recording and waited because another session held the Premiere connector, even though that session was idle and its edit was already rendered.
 → **The standing rule:** when the owner says to edit and the connector (port 8097) is held by an IDLE session whose work is done (its export is on disk), take it: stop that session's own server.js node process and let this session's server reconnect. Don't offer "wait" as the default.
 → Still ask first only if the other session is actively editing (running turn or an unexported cut).
+
+**M-065 · 2026-12-20 · Owner rule: heavy projects live on D:, not C: (desktop PC).** The Mitnick film kept its 12 GB working folder on the C: Desktop while the renders sat on D:, so C: filled up and the cleanup had to cover two drives.
+→ **On the owner's desktop PC,** create every heavy project folder on D: from the first file. Heavy means film or episode work, renders, frames, audio, Premiere projects, exports and caches. Example: `D:\Work\<Project>\`.
+  - Never put heavy work on C:, including the Desktop.
+  - Only small things go on C:: repos, scripts and notes.
+→ **On the laptop** this rule does not apply. If there is no D: drive, ask the owner where heavy work should go.
+→ Final deliverables go where the owner asks. Before putting a big file on the C: Desktop, ask first.
