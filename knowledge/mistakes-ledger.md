@@ -328,7 +328,7 @@ The film had to be re-rendered and re-exported.
   - **nothing else.** No logo, no title, no added text. The owner rejected an added logo and a "HE HACKED THE WRONG MAN" title: never add elements that weren't asked for.
   - Add `setsar=1`.
 → **Before saying it's ready:** check a contact sheet (one frame every 4 s) and do a full `-f null` decode.
-→ Reusable script: `Desktop/<Film>/09_short/build.py`.
+→ Reusable script: `tools/make_short.py` in this repo.
 
 **M-065 · 2026-12-19 · Filee tutorial (owner: "no bro take it and go edi", then "oculante is done bro edit filee").** I parked a finished recording and waited because another session held the Premiere connector, even though that session was idle and its edit was already rendered.
 → **The standing rule:** when the owner says to edit and the connector (port 8097) is held by an IDLE session whose work is done (its export is on disk), take it: stop that session's own server.js node process and let this session's server reconnect. Don't offer "wait" as the default.
