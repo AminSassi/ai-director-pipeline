@@ -340,3 +340,7 @@ The film had to be re-rendered and re-exported.
   - Only small things go on C:: repos, scripts and notes.
 → **On the laptop** this rule does not apply. If there is no D: drive, ask the owner where heavy work should go.
 → Final deliverables go where the owner asks. Before putting a big file on the C: Desktop, ask first.
+
+**M-066 · 2026-12-23 · Prompt updates (owner: "did you read the whole page and follow exactly what Anthropic said? ... don't ask me, just fix").** Asked to update the prompts from Anthropic's Opus 5.6 guide, I offered three of its fixes in a question and applied one, without saying what I had decided about the rest.
+→ When the owner gives a guide to apply, go through EVERY item in it, apply each one that fits in the guide's exact words and place, and list the ones that don't fit with the reason. Don't make the owner choose.
+→ Check: the report has one line for every item in the guide.

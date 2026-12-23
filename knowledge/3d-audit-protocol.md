@@ -1,5 +1,7 @@
 # 3D / Motion-Graphics Audit Protocol (fixed algorithm)
 
+Make visuals look better.
+
 Written 2026-12-18 after the Kevin Mitnick correction round (ledger M-041 to M-046).
 Every 3D or motion-graphics chunk passes these gates IN ORDER. No gate is skipped to save time:
 a skipped check costs the owner hours of renders.
