@@ -344,3 +344,9 @@ The film had to be re-rendered and re-exported.
 **M-066 · 2026-12-23 · Prompt updates (owner: "did you read the whole page and follow exactly what Anthropic said? ... don't ask me, just fix").** Asked to update the prompts from Anthropic's Opus 5.6 guide, I offered three of its fixes in a question and applied one, without saying what I had decided about the rest.
 → When the owner gives a guide to apply, go through EVERY item in it, apply each one that fits in the guide's exact words and place, and list the ones that don't fit with the reason. Don't make the owner choose.
 → Check: the report has one line for every item in the guide.
+
+**M-067 · 2026-12-24 · Explainer Shorts voice (owner: "you're not doing the whole video again. You just generate the voiceover and put it in Premiere Pro in the voice line"; "I don't want no commercial use license").** The owner had to spell out that a new voice does not mean a new video, and a voice model with a non-commercial licence had been set up.
+→ **A voice change touches the voice and the captions only.** Fit the new voice into the old timing; never re-render the picture.
+→ **Check the licence of any voice or AI model first.** Videos are published, so only use models that allow commercial use.
+→ Let the owner hear a short sample before recording everything.
+→ **Check for rushed lines.** Fitting short sentences into the old slots squeezed "Idea three." to 4x speed, and the export check still said PASS. Never speed a sentence up more than 1.12x; let it push the next one a little.
