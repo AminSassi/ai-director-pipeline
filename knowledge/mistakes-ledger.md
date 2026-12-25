@@ -362,3 +362,11 @@ The film had to be re-rendered and re-exported.
 
 **M-070 · 2026-12-25 · Core 3D character (owner: "Just do one man ... Let's fix everything in one character, then we will make the examples").** Ten variations of an unapproved base would have copied every fault ten times.
 → **One character until the owner approves it.** Only then make the woman, the old man, the worker and the rest from it.
+
+**M-071 · 2026-12-25 · Core 3D character (owner: "his eyebrows and face and clothes doesnt look detailed").** The man was shown with smooth plastic skin, thick drawn-on brows, and shirt and trousers in one flat colour.
+→ **Skin, brows and cloth need real surface detail before the owner sees them.** Skin: pores, uneven colour, redness, creases, beard shadow. Brows: separate fine hairs. Clothes: weave, seams, stitching, pockets.
+→ Check: take close-ups of the face, shirt, belt and shoes in the real viewer, not only in the Blender render. The viewer showed the skin far too dark and a line down the face that the render did not.
+
+**M-072 · 2026-12-25 · Core 3D character (owner: "also arms folded is wrong look his hands").** In the folded-arms move the hands were stiff, stood off the arms, and a finger poked through the sleeve. The check had only measured how deep a hand went in, not whether it rested on anything.
+→ **When a hand rests on his own body, solve it like a grip:** palm and fingers lie on the sleeve, fingers together, thumb clear.
+→ Check: look at both hands close up from the front, left and right in every move where he touches himself.
