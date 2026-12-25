@@ -59,6 +59,22 @@ Then render draft stills every 0.5 s across the whole chunk, not only at camera 
 Any line in those lists is fixed and the check re-run. Proven 2026-12-18: on the old c09 it caught the vault door passing
 through the password card at frame 198, and floating people, none of which showed on the thumbnail sheets.
 
+## Gate 4b: Whole-body contact check (every scene with a character, ledger M-074)
+
+```
+python tools/contact_audit.py scene_or_character.glb [--moves Sit,Walk] [--closet closet.glb --wear Top_Tee,Bottom_Jeans,Shoes_Flats]
+```
+It tests the finished `.glb`, exactly what is shown: every body part, hair and garment against every object, against the rest
+of the body and against the floor, in every frame. Any `FAIL` (exit code 1) is fixed at its cause and the check is run again.
+**A failing move or scene is not shown to the owner.**
+
+- Objects are nodes named `Prop_<Name>`. Each clip lists the objects it shows in `extras.props`.
+- The character uses the core bone names (`thigh.L`, `forearm.R`, `head`...). Another rig needs its names added in `part()`, or nothing is tested.
+- It needs one character per file. For two people together, also look at them close up and use Gate 4.
+- After a change of clothes, run it again with those clothes. Garments other than the tested set first go through `tools/closet_fit.py`.
+- Hair bones named `hair..1`, `hair..2` (root to tip) are also tested for shape: a bend over 60 degrees fails.
+- The check cannot see gaps or torn edges. Look close up at wrists, ankles, hems and soles in every new garment.
+
 ## Gate 5: Full-size stills, looked at one by one
 
 Render at full 1920×1080 every frame listed in `physcheck_frames.txt`, plus one frame every 3 s. Open each one at full size and answer:

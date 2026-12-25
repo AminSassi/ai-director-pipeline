@@ -375,6 +375,19 @@ The film had to be re-rendered and re-exported.
 → **A variant needs its own design, not the base with new numbers.** Decide face, figure, hair, clothes, shoes, stance and walk for that person before building.
 → Check: view the character small, from the front, side and from above, and compare it next to the base. If only the hair tells them apart, it is not done.
 
+**M-074 · 2026-12-25 · Core 3D characters, and every 3D video before them (owner: "look at her leg interfiring the chair... You do the audit and you pass it every time... No stuff interfering each other").** Her leg went through the chair while standing up. The old check only measured the hands against the held object and the shoes against the floor, so it passed. The new check, run on the approved man, found legs in the chair, a forearm in the belly while sitting, hands sunk into the box and thighs through each other in the throw.
+→ **Nothing goes through anything, and the whole body is tested, not only the hands.** Run `tools/contact_audit.py model.glb` on the finished file: every body part, hair and garment against every object, against the rest of the body and against the floor, in every frame of every move. It exits with an error on any fault. A move that fails is not shown to the owner.
+→ Fix the cause, not the frame. Recorded motion knows nothing about our chair, clothes or body width: plant the feet, seat the hips on the real seat, rest the hands on the real thigh, clear the arms against the clothes as they hang.
+→ When the closet changes, test again with the new clothes: `--closet closet.glb --wear Top_X,Bottom_Y,Shoes_Z`.
+→ Check: also look at sitting, holding and fast moves close up. If the check passes and the eye sees a fault, the check is wrong: extend it. If it fails and the eye sees nothing, find out why before touching a limit: a thin collar edge looked like a 40 mm fault until the check tested whether the two surfaces really cross.
+→ Moves are solved for one set of clothes. Thicker clothes on the same moves go into the chair, the floor and the other arm. Fit every other garment to the tested set where something touches (`tools/closet_fit.py`), then test each outfit.
+
+**M-075 · 2026-12-25 · Core 3D woman (owner: "why a small fraction of her hair is going down under shirt").** Some ponytail strands were 146 cm long and ran under the shirt to the floor. A bug in the hair builder, and nothing measured hair.
+→ **Hair is tested like a body part:** no strand longer than it should be, none under the clothes. It collides with the clothes as they move, not with a stiff copy of the body, and the tips count too. A solver that avoids the body by folding the hair passes the overlap test and looks like a horn, so the check also fails a lock that bends more than 60 degrees.
+
+**M-076 · 2026-12-25 · Core 3D woman (owner: "her breasts, her waist, her ass should be, feminine... It looks like a man... We're not making all characters with the same clothes").** The figure was still too straight and she wore the man's clothes.
+→ **A woman gets a woman's figure (bust, narrow waist, round hips), and characters do not share one set of clothes.** Clothes come from the closet in the Character Studio: pieces and colours are chosen per character and saved as named outfits. Every new character gets an outfit of their own.
+
 **M-077 · 2026-12-25 · Studying reference videos (owner: "I always give you videos and stories and you analyze them fast. Please take your time").** Reference videos were skimmed and summed up in general words.
 → **Study references one by one, whole, before any conclusion:** full story with times, every step, picture, sound, why it works, what is weak. Then take only the soul: no names, characters, jokes or faults.
 → Check: the write-up has a separate, specific entry for every single video, with measured numbers kept apart from opinion.
