@@ -401,3 +401,7 @@ The film had to be re-rendered and re-exported.
 **M-079 · 2026-12-25 · The priest (owner: "some characters like the priest has some white thing on his neck").** The clergy collar was a white square floating on the bare neck of an open shirt. The full-body picture was too small to show it, and the close-up was passed.
 → **A costume piece must read as what it is, on the right garment:** the white tab sits on the neck band of a closed black top and moves with the cloth.
 → Check: look at every character up close (head and shoulders) before showing a cast, not only the full figure.
+
+**M-080 · 2026-12-25 · Holding and sitting in the weird stories (owner: "the man sitting on the couch, his legs interfering the couch... when she held that pregnancy test, you do some errors with holding stuff... don't do that again").** Grips and sitting poses had been fitted and tested on a few objects (cup, paper, phone, one chair). The stories then reused those poses on new objects (a couch, a pregnancy test) that were never fitted or checked. A pass on one object says nothing about another. The videos stay as they are; the owner is posting them.
+→ **Every new object gets its own fit:** a held thing gets its own finger pose for its real size and shape; a seat gets its own sitting pose for its real seat height, depth, front edge and arms.
+→ Check: run the contact check in the actual scene, with that object, on every frame, then look close up at the hand or the legs. No object enters a story on a pose made for another one.
