@@ -393,3 +393,11 @@ The film had to be re-rendered and re-exported.
 **M-077 · 2026-12-25 · Studying reference videos (owner: "I always give you videos and stories and you analyze them fast. Please take your time").** Reference videos were skimmed and summed up in general words.
 → **Study references one by one, whole, before any conclusion:** full story with times, every step, picture, sound, why it works, what is weak. Then take only the soul: no names, characters, jokes or faults.
 → Check: the write-up has a separate, specific entry for every single video, with measured numbers kept apart from opinion.
+
+**M-078 · 2026-12-25 · Characters of the 15 weird stories (owner: "don't make the same exact face... in the same story, you just change his skin color or make him wear glasses or change his clothes... is bad").** Every man in a story had the same face and every woman had the same face, told apart only by skin tone, glasses, moustache and clothes.
+→ **Inside one story everybody has their own face:** other jaw, nose, eyes, brows, mouth, head shape and hair. Skin tone, glasses and clothes do not count as a different person. The same face may come back in another story, in other clothes. The same person in one story keeps their face when they change clothes.
+→ Check: list the cast of the story with the face number of each (`library/people.json`), no number twice for two people, then look at all heads side by side in one colour of clothes. If two could be brothers, change one.
+
+**M-079 · 2026-12-25 · The priest (owner: "some characters like the priest has some white thing on his neck").** The clergy collar was a white square floating on the bare neck of an open shirt. The full-body picture was too small to show it, and the close-up was passed.
+→ **A costume piece must read as what it is, on the right garment:** the white tab sits on the neck band of a closed black top and moves with the cloth.
+→ Check: look at every character up close (head and shoulders) before showing a cast, not only the full figure.
