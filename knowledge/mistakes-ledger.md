@@ -374,3 +374,7 @@ The film had to be re-rendered and re-exported.
 **M-073 · 2026-12-25 · Core 3D woman (owner: "She doesn't look feminine enough").** The first woman was the approved man reshaped: a female body, but still his square shoulders, wide jaw, shirt, belt, lace-up shoes, stance and walk, with hair pulled flat. The checks covered seams, grips and gaps, and never asked "does she read as a woman at a glance?".
 → **A variant needs its own design, not the base with new numbers.** Decide face, figure, hair, clothes, shoes, stance and walk for that person before building.
 → Check: view the character small, from the front, side and from above, and compare it next to the base. If only the hair tells them apart, it is not done.
+
+**M-077 · 2026-12-25 · Studying reference videos (owner: "I always give you videos and stories and you analyze them fast. Please take your time").** Reference videos were skimmed and summed up in general words.
+→ **Study references one by one, whole, before any conclusion:** full story with times, every step, picture, sound, why it works, what is weak. Then take only the soul: no names, characters, jokes or faults.
+→ Check: the write-up has a separate, specific entry for every single video, with measured numbers kept apart from opinion.
