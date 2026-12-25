@@ -405,3 +405,11 @@ The film had to be re-rendered and re-exported.
 **M-080 · 2026-12-25 · Holding and sitting in the weird stories (owner: "the man sitting on the couch, his legs interfering the couch... when she held that pregnancy test, you do some errors with holding stuff... don't do that again").** Grips and sitting poses had been fitted and tested on a few objects (cup, paper, phone, one chair). The stories then reused those poses on new objects (a couch, a pregnancy test) that were never fitted or checked. A pass on one object says nothing about another. The videos stay as they are; the owner is posting them.
 → **Every new object gets its own fit:** a held thing gets its own finger pose for its real size and shape; a seat gets its own sitting pose for its real seat height, depth, front edge and arms.
 → Check: run the contact check in the actual scene, with that object, on every frame, then look close up at the hand or the legs. No object enters a story on a pose made for another one.
+
+**M-081 · 2026-12-25 · Kept making characters after the cast was enough (owner: "didn't we already do the characters? I think that's enough... you're wasting credits on the worker").** Four approved people were done, and a background worker was still building more variants nobody had asked for.
+→ **When the cast is approved, stop.** The next credits go to a story, not to more variants. No background worker on anything the owner has not asked for.
+→ Check: before starting a worker, point to the owner's sentence that asks for it.
+
+**M-082 · 2026-12-25 · Found by us while building the story engine: a check that says "clean" can be wrong.** Hands stopped 10 cm short of the body and passed, because a hovering hand touches nothing. Later the check graded an old recording because the new one had timed out.
+→ A touch must be measured as a touch (too far is a fault too), and old recordings are deleted before a new one starts.
+→ Check: when a number does not move at all after a fix, doubt the check first. Always look at a close-up as well.
