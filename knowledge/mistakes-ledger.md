@@ -370,3 +370,7 @@ The film had to be re-rendered and re-exported.
 **M-072 · 2026-12-25 · Core 3D character (owner: "also arms folded is wrong look his hands").** In the folded-arms move the hands were stiff, stood off the arms, and a finger poked through the sleeve. The check had only measured how deep a hand went in, not whether it rested on anything.
 → **When a hand rests on his own body, solve it like a grip:** palm and fingers lie on the sleeve, fingers together, thumb clear.
 → Check: look at both hands close up from the front, left and right in every move where he touches himself.
+
+**M-073 · 2026-12-25 · Core 3D woman (owner: "She doesn't look feminine enough").** The first woman was the approved man reshaped: a female body, but still his square shoulders, wide jaw, shirt, belt, lace-up shoes, stance and walk, with hair pulled flat. The checks covered seams, grips and gaps, and never asked "does she read as a woman at a glance?".
+→ **A variant needs its own design, not the base with new numbers.** Decide face, figure, hair, clothes, shoes, stance and walk for that person before building.
+→ Check: view the character small, from the front, side and from above, and compare it next to the base. If only the hair tells them apart, it is not done.
