@@ -382,6 +382,8 @@ The film had to be re-rendered and re-exported.
 → Check: also look at sitting, holding and fast moves close up. If the check passes and the eye sees a fault, the check is wrong: extend it. If it fails and the eye sees nothing, find out why before touching a limit: a thin collar edge looked like a 40 mm fault until the check tested whether the two surfaces really cross.
 → Moves are solved for one set of clothes. Thicker clothes on the same moves go into the chair, the floor and the other arm. Fit every other garment to the tested set where something touches (`tools/closet_fit.py`), then test each outfit.
 
+→ Added the same day, after a close look found faults the check had passed: tops through the waistband, gums through the lip while running (the face was half tied to the neck, in both characters), cloth folding over itself on the chest. **A pass is not the end: look close up at face, chest, waist, wrists and hems in the fast moves, and turn every fault the eye finds into a new test.**
+
 **M-075 · 2026-12-25 · Core 3D woman (owner: "why a small fraction of her hair is going down under shirt").** Some ponytail strands were 146 cm long and ran under the shirt to the floor. A bug in the hair builder, and nothing measured hair.
 → **Hair is tested like a body part:** no strand longer than it should be, none under the clothes. It collides with the clothes as they move, not with a stiff copy of the body, and the tips count too. A solver that avoids the body by folding the hair passes the overlap test and looks like a horn, so the check also fails a lock that bends more than 60 degrees.
 

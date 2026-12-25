@@ -1,7 +1,7 @@
-"""Last step of the closet: python closet_fit.py closet_in.glb model.glb who closet_out.glb
+"""Last step of the closet: python fit.py closet_in.glb model.glb who closet_out.glb
 The moves are solved for the default clothes. Where something touches (sleeves, back, shoulders, belly, seat, thighs, soles) no other garment may stand out further than those;
 loose tops also move with the waistband they hang over."""
-import sys,json,numpy as np,contact_audit as A   # needs contact_audit.py next to it
+import sys,json,numpy as np,contact_audit as A   # contact_audit also asks for full speed
 from scipy.spatial import cKDTree,ConvexHull
 src,mod,who,dst=sys.argv[1:5]; C=A.Glb(src); M=A.Glb(mod); b=bytearray(open(src,'rb').read()); jl=int.from_bytes(b[12:16],'little'); B0=28+jl; J=C.j
 def get(G,name):
@@ -81,5 +81,6 @@ for n in [q['name'] for q in C.N if 'mesh' in q]:
 for p in get(C,'Skin_Arms')[0]:   # the arm starts just under the short sleeve, not in the armpit
     n=next(q for q in C.N if q.get('name')=='Skin_Arms'); V=p['V']; t=np.full(len(V),9.)
     for q in 'LR': a,b_=JP[f'upperarm.{q}'],JP[f'forearm.{q}']; m=V[:,0]*a[0]>0; t[m]=((V[m]-a)@(b_-a))/((b_-a)@(b_-a))
-    F=p['F'].copy(); hide=(t[F]<.44).all(1); F[hide]=F[hide][:,:1]; ia=next(z['indices'] for z in J['meshes'][n['mesh']]['primitives'] if z['attributes']==p['a']); put(ia,F.reshape(-1,1)); print('Skin_Arms hidden',hide.sum(),'of',len(F))
+    n_=p['N']/np.maximum(np.linalg.norm(p['N'],axis=1),1e-9)[:,None]; put(p['a']['POSITION'],V-n_*(.0016*np.clip((V[:,1].min()+.040-V[:,1])/.022,0,1))[:,None])   # the arm ends just under the skin of the hand
+    F=p['F'].copy(); hide=(t[F]<.52).all(1); F[hide]=F[hide][:,:1]; ia=next(z['indices'] for z in J['meshes'][n['mesh']]['primitives'] if z['attributes']==p['a']); put(ia,F.reshape(-1,1)); print('Skin_Arms hidden',hide.sum(),'of',len(F))
 js=json.dumps(J,separators=(',',':')).encode(); js+=b' '*(-len(js)%4); body=bytes(b[20+jl:]); out=b'glTF'+(2).to_bytes(4,'little')+(20+len(js)+len(body)).to_bytes(4,'little')+len(js).to_bytes(4,'little')+b'JSON'+js+body; open(dst,'wb').write(out)

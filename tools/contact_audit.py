@@ -4,10 +4,12 @@ Tests (1) all skin, hair and clothes against every object shown in the move, (2)
 Objects = nodes named Prop_*; which ones a move shows comes from the clip's extras.props. Exit code 1 if anything goes through anything."""
 import os
 for _k in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'): os.environ[_k]='1'   # the work is split by move, not inside numpy
+try: import fullspeed   # Windows: not on the slow background cores
+except ImportError: pass
 import json,struct,sys,argparse,numpy as np
 from multiprocessing import Pool
 from scipy.spatial import cKDTree
-LIM=dict(hand=2.0,cloth=3.0,self=3.0,legs=6.0,sleeves=8.0,floor=3.0,hair=8.0,kink=60)   # millimetres that may overlap (soft contact), anything more is a fault
+LIM=dict(hand=2.0,cloth=3.0,self=3.0,legs=6.0,sleeves=8.0,floor=3.0,hair=8.0,kink=60,tuck=1.0)   # millimetres that may overlap (soft contact), anything more is a fault
 CT={5120:np.int8,5121:np.uint8,5122:np.int16,5123:np.uint16,5125:np.uint32,5126:np.float32}; NC=dict(SCALAR=1,VEC2=2,VEC3=3,VEC4=4,MAT4=16)
 class Glb:
     def __init__(s,p):
@@ -137,6 +139,16 @@ def self_masks():   # parts that already touch at rest (armpit, crotch, wrist) a
         if not len(ia) or not len(ib): SM.append(None); continue
         if b not in T: T[b]=cKDTree(P[ib])
         nb=float(os.environ.get('LEGNB','.045')) if a[:3]=='leg' and b[:3]=='leg' else .035; ia=ia[T[b].query(P[ia],distance_upper_bound=nb,workers=1)[0]>nb-1e-4] if a!='hair' else ia; SM.append((ia[::2],ib))
+def tucked():   # a top that is tucked in must stay inside the waistband
+    global TUCK; TUCK=[]; mid=lambda q:q[:,[0,2]].mean(0)
+    top=[k for k,m in enumerate(MESH) if m['name'].startswith(('Top_','Shirt'))]; bot=[k for k,m in enumerate(MESH) if m['name'].startswith(('Bottom_','Trousers'))]
+    for a in top:
+        for b in bot:
+            A,B=REST[a][0],REST[b]; N=B[1]/np.maximum(np.linalg.norm(B[1],axis=1),1e-9)[:,None]; y1=B[0][:,1].max(); c=mid(B[0][B[0][:,1]>y1-.05]); ib=np.nonzero((B[0][:,1]>y1-.13)&((N[:,[0,2]]*(B[0][:,[0,2]]-c)).sum(1)>0))[0]
+            an=lambda q:(np.degrees(np.arctan2(q[:,2]-c[1],q[:,0]-c[0]))%360//10).astype(int); h=np.array([B[0][ib][an(B[0][ib])==k,1].max(initial=0) for k in range(36)]); L=MESH[a]['lab']; ia=np.nonzero((L!='')&~np.char.startswith(L.astype(str),('arm'))&(A[:,1]<h[an(A)]-.006)&(A[:,1]>y1-.12)&np.isin(L,['torso','legL','legR'])&np.isin(np.arange(len(L)),MESH[a]['tri']))[0]   # only cloth that is drawn
+            if len(ia)<200: continue
+            d,i=cKDTree(B[0][ib]).query(A[ia],k=4); e=((A[ia][:,None]-B[0][ib][i])*N[ib][i]).sum(2).mean(1)
+            if (e<0).mean()>.7: TUCK.append((a,b,ia,ib))   # most of it is inside at rest: tucked, not hanging over
 def cross(P,a,b):   # do the triangles a and b really cut through each other? edges of each against the other's faces
     for s_,t_ in ((a,b),(b,a)):
         e=np.unique(np.sort(np.concatenate([s_[:,[0,1]],s_[:,[1,2]],s_[:,[2,0]]]),axis=1),axis=0); A=P[t_[:,0]]; u,v=P[t_[:,1]]-A,P[t_[:,2]]-A; o=P[e[:,0]]; d=P[e[:,1]]-o; m=o+d/2; c=A+(u+v)/3; rt=np.sqrt(np.maximum(np.maximum((c-A)**2,(c-A-u)**2),(c-A-v)**2).sum(1)).max(); K=cKDTree(c); hl=np.linalg.norm(d,axis=1)/2
@@ -155,6 +167,10 @@ def really(P,a,b,pts,deep):   # a point behind a thin edge (collar, cuff) looks 
     return len(r_[0])>0 and len(r_[1])>0 and cross(P,*r_)
 def chains():   # long hair: bones hairXX1, hairXX2 ... from root to tip
     c={}; [c.setdefault(n['name'].replace('.','').rstrip('0123456789'),[]).append(i) for i,n in enumerate(G.N) if n.get('name','').startswith(('hair','pony')) and 'mesh' not in n]; return [sorted(v,key=lambda i:G.N[i]['name']) for v in c.values() if len(v)>1]
+def loose_face():   # skin around the teeth must move with the skull, or gums and teeth come through it when the head tips
+    t=[n for n in G.N if 'mesh' in n and 'skin' in n and n.get('name','').startswith('Teeth')]; b=next((m for m in MESH if m['name']=='Body'),None)
+    if not t or b is None: return 1.
+    P=np.concatenate([G.acc(p['attributes']['POSITION']) for n in t for p in G.j['meshes'][n['mesh']]['primitives']]); h=[G.N[k].get('name') for k in b['joints']].index('head'); i=cKDTree(P).query(b['V'][:,:3])[0]<.015; return float((b['W']*(b['J']==h)).sum(1)[i].min()) if i.any() else 1.
 def init(g): globals().update(g)
 def clip(a):
     an=G.j['animations'][a[0]]; ch=[(c['target']['node'],c['target']['path'],G.acc(an['samplers'][c['sampler']]['input'])[:,0],G.acc(an['samplers'][c['sampler']]['output']).astype(float)) for c in an['channels'] if c['target']['path']!='weights']; T=max(t[-1] for *_,t,_ in ch); nf=int(round(T*30))+1; pr=an.get('extras',{}).get('props',[]); worst={}
@@ -178,6 +194,9 @@ def clip(a):
                 for u in np.unique(l[d>.3]): note(n,u+(' (skin)' if m['name']=='Body' else ''),float(d[l==u].max()),f,LIM['hand'] if m['name']=='Body' else LIM['hair'] if m['name']=='Hair' else LIM['cloth'])
                 if S.sheet and m['E'] is not None:
                     for d_,u in S.pierce(P@I[:3,:3].T+I[:3,3],m['E'],m['jn']): note(n,'pierced by '+str(u),float(d_)*1000*sc,f,LIM['hand'])
+        for a_,b_,ia,ib in TUCK:
+            A,B,N=R[a_][0][ia],R[b_][0][ib],R[b_][1][ib]; N=N/np.maximum(np.linalg.norm(N,axis=1),1e-9)[:,None]; d,i=cKDTree(B).query(A,k=4,distance_upper_bound=.03); ok=np.isfinite(d).all(1)
+            if ok.any(): e=((A[ok][:,None]-B[i[ok]])*N[i[ok]]).sum(2).min(1); note('cloth',f'{MESH[a_]["name"]} through {MESH[b_]["name"]}',float(np.maximum(e,0).max()*1000),f,LIM['tuck'])
         P=np.concatenate([p[m['keep']] for (p,_),m in zip(R,MESH)]); N=np.concatenate([n[m['keep']] for (_,n),m in zip(R,MESH)]); N/=np.maximum(np.linalg.norm(N,axis=1),1e-9)[:,None]; T_={}
         for (a_,b_),s in zip(PAIRS,SM):
             if s is None: continue
@@ -197,10 +216,12 @@ def workers(n):   # as many as the free memory allows: swapping to disk is far s
     return max(1,min(12,n,k))
 if __name__=='__main__':
     ap=argparse.ArgumentParser(); ap.add_argument('glb'); ap.add_argument('--moves'); ap.add_argument('--json'); ap.add_argument('--every',type=int,default=1); ap.add_argument('--all',action='store_true'); ap.add_argument('--closet'); ap.add_argument('--wear',default='',help='garments from the closet file, e.g. Top_Tee,Bottom_Jeans,Shoes_Flats'); o=ap.parse_args(); A=Glb(o.glb).j['animations']; job=[(i,o.every) for i,a in enumerate(A) if not o.moves or a['name'] in o.moves.split(',')]; job.sort(key=lambda q:-len(A[q[0]].get('extras',{}).get('props',[]))); res={}; bad=0
-    load(o.glb,o.closet,[q for q in o.wear.split(',') if q]); self_masks(); g={k:globals()[k] for k in ('G','MESH','PROP','REST','SM','TRI','LAB','NEARLEG')}
+    load(o.glb,o.closet,[q for q in o.wear.split(',') if q]); self_masks(); tucked(); g={k:globals()[k] for k in ('TUCK','G','MESH','PROP','REST','SM','TRI','LAB','NEARLEG')}
     with Pool(workers(len(job)),initializer=init,initargs=(g,)) as P:
         for n,nf,w in P.imap_unordered(clip,job): res[n]=dict(frames=nf,worst=w)
     for n in sorted(res):
         f={k:v for k,v in res[n]['worst'].items() if v[0]>v[3]}; bad+=bool(f); print(('FAIL ' if f else 'pass ')+n+(''.join(f'\n       {k.replace("|",": ")}  {v[0]} {"degrees" if k.startswith("hair|") else "mm deep"} at frame {v[1]}, wrong in {v[2]} of {res[n]["frames"]} frames' for k,v in sorted((res[n]['worst'] if o.all else f).items(),key=lambda q:-q[1][0]))))
+    lf=loose_face()
+    if lf<.97: bad+=1; print(f'FAIL model: skin around the mouth is only {lf*100:.0f} % tied to the head, so teeth and gums will come through it')
     for k,v in LONG.items(): bad+=1; print(f'FAIL model: a strand of {k} is {v*100:.0f} cm long in one piece')
     print(f'\n{len(res)-bad} of {len(res)} moves clean'); o.json and json.dump(res,open(o.json,'w'),indent=1); sys.exit(1 if bad else 0)

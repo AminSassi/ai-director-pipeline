@@ -73,6 +73,10 @@ of the body and against the floor, in every frame. Any `FAIL` (exit code 1) is f
 - It needs one character per file. For two people together, also look at them close up and use Gate 4.
 - After a change of clothes, run it again with those clothes. Garments other than the tested set first go through `tools/closet_fit.py`.
 - Hair bones named `hair..1`, `hair..2` (root to tip) are also tested for shape: a bend over 60 degrees fails.
+- Tucked tops are tested against the waistband, and the skin around the mouth must be tied to the head. Faults found that way: `tools/tuck.py`, `tools/facefix.py`.
+- Every expression is tested separately, because moves alone do not open the mouth: `python tools/mouth.py character.glb`.
+- Cloth that folds over itself in the middle of the chest or waist comes from bones being cut off at four per point: `tools/midline.py`. To see it, paint the inside of the cloth red and look at running, jogging and pushing.
+- A pass covers the outfits that were run, not every possible mix of clothes. Run the outfit the story uses.
 - The check cannot see gaps or torn edges. Look close up at wrists, ankles, hems and soles in every new garment.
 
 ## Gate 5: Full-size stills, looked at one by one
