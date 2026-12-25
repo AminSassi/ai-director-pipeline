@@ -350,3 +350,15 @@ The film had to be re-rendered and re-exported.
 → **Check the licence of any voice or AI model first.** Videos are published, so only use models that allow commercial use.
 → Let the owner hear a short sample before recording everything.
 → **Check for rushed lines.** Fitting short sentences into the old slots squeezed "Idea three." to 4x speed, and the export check still said PASS. Never speed a sentence up more than 1.12x; let it push the next one a little.
+
+**M-068 · 2026-12-25 · Core 3D character (owner: "He looks like a nerd or something. His elbows stuck to his sides").** The first standing pose was stiff: straight legs, level hips, and both elbows pressed against the ribs.
+→ **A standing person puts the weight on one leg.** Hips and shoulders tilt opposite ways, elbows hang clear of the body, hands are loose, and he breathes and sways a little.
+→ Use real human motion for every stance and move (walk, run, sit, fall). Don't pose them by hand from zero.
+→ Check: look at the pose from the front, side and back at full height before showing it. Measure that both shoes touch the floor and no arm touches the shirt.
+
+**M-069 · 2026-12-25 · Core 3D character (owner: "their hands and objects in the video. They were interfering").** In the explainer Shorts, hands went through the paper, tools and machines they were holding.
+→ **Solve each grip against the object's real surface**, finger by finger, and move the object with the hand. Never park an object near an open hand.
+→ Check: measure in every move, not only the still pose. Fingers touch, and no skin goes more than 2 mm into the object.
+
+**M-070 · 2026-12-25 · Core 3D character (owner: "Just do one man ... Let's fix everything in one character, then we will make the examples").** Ten variations of an unapproved base would have copied every fault ten times.
+→ **One character until the owner approves it.** Only then make the woman, the old man, the worker and the rest from it.
