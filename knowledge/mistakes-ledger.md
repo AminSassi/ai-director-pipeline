@@ -417,3 +417,7 @@ The film had to be re-rendered and re-exported.
 **M-083 · 2026-12-27 · Story pitches "The Missing Man Is You" and "The Eight O'Clock Call" (owner: "both are bad... isn't funny enough, doesn't follow that naughty, funny, dark style... the sad one isn't so meaningful and isn't so sad enough... no good plot twist").** The funny pitch was one mild gag that ended sweetly. The sad pitch had a clever detail for a twist, but nobody paid a real price.
 → **Funny:** naughty or dark from the first line, a situation that gets worse with every step, and a last line that is the biggest laugh. **Sad:** somebody loses something that cannot come back, by a choice made for another person, and the twist turns the whole story over.
 → Check: before pitching, write the price paid and the twist in one sentence each. If the twist can be removed and the story still works, or nobody would gasp or laugh out loud, do not pitch it.
+
+**M-084 · 2026-12-27 · Funny pitch "Your Wife Is Trying to Kill You" (owner: "it's bad. It's meaningful. I want a weird, first of all, naughty, and very funny story").** The second funny pitch was a neat romance plot with a love message, not a weird joke.
+→ **A funny story carries no message.** Weird first, then naughty, then very funny: one absurd picture, one unstoppable person, double meaning in nearly every line, and the last line is the biggest laugh, never a tender moment.
+→ Check: describe the story in one absurd picture. If the summary sounds like a lesson about love or life, do not pitch it.
