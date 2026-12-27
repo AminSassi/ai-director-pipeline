@@ -437,3 +437,7 @@ The film had to be re-rendered and re-exported.
 **M-088 · 2026-12-27 · The mother in bed (owner: "Why her head is not touching the pillow? It feels like she's floating on the bed").** The head hung 12 cm above the pillow and the body 4 cm above the mattress. The check finds things going through each other, not gaps.
 → **Anyone lying or leaning is resting on something: measure the gap, and dent the pillow around the head as in real photos.**
 → Check: lowest point of head and body against the pillow and mattress, gap 0; then a side close-up.
+
+**M-089 · 2026-12-27 · Last line of the sad story (owner: "why the story ended like that in the end. She had, and the video ended").** The film stopped on "And she had.", half a sentence that only works if the viewer finishes it.
+→ **The last line says in full words what happened and why it hurts:** "And she had waited. For a man who was already dead."
+→ Check: read the last line alone. If it needs the line before it to be understood, rewrite it.
