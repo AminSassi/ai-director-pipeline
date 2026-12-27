@@ -429,3 +429,11 @@ The film had to be re-rendered and re-exported.
 **M-086 · 2026-12-27 · Camera of the sad intro (owner: "it feels like she's moving a heavy camera... in After Effects you make ease in, ease out to the keyframes, do the same").** Both intros were approved, but the flying camera lurched: uneven speed between path points (up to 41 m/s), a drift that started at full speed after each landing, and moves that sat still and then rushed.
 → **Every camera move eases in and out like Easy Ease, at an even speed along the whole path,** drifts start and stop softly, and a move starts earlier instead of rushing.
 → Check: measure the turning and travel speed on every frame (jolts in turning went from 699 to 208 deg/s2) and watch it once only for the camera.
+
+**M-087 · 2026-12-27 · Last picture of the sad story (owner: "her hair is going through the wedding dress... the opacity should be higher, so it hides the hair").** The veil was see-through and the hair poked 4 mm out of it. The overlap check does not compare a person's own hair with their own veil, so it passed.
+→ **Cloth over hair is solid and clears the hair by a few millimetres.**
+→ Check: look at a full-size back view of every veil, hood, scarf and hat.
+
+**M-088 · 2026-12-27 · The mother in bed (owner: "Why her head is not touching the pillow? It feels like she's floating on the bed").** The head hung 12 cm above the pillow and the body 4 cm above the mattress. The check finds things going through each other, not gaps.
+→ **Anyone lying or leaning is resting on something: measure the gap, and dent the pillow around the head as in real photos.**
+→ Check: lowest point of head and body against the pillow and mattress, gap 0; then a side close-up.
