@@ -413,3 +413,7 @@ The film had to be re-rendered and re-exported.
 **M-082 · 2026-12-25 · Found by us while building the story engine: a check that says "clean" can be wrong.** Hands stopped 10 cm short of the body and passed, because a hovering hand touches nothing. Later the check graded an old recording because the new one had timed out.
 → A touch must be measured as a touch (too far is a fault too), and old recordings are deleted before a new one starts.
 → Check: when a number does not move at all after a fix, doubt the check first. Always look at a close-up as well.
+
+**M-083 · 2026-12-27 · Story pitches "The Missing Man Is You" and "The Eight O'Clock Call" (owner: "both are bad... isn't funny enough, doesn't follow that naughty, funny, dark style... the sad one isn't so meaningful and isn't so sad enough... no good plot twist").** The funny pitch was one mild gag that ended sweetly. The sad pitch had a clever detail for a twist, but nobody paid a real price.
+→ **Funny:** naughty or dark from the first line, a situation that gets worse with every step, and a last line that is the biggest laugh. **Sad:** somebody loses something that cannot come back, by a choice made for another person, and the twist turns the whole story over.
+→ Check: before pitching, write the price paid and the twist in one sentence each. If the twist can be removed and the story still works, or nobody would gasp or laugh out loud, do not pitch it.
