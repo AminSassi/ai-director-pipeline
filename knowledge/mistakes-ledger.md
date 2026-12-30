@@ -461,3 +461,19 @@ The film had to be re-rendered and re-exported.
 **M-094 · 2026-12-30 · Slips found by our own check in one-camera films.** A person jumped forward one step, a head snapped to a new target, and a man vanished from a boat still in view, all because two scenes changed while the camera was looking.
 → **Change a person's place or pose only when they are out of frame, and turn the gaze over half a second.**
 → Check: compare every frame with its neighbours and look at each jump.
+
+**M-095 · 2026-12-30 · A hold that touched but looked wrong (owner: "why he's holding the cup like that?").** The check measured only finger contact; a trophy was held by a fist from the front with a twisted arm, and a mop by two fists on an upright pole.
+→ **Compare every hold with photos taken from the same side and in the same body position, in a full-size close-up. Contact alone proves nothing.**
+→ Check: put the picture beside the photo; then measure that both hands reach.
+
+**M-096 · 2026-12-30 · People popped in and out in view (owner: "the place is full of people, then they boom, the place is empty").** Who exists was tied to the beat of the script, not to what the camera sees.
+→ **People are in place before the camera arrives and stay until it has left.**
+→ Check: go through the whole film ten times a second and list everybody who appears, vanishes or jumps in view.
+
+**M-097 · 2026-12-30 · A thing spawned when the line named it (owner: "you prepare the scene, then talk, then zoom in").** The first check looked only at the changes between beats and missed it.
+→ **Everything a scene will need is there from the first moment the room is seen.** A change of season happens only while the whole picture is covered.
+→ Check: the same whole-film check, for things as well as people.
+
+**M-098 · 2026-12-30 · A curtain between the camera and the face (owner: "is this intended or it's an error?").** One close-up was solid red.
+→ **Nothing stands between the camera and the person who is talking.**
+→ Check: a line from the lens to every face must be free, four times in every shot.
