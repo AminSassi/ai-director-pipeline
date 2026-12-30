@@ -477,3 +477,7 @@ The film had to be re-rendered and re-exported.
 **M-098 · 2026-12-30 · A curtain between the camera and the face (owner: "is this intended or it's an error?").** One close-up was solid red.
 → **Nothing stands between the camera and the person who is talking.**
 → Check: a line from the lens to every face must be free, four times in every shot.
+
+**M-099 · 2026-12-30 · A close-up jumped around the face many times a second (owner: "this video went crazy in that time").** The camera shake was a distance in metres, so a small number that is harmless in a wide shot was huge in a close-up. Still pictures of the shot looked fine.
+→ **A shake is a small angle, sized to the distance. Never judge a moving shot from single pictures.**
+→ Check: measure how much the camera direction changes from frame to frame inside every shot; more than about one degree of jerk is a fault.
