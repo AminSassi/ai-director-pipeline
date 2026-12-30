@@ -441,3 +441,23 @@ The film had to be re-rendered and re-exported.
 **M-089 · 2026-12-27 · Last line of the sad story (owner: "why the story ended like that in the end. She had, and the video ended").** The film stopped on "And she had.", half a sentence that only works if the viewer finishes it.
 → **The last line says in full words what happened and why it hurts:** "And she had waited. For a man who was already dead."
 → Check: read the last line alone. If it needs the line before it to be understood, rewrite it.
+
+**M-090 · 2026-12-30 · Hand on a cheek (owner: "look at her hand. That's not good").** The wrist was folded and the elbow stuck up. She stood too close, and the elbow direction was given in the lying person's own axes.
+→ **When a hand touches a face: shoulder to wrist about 44 cm, elbow low, wrist in line with the forearm.**
+→ Check: full-size close-up beside a real photo.
+
+**M-091 · 2026-12-30 · Same sound effects in every video (owner: "They're boring").** All films drew on one shared set of about 150 sounds.
+→ **Every film gets its own effects and its own music, kept well under the voice.** No Tunisian sounds unless the story is Tunisian.
+→ Check: list every sound used by two films; only quiet room or outdoor backgrounds may repeat.
+
+**M-092 · 2026-12-30 · Stories without a meaning (owner: "they lack the meaning of the story").**
+→ **Write down the meaning and the twist in one sentence each before any scene is built.** A serious story does not have to be sad.
+→ Check: if either sentence is missing or vague, pick another story.
+
+**M-093 · 2026-12-30 · Only the narrator talks (owner: "you use the same narrator voice").**
+→ **When a character speaks, use that character's own voice.**
+→ Check: every quoted line in the script has a speaker other than the narrator.
+
+**M-094 · 2026-12-30 · Slips found by our own check in one-camera films.** A person jumped forward one step, a head snapped to a new target, and a man vanished from a boat still in view, all because two scenes changed while the camera was looking.
+→ **Change a person's place or pose only when they are out of frame, and turn the gaze over half a second.**
+→ Check: compare every frame with its neighbours and look at each jump.
