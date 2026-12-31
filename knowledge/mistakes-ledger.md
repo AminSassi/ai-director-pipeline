@@ -581,3 +581,11 @@ The film had to be re-rendered and re-exported.
 **M-126 · 2026-12-31 · The time-travel event was clear but not a "wow".** Owner: "Just turn on the radio and move the thing, and then you go back."
 → **A big event must build: something impossible in a normal place, then worse, then the hero tries to stop it and fails. Explaining the event is only the minimum.**
 → Check: name the one picture a viewer would describe to a friend. If there is none, redesign before animating.
+
+**M-127 · 2026-12-31 · A whole minute in one kitchen: "this whole scene is boring".** Owner, on minute 2 of "Ten Years Old Again". Measured: 142 words a minute against 186 in the reference, 33 of 73 seconds without speech, 25 pauses over half a second, middle shot 3.3 s against 0.3-1.5 s. The reference visits about 20 places in its first 100 seconds. The creativity audit judged single pictures and never the rhythm.
+→ **Every line moves the story to a new place or a new event. No set holds for a whole minute. Replies follow each other fast; silence is saved for one emotional moment.**
+→ Check BEFORE drawing: a table with one row per line (place, event, camera move). Reject it if a place repeats without a change, or if words per minute, pauses and shot length are not close to the reference. Watch the reference again next to every new minute.
+
+**M-128 · 2026-12-31 · The chair moved closer and nobody was sitting on it.** Owner: "Where is their bodies when he moved the chair closer?" The shot showed legs and furniture only.
+→ **When a person moves something, show the person doing it, whole body, face included.**
+→ Check: in every shot, name who is acting and point to their head, hands and feet. A missing part needs a reason the viewer understands at once.
