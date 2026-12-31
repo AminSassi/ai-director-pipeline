@@ -513,3 +513,7 @@ The film had to be re-rendered and re-exported.
 **M-109 · 2026-12-31 · Paper held wrong, seen in the check and passed.** A poster was held with both palms in front of it, thumbs over the words, little fingers sticking out. The owner had complained about paper holding before. The same splayed hold was in another finished film, and a fist "opened" a bag by resting on its lid.
 → **Paper: hands at the side edges from outside. Showing it: fingers at the edge, thumb behind, words free. Reading it: thumbs on the page, fingers behind. When a hold is wrong once, look at every film that uses the same hold.**
 → **A doubt during a check is a fail: fix it before rendering.**
+
+**M-110 · 2026-12-31 · Long Video Stories, delivered 5 seconds instead of 5 minutes.** The request said "clone the first 5 minutes" several times and "the first 5 seconds" once, at the end. I took the last number, built 5 seconds and never told the owner that the two numbers disagreed.
+→ **When a request gives two different sizes for the same job, say so in the first message and name the one being built. If the owner is away, build the small one first as the test, then carry on to the big one.**
+→ Check: before the final answer, reread the original request and compare every number in it with what was delivered.
