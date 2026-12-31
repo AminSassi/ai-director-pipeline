@@ -509,3 +509,7 @@ The film had to be re-rendered and re-exported.
 
 **M-108 · 2026-12-31 · The picture did not say what the voice said.** "In the dark" with the lamp on; "over here" with the raised hand outside the picture; a judge whose collar made her a priest.
 → **Read each line, then look at its picture and ask what a person without sound would think it is.**
+
+**M-109 · 2026-12-31 · Paper held wrong, seen in the check and passed.** A poster was held with both palms in front of it, thumbs over the words, little fingers sticking out. The owner had complained about paper holding before. The same splayed hold was in another finished film, and a fist "opened" a bag by resting on its lid.
+→ **Paper: hands at the side edges from outside. Showing it: fingers at the edge, thumb behind, words free. Reading it: thumbs on the page, fingers behind. When a hold is wrong once, look at every film that uses the same hold.**
+→ **A doubt during a check is a fail: fix it before rendering.**
