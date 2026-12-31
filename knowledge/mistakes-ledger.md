@@ -617,3 +617,9 @@ The film had to be re-rendered and re-exported.
 
 **M-135 · 2027-01-01 · Keep the Titanic reference open.** Owner: "Don't forget to see always the references of Titanic so you don't lose the consistency of the good clips."
 → Before each new minute, put his contact sheet beside ours: a new place every few seconds, people large in the frame, clear light, one funny or sad thing happening in each shot.
+
+**M-136 · 2027-01-01 · Six body and object errors in minute 3.** Owner: only feet on a chair with no body; a hand through the grandfather's shoulder; shaving cream hiding the face and hand; the ball showing through the goalkeeper; the jar lid passing through the money; a wide, strange door.
+→ Never crop a person to feet or hands unless the arm or leg clearly enters from outside the frame. Draw order follows depth: whatever is behind is drawn first (the ball until it has passed the keeper). A lid pushes on notes, so the notes fold. Doors keep a normal width and swing on visible hinges, with a hand on the knob. Step through each action frame by frame before showing it.
+
+**M-137 · 2027-01-01 · Lazy prop: the $20 bill.** Owner: "Why don't you search on internet that time the dollar bill, $20, and you redraw it hand drawn style... Why are you making that silly paper you did?"
+→ Any real object the viewer knows (money, papers, screens, uniforms, tools) is looked up first, for the right year, then redrawn by hand in our style with its recognisable details. Never a generic placeholder.
