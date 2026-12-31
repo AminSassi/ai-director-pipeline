@@ -593,3 +593,7 @@ The film had to be re-rendered and re-exported.
 **M-129 · 2026-12-31 · Fast, but still nothing like the reference.** Owner on the rebuilt minute 2: "bad ideas, bad animations, bad camera movements, bad voice, bad sound effects... AI slop, and boring... nothing close to what I gave you as a reference." It had many places and passed every measurement, and it was still bad.
 → **Numbers (places, words per minute, loudness) do not prove quality. The reference does.** Judge ideas, acting, camera, voice and sound beside the reference, moving, not as still frames.
 → Check: play each finished shot next to a reference shot that does the same job. If ours is flatter, stiffer or duller, redo it. Show the owner 10 finished seconds before building a full minute.
+
+**M-130 · 2026-12-31 · A script made of silly errands.** Owner: "you go to math classes, you go to lottery. That's so, so silly and bad. Look at how strong his vision and his scripts." The bank, the lottery and the math class were gags in a row; none caused the next.
+→ **Every beat must be the reason for the next one ("so" / "but", never "and then").** The obstacle comes from a person with their own want, not from a list of places.
+→ Check: write the beats as one chain with "so" or "but" between them, before the script. Delete each beat in turn: if nothing breaks, it was filler.
