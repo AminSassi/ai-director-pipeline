@@ -597,3 +597,11 @@ The film had to be re-rendered and re-exported.
 **M-130 · 2026-12-31 · A script made of silly errands.** Owner: "you go to math classes, you go to lottery. That's so, so silly and bad. Look at how strong his vision and his scripts." The bank, the lottery and the math class were gags in a row; none caused the next.
 → **Every beat must be the reason for the next one ("so" / "but", never "and then").** The obstacle comes from a person with their own want, not from a list of places.
 → Check: write the beats as one chain with "so" or "but" between them, before the script. Delete each beat in turn: if nothing breaks, it was filler.
+
+**M-131 · 2026-12-31 · The calendar pages were a blank card sliding away.** Owner: "how it was rolling out the papers. It was silly, and it doesn't show that someone made of efforts animating it."
+→ **A prop that moves is animated like a character.** It bends, has weight, has a front and a back, shows what is printed on it, and somebody's hand moves it.
+→ Check: hide everything else. If the prop's own movement is one straight slide or one turn, redraw it.
+
+**M-132 · 2026-12-31 · A coat floating on an empty chair.** Owner: "don't make just the coat floating in the air. You can put the coat folded on the top of the chair, the back of the chair, or something meaningful."
+→ **Objects left behind need contact, weight and meaning.** The cardigan is folded over the chair back, one sleeve hangs, his own repair ticket is pinned to it, his magnifier lies on the table beside the last piece he never played.
+→ Check: for every object, name what holds it up and what it tells about the person.
