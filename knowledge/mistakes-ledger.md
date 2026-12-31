@@ -589,3 +589,7 @@ The film had to be re-rendered and re-exported.
 **M-128 · 2026-12-31 · The chair moved closer and nobody was sitting on it.** Owner: "Where is their bodies when he moved the chair closer?" The shot showed legs and furniture only.
 → **When a person moves something, show the person doing it, whole body, face included.**
 → Check: in every shot, name who is acting and point to their head, hands and feet. A missing part needs a reason the viewer understands at once.
+
+**M-129 · 2026-12-31 · Fast, but still nothing like the reference.** Owner on the rebuilt minute 2: "bad ideas, bad animations, bad camera movements, bad voice, bad sound effects... AI slop, and boring... nothing close to what I gave you as a reference." It had many places and passed every measurement, and it was still bad.
+→ **Numbers (places, words per minute, loudness) do not prove quality. The reference does.** Judge ideas, acting, camera, voice and sound beside the reference, moving, not as still frames.
+→ Check: play each finished shot next to a reference shot that does the same job. If ours is flatter, stiffer or duller, redo it. Show the owner 10 finished seconds before building a full minute.
