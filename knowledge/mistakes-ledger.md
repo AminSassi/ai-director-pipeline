@@ -537,3 +537,11 @@ The film had to be re-rendered and re-exported.
 **M-115 · 2026-12-31 · Long Video Stories, first own idea rejected: "I don't like the general idea" (secretly living in a mall).** A lot of research was done before the owner had heard the idea.
 → **Pitch the general idea first, in a few lines. Research deeply only after the owner likes it.**
 → Check: no long fact search before a yes on the idea; mark facts in a pitch as "to check".
+
+**M-116 · 2026-12-31 · Long Video Stories, first own script too easy and too thin.** Owner: deeper side characters, true events, dialogue that sounds hand-written, and the hero must not reach his goal easily: optimistic start, obstacles, several plot twists, like a movie.
+→ **Each win causes the next problem, the goal changes, every side character has a life of their own, and real events change the plot.**
+→ Check: `long-video-stories/STORY_GUIDE.md` section 11, and print only the spoken lines and read them alone.
+
+**M-117 · 2026-12-31 · Several versions of one script.** Owner: "leave me only with the final script not multiple versions".
+→ **One deliverable, one file. Overwrite it and delete the old version.**
+→ Check: list the Desktop before handing over; only one file per deliverable.
