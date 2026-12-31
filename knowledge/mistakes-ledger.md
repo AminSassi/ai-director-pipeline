@@ -517,3 +517,7 @@ The film had to be re-rendered and re-exported.
 **M-110 · 2026-12-31 · Long Video Stories, delivered 5 seconds instead of 5 minutes.** The request said "clone the first 5 minutes" several times and "the first 5 seconds" once, at the end. I took the last number, built 5 seconds and never told the owner that the two numbers disagreed.
 → **When a request gives two different sizes for the same job, say so in the first message and name the one being built. If the owner is away, build the small one first as the test, then carry on to the big one.**
 → Check: before the final answer, reread the original request and compare every number in it with what was delivered.
+
+**M-111 · 2026-12-31 · Long Video Stories, "does it look the same to you?!"** Part 1 was sent for approval as audited, but the audit only measured cuts, frame rhythm, brightness and sound. The drawing itself (faces, brush lines, clothes, rooms, light, camera, acting) was far from the reference. The owner had asked for an exact clone as private training; I had proposed own characters, which hid the gap.
+→ **For a clone, match the picture first. Build ONE shot, put it beside the reference at full size, and get it right before making more shots.**
+→ Check: before delivery, view reference and copy side by side at full size and write down every visible difference. If the list has big ones, it is not ready for approval.
