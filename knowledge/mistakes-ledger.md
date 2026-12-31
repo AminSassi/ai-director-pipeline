@@ -553,3 +553,19 @@ The film had to be re-rendered and re-exported.
 **M-119 · 2026-12-31 · A shoe held like a stick.** Owner, on Annie: "annie holding the shoe is incorrect too". Her fist was closed round the heel and the shoe stood upright; the earlier audit only checked that nothing went through anything.
 → **A grip must also be how people really hold that object: a carried shoe hangs level from an arm that is down, fingers hooked inside the opening, thumb outside.**
 → Check: for each held object ask "where is its weight, and would it hang like this?", then compare with a real photo.
+
+**M-120 · 2026-12-31 · A window stuck out past the corner of its building.** Owner sent a screenshot; the audit had missed it.
+→ **Anything set into a wall must lie inside that wall's own coordinates, with a margin.**
+→ Check: compare the numbers of opening and wall, then look at the frames where the camera turns towards it.
+
+**M-121 · 2026-12-31 · "Still feels boring", and the voice "feels so AI".** Measured against the reference: movement was equal, but our light was flat, rooms empty and poses stiff and symmetrical. The narrator was one even preset voice.
+→ **One strong light per room with dark surroundings, lived-in sets, poses that wind up, overshoot and settle. A designed voice with uneven pauses, and a different voice for each person.**
+→ Check: measure brightness, dark share and light shape against the reference before showing.
+
+**M-122 · 2026-12-31 · The phone was held beside his face, not in front of it.** Owner: the camera must go over his shoulder to a phone in front of his face.
+→ **Place a held object where the person's eyes look, in 3D, then move the camera until it is visible. Never move the object sideways to make it visible.**
+→ Check: draw the line from the eyes to the object; it must follow the direction of the head.
+
+**M-123 · 2026-12-31 · The biggest event of the story was only a camera move.** He went from 26 to 10 with no cause and no word from the narrator. Owner: "it should something happen so the viewer understand".
+→ **Every turn of the story needs a visible cause, a visible change and a spoken line that says it. A beautiful transition is not an explanation.**
+→ Check: watch once with no sound and once with eyes closed. Both times a stranger must be able to say what happened and why.
