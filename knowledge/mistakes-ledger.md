@@ -549,3 +549,7 @@ The film had to be re-rendered and re-exported.
 **M-118 · 2026-12-31 · A drawn hand went through the object it holds.** Owner, on Priya: "her hand goind through the notebook holding it". The arm passed behind the notebook and the fist was painted on the middle of the page.
 → **Every grip is drawn in layers: palm, then object, then only the fingers or thumb that come round the front. Look at a real photo first, also for 2D drawings.**
 → Check: zoom on every hand that holds something, in every shot, before showing. The same fault was on two other characters.
+
+**M-119 · 2026-12-31 · A shoe held like a stick.** Owner, on Annie: "annie holding the shoe is incorrect too". Her fist was closed round the heel and the shoe stood upright; the earlier audit only checked that nothing went through anything.
+→ **A grip must also be how people really hold that object: a carried shoe hangs level from an arm that is down, fingers hooked inside the opening, thumb outside.**
+→ Check: for each held object ask "where is its weight, and would it hang like this?", then compare with a real photo.
