@@ -572,7 +572,7 @@ The film had to be re-rendered and re-exported.
 
 **M-124 · 2026-12-31 · Music and effects made with code sounded "off" and "AI".** Owner, on the first minute v3. Loudness was measured and passed, but numbers do not show whether a sound is good.
 → **Use real recordings for effects and music played by people, with a licence that allows monetized videos. Do not synthesize them.**
-→ Check: every sound in the mix has a source file and a licence noted next to it. The owner listens to the music choice before the full mix.
+→ Check: every sound in the mix has a source file and a licence noted next to it. The owner listens to the music choice before the full mix. AI sound generators are out too (they are still generated). Use few effects, on the big moments, and check the voice against the sounds line by line.
 
 **M-125 · 2026-12-31 · Sentences stopped dead where the last word ends.** Owner: "Sometimes the letter at the end, it feels not being said". In the measurement, 3 of 26 lines (b3, d1, e1) were still sounding at the cut; the others had faded but got no breath or room after them.
 → **Never cut a line at the time the transcript gives for the last word. Keep the natural decay and breath, fade gently, and keep quiet room sound under the gaps.**
