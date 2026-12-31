@@ -545,3 +545,7 @@ The film had to be re-rendered and re-exported.
 **M-117 · 2026-12-31 · Several versions of one script.** Owner: "leave me only with the final script not multiple versions".
 → **One deliverable, one file. Overwrite it and delete the old version.**
 → Check: list the Desktop before handing over; only one file per deliverable.
+
+**M-118 · 2026-12-31 · A drawn hand went through the object it holds.** Owner, on Priya: "her hand goind through the notebook holding it". The arm passed behind the notebook and the fist was painted on the middle of the page.
+→ **Every grip is drawn in layers: palm, then object, then only the fingers or thumb that come round the front. Look at a real photo first, also for 2D drawings.**
+→ Check: zoom on every hand that holds something, in every shot, before showing. The same fault was on two other characters.
