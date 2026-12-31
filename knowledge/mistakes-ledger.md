@@ -529,3 +529,7 @@ The film had to be re-rendered and re-exported.
 **M-113 · 2026-12-31 · Long Video Stories, voice and sounds from the older version.** The picture was rebuilt but the voice still said "pie", "hoodie", "lemon", and fork sounds played over a man folding a blanket. Caught before delivery.
 → **After every picture change, reread the script and the sound list line by line against the new shots.**
 → Check: write the shot list with three columns, picture, voice line, sounds, and confirm each row matches.
+
+**M-114 · 2026-12-31 · Long Video Stories, "eyebrows, mouth, eyes never still, always moving".** Our faces switched between ready-made expressions: everything snapped at once, then froze.
+→ **Every face part has its own clock: eyes first, then mouth, then one brow, then the other, with a blink hiding the change. A held face still moves a little.**
+→ Check: use `long-video-stories/kit/face.js`, run `tools/face_motion.py` on close-ups, and look at a strip of every third frame. No frozen face longer than about 0.4 s.
