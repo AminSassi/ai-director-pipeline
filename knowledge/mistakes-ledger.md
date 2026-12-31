@@ -521,3 +521,11 @@ The film had to be re-rendered and re-exported.
 **M-111 · 2026-12-31 · Long Video Stories, "does it look the same to you?!"** Part 1 was sent for approval as audited, but the audit only measured cuts, frame rhythm, brightness and sound. The drawing itself (faces, brush lines, clothes, rooms, light, camera, acting) was far from the reference. The owner had asked for an exact clone as private training; I had proposed own characters, which hid the gap.
 → **For a clone, match the picture first. Build ONE shot, put it beside the reference at full size, and get it right before making more shots.**
 → Check: before delivery, view reference and copy side by side at full size and write down every visible difference. If the list has big ones, it is not ready for approval.
+
+**M-112 · 2026-12-31 · Long Video Stories, "make the whole scene alive, not just the characters".** Our shots had one moving face in a frozen room. The owner wants every element drawn by hand and moving a little: lines, props, cloth, light, camera.
+→ **Nothing in a shot ever fully stops. Camera drifts, layers slide, pencil lines crawl, edges breathe, cloth settles, light swells. Smooth, never random shaking.**
+→ Check: run `long-video-stories/tools/motion.py` (Claude-Jokes-Animated repo) on every shot. Under 20 % of the picture moving = dead. A jump of one frame = fix it.
+
+**M-113 · 2026-12-31 · Long Video Stories, voice and sounds from the older version.** The picture was rebuilt but the voice still said "pie", "hoodie", "lemon", and fork sounds played over a man folding a blanket. Caught before delivery.
+→ **After every picture change, reread the script and the sound list line by line against the new shots.**
+→ Check: write the shot list with three columns, picture, voice line, sounds, and confirm each row matches.
