@@ -605,3 +605,15 @@ The film had to be re-rendered and re-exported.
 **M-132 · 2026-12-31 · A coat floating on an empty chair.** Owner: "don't make just the coat floating in the air. You can put the coat folded on the top of the chair, the back of the chair, or something meaningful."
 → **Objects left behind need contact, weight and meaning.** The cardigan is folded over the chair back, one sleeve hangs, his own repair ticket is pinned to it, his magnifier lies on the table beside the last piece he never played.
 → Check: for every object, name what holds it up and what it tells about the person.
+
+**M-133 · 2027-01-01 · Six shots of minute 2 corrected.** Owner: the tin's money spilled and then disappeared, held by a weird hand; Bitcoin coins floated along the floor and through the computer; coins floated under the boy; the boy had no legs and half a chair; the radio between them was too big; his hand went through his shirt; the funeral can floated above the shelf.
+→ **A prop never appears, floats or vanishes to fill a frame.** It lies on something, a hand moves it, and it is still there in the next shot. Money is shown as a thing people use (a bill, a tag, a counter), never as flying coins.
+→ **Whole bodies:** legs, both shoes and all four chair legs whenever the frame could show them. An arm always joins a shoulder, and it never crosses a face or goes into cloth.
+→ Check: look at one full-size frame of every shot, and for each object ask what holds it, for each hand what arm it belongs to.
+
+**M-134 · 2027-01-01 · Character voices felt low next to the narrator; captions wanted.** Owner: "The narrator is good, but the characters, it feels a bit low… we will add captions… simple, good looking, and big enough, not so big, moderate."
+→ **Characters sit about 3 dB above the narrator** (ear-weighted loudness, measured in the finished voice track, `voices.py`); the narrator stays as it is. Equal power is not enough: whispery and deep voices then sound weaker.
+→ **Captions on every minute** (`cap.py`): one line, 38 letters at most, bottom centre, white for the narrator, warm yellow for characters, dark outline. Break at clauses, never leave one lonely word, fix what the speech reader misspells.
+
+**M-135 · 2027-01-01 · Keep the Titanic reference open.** Owner: "Don't forget to see always the references of Titanic so you don't lose the consistency of the good clips."
+→ Before each new minute, put his contact sheet beside ours: a new place every few seconds, people large in the frame, clear light, one funny or sad thing happening in each shot.
