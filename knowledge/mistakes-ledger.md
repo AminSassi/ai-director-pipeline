@@ -481,3 +481,31 @@ The film had to be re-rendered and re-exported.
 **M-099 · 2026-12-30 · A close-up jumped around the face many times a second (owner: "this video went crazy in that time").** The camera shake was a distance in metres, so a small number that is harmless in a wide shot was huge in a close-up. Still pictures of the shot looked fine.
 → **A shake is a small angle, sized to the distance. Never judge a moving shot from single pictures.**
 → Check: measure how much the camera direction changes from frame to frame inside every shot; more than about one degree of jerk is a fault.
+
+**M-100 · 2026-12-31 · Hands and arms that nobody had looked up (owner: "take pictures and follow them", "you're not auditing").** Hands in a jar, a paper held in the air, a phone, a watch, handcuffs in bed: posed from imagination, checked only in small pictures.
+→ **Every hold, touch and fall starts from photographs of the same action from the same side, and is checked at full size before the render, never after.**
+→ Check: full-size pictures of every hand that holds or touches something, plus the body-through-things test over the whole film (give it fractions of the film, not seconds).
+
+**M-101 · 2026-12-31 · Films that simply stopped (owner: "you just boom end the video").** 
+→ **Every film has a prepared ending: last words slower, music fading, the whole picture fading out.**
+
+**M-102 · 2026-12-31 · Renders kept running after the owner said stop, and slowed the game.** Stopping the outer command left the browser and the scripts under it alive.
+→ **Stop at once, then check that the child programs are gone too. Never more than two graphics jobs at the same time.**
+
+**M-103 · 2026-12-31 · Two joined hands became a tangle of fingers.** Both hands were curled at the same time round nothing.
+→ **One hand is the held thing (nearly straight), the other one closes round it. Reuse a clasp that was already checked.** Look at a crop of only the hands.
+
+**M-104 · 2026-12-31 · Things that jumped between two pictures of the same place.** A person 58 cm away from where she stood, a man standing then sitting in the same frame, a prop that was in the hand only after the cut.
+→ **Write down one standing place per scene, and change the camera side whenever the pose changes.**
+
+**M-105 · 2026-12-31 · Words over words.** Captions sat on top of the text of a poster and of a letter.
+→ **A shot that shows writing gets its own caption height.**
+
+**M-106 · 2026-12-31 · Spoken word times that were wrong.** Automatic alignment gave some words zero length or overlaps, so pictures came early.
+→ **Check the word times of every line before staging, and load every moment of the film once before each render.**
+
+**M-107 · 2026-12-31 · Groups cut off at the sides.** A vertical picture is narrow: half its width is distance × tan(half the view angle) × 0.56.
+→ **Work that number out before placing people; everybody who matters stands inside it.**
+
+**M-108 · 2026-12-31 · The picture did not say what the voice said.** "In the dark" with the lamp on; "over here" with the raised hand outside the picture; a judge whose collar made her a priest.
+→ **Read each line, then look at its picture and ask what a person without sound would think it is.**
