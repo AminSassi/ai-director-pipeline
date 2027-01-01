@@ -638,3 +638,6 @@ The film had to be re-rendered and re-exported.
 
 **M-142 · 2027-01-01 · Lessons were stacked minute by minute.** Owner: everything learned must be "written in an ordered way, not messy", for future videos too.
 → Guides are sorted by topic: story, style, sound, workflow, reference. A new lesson is merged into its topic. Never add a new "lessons from minute X" list.
+
+**M-143 · 2027-01-01 · The plot was about paying for a house; the film is about fun.** Owner: "The main goal is not paying for the house. The main goal is to make the viewer have fun... play with the feelings of the viewer, with sadness, happiness, at a fast pace... you have to make the ending very worth it... don't make the ending boring or it's not wow enough."
+→ Live the wish the title promises (being ten again, putting old mistakes right), fast, happy and sad in turn. Design the ending first: one big turn built from planted clues, then a quiet last image. See `long-video-stories/STORY_GUIDE.md` section 0 in threejs-joke-reels. This refines M-141: one goal, but a human one.
