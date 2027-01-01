@@ -671,3 +671,9 @@ The film had to be re-rendered and re-exported.
 
 **M-153 · 2027-01-01 · The barber's shoulders, and Walt with something on his head.** Owner: "I don't like the barber's shoulders and his thing he's wearing... What is that thing above his head?"
 → Work clothes from a photo. Before changing a character's situation, take off what he would take off (the work lamp under a hot towel). If a stranger can't name an object in one second, redraw it.
+
+**M-154 · 2027-01-01 · Four hands on the dollar bill, in the last frame.** Owner: "What the fuck is that, bro? Why he has two hands?"
+→ The body drew its own fists and I added a second pair on the bill. Hide the body's arms before drawing a special grip, and count the hands of every person on a large crop of every shot, the last frame first.
+
+**M-155 · 2027-01-01 · Finished videos belong in one folder on D, not on the Desktop.** Owner: "make a folder in D drive with everything about this project... I will go there, watch the videos from now on."
+→ Long Video Stories: finals go to `D:\Work\Long Video Stories\WATCH HERE`, phone copies in `phone`. Leave nothing on the Desktop.
