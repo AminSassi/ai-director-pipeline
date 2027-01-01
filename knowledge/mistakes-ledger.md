@@ -650,3 +650,9 @@ The film had to be re-rendered and re-exported.
 
 **M-146 · 2027-01-01 · The story feels like a children's video.** Owner: "You only chose Bitcoin. It's not fun. You didn't try other ideas... It feels a children video, not adults that gonna watch and benefit from the video."
 → Several clever adult attempts at the goal, each with progress, a price and a turn, and something the viewer can use. See STORY_GUIDE "Written for adults".
+
+**M-147 · 2027-01-01 · Too few ideas and too slow in the first six minutes.** Owner: "Just add more stuff besides Apple, Bitcoin, the bank... make it more fast paced... check what changed from 2010 to this day... So they say, 'Wow, this video is informative.'"
+→ Many true, checked facts from the period, each one a plan that meets an obstacle, a new idea about every 15 seconds. See STORY_GUIDE "The informative half".
+
+**M-148 · 2027-01-01 · The ending stopped before the reward.** Owner: "you see your grandfather still alive, but much older. And you see your house better, your financial situation better... You fade out the video on a happy scene."
+→ After the big turn, return to the present through a real event and show the better life, room by room. Childhood friends may be married only as adults.
