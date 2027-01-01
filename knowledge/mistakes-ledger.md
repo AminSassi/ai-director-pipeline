@@ -719,3 +719,9 @@ The film had to be re-rendered and re-exported.
 
 **M-169 · 2027-01-01 · Mom had two arms on one side; Walt's hands stacked.** Owner: "she put her hand on his head, she had two hands."
 → When an arm is redrawn by hand, hide the automatic one completely.
+
+**M-170 · 2027-01-01 · Two envelopes drawn in front of the flour tin instead of inside it.** Owner: "those envelope in the flower pot, that's so wrong."
+→ Anything inside a container is drawn in three layers: back wall, the thing, front wall. Same check caught a letter drawn behind its envelope's flap.
+
+**M-171 · 2027-01-01 · A boy whose dad is gone never asked his mom about him.** Owner: "his dad been missing for years and he didn't even ask his mom. That's weird, that cannot be true."
+→ He asked every night for a year and she told him everything. What stays hidden is the one thing neither says out loud. For every absence or secret: who would ask, when, and what were they told?
