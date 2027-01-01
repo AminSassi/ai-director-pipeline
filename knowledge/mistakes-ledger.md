@@ -680,3 +680,30 @@ The film had to be re-rendered and re-exported.
 
 **M-156 · 2027-01-01 · Big events must arrive gradually, not suddenly (guidance, near the end of the film).** Owner: "study them well and make the event happen gradually and smart, not just suddenly... If you already did, don't touch the script."
 → Before each part, read all the scenes after it, list the big turns and check that each has two or three growing signs earlier. Script already has them: leave it alone, add signs in the pictures only (Long Video Stories, STORY_GUIDE section 9).
+
+**M-157 · 2027-01-01 · The voice said "radio" twice and I had fixed only the caption.** Owner: "there is a wrong voiceover."
+→ If the speech reader hears a wrong or doubled word, the recording is wrong. Reword, record again, check again.
+
+**M-158 · 2027-01-01 · People without legs or boots, again (the man from Ohio, the stranger).** Owner: "he has no legs. Why, bro?"
+→ Whole bodies for everybody, guests in one short shot included. Check feet on a large crop.
+
+**M-159 · 2027-01-01 · Bad contacts: shoulder through the carried boxes, strange hands on a blanket, legs behind the sink, people holding phones that weren't there.**
+→ Real photo first. Arms behind the boxes, fingers under the lowest one. Fingers folded over the blanket's hem. Phones drawn and gripped. Furniture before the legs.
+
+**M-160 · 2027-01-01 · A silly joke (a radio holding the bathroom door).** Owner: "just bad and silly."
+→ A joke about an object must say something about the people. That line became "You learned to walk holding on to one of them."
+
+**M-161 · 2027-01-01 · I stopped watching the reference channel.** Owner: "Always in each minute you should first watch some videos of that man's channel."
+→ First step of every minute, again and again. Take methods only.
+
+**M-162 · 2027-01-01 · Phone copies and subfolders.** Owner: "Don't make for phone... put it directly in D drive, give the folder a name of the story."
+→ One full file per part in `D:\<Story name>`. No subfolders, no phone copy. Replaces the folder in M-155.
+
+**M-163 · 2027-01-01 · Scenes with nothing to hear.** Owner: "when things get quiet, you hear a little bit of background music, just a little."
+→ A very low real piece of music under the whole part. Measure every half second: nothing empty.
+
+**M-164 · 2027-01-01 · The hero's father was never mentioned.** Owner: "we didn't see the little boy's dad, right?"
+→ List the family before writing. A missing person gets a small story that changes the plot.
+
+**M-165 · 2027-01-01 · Dad's two long arms hanging from the top of the picture with no body.** Owner: "this wrong" (screenshot).
+→ Hands never enter without their person. He now kneels, whole, arms out on both sides of the child.
