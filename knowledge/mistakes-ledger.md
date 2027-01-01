@@ -632,3 +632,9 @@ The film had to be re-rendered and re-exported.
 
 **M-140 · 2027-01-01 · Narrator too low (minute 4).** Owner: "the narrator's voice is low too. Can you put it up a little bit?"
 → Voice balance from now on: narrator x1.27, characters x1.08 in the mix, voices at least 12 dB over the sounds, whole film at -15 LUFS.
+
+**M-141 · 2027-01-01 · The story stopped moving towards its goal (minutes 4-5).** Owner: "make the script like we're going through our goal. We're not just going around doing nonsense, like waiting on the radio... going to that little girl, she plays with my grandpa... It's okay to have some obstacles, some downs, some plot twists." In our script the money stands at $2,480 from section 6 to section 10, and neither the school friend nor the miners bring the hero closer to saving the house.
+→ One goal said out loud with number and deadline. Every scene has a goal line and ends closer or further, and the score moves with it. Side characters and true events come in through the goal. Fill in the goal table for the whole film before writing (`long-video-stories/STORY_GUIDE.md` sections 1 and 10 in threejs-joke-reels), and check it again in audit B.
+
+**M-142 · 2027-01-01 · Lessons were stacked minute by minute.** Owner: everything learned must be "written in an ordered way, not messy", for future videos too.
+→ Guides are sorted by topic: story, style, sound, workflow, reference. A new lesson is merged into its topic. Never add a new "lessons from minute X" list.
