@@ -623,3 +623,12 @@ The film had to be re-rendered and re-exported.
 
 **M-137 · 2027-01-01 · Lazy prop: the $20 bill.** Owner: "Why don't you search on internet that time the dollar bill, $20, and you redraw it hand drawn style... Why are you making that silly paper you did?"
 → Any real object the viewer knows (money, papers, screens, uniforms, tools) is looked up first, for the right year, then redrawn by hand in our style with its recognisable details. Never a generic placeholder.
+
+**M-138 · 2027-01-01 · A glass held with two fingertips (minute 3).** Owner: "holding the cup... with 2 fingers sticking out. That's not the real hold."
+→ Look at a real photo of that exact grip before drawing. A glass = one hand wrapped round it, four fingers across the front, thumb behind. The object must also read as the thing the narrator names.
+
+**M-139 · 2027-01-01 · A head hanging with no body (minute 3, the upside-down reader).** Owner: "his head was hanging like that with no body. It feels weird and bad."
+→ In every angle, upside down and from above included, the head stays joined to neck, shoulders and body, and the body leans on something.
+
+**M-140 · 2027-01-01 · Narrator too low (minute 4).** Owner: "the narrator's voice is low too. Can you put it up a little bit?"
+→ Voice balance from now on: narrator x1.27, characters x1.08 in the mix, voices at least 12 dB over the sounds, whole film at -15 LUFS.
