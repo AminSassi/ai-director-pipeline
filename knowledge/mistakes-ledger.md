@@ -641,3 +641,12 @@ The film had to be re-rendered and re-exported.
 
 **M-143 · 2027-01-01 · The plot was about paying for a house; the film is about fun.** Owner: "The main goal is not paying for the house. The main goal is to make the viewer have fun... play with the feelings of the viewer, with sadness, happiness, at a fast pace... you have to make the ending very worth it... don't make the ending boring or it's not wow enough."
 → Live the wish the title promises (being ten again, putting old mistakes right), fast, happy and sad in turn. Design the ending first: one big turn built from planted clues, then a quiet last image. See `long-video-stories/STORY_GUIDE.md` section 0 in threejs-joke-reels. This refines M-141: one goal, but a human one.
+
+**M-144 · 2027-01-01 · A flashlight nobody could recognise, floating beside a closed fist.** Owner: "What's that thing he's holding in his hand, and why he is not holding it correctly?"
+→ Crop every held object at full size before showing. Palm, object, then fingers over it. Six more bad holds were found and fixed in the same minute.
+
+**M-145 · 2027-01-01 · Springs drawn for young knees looked like silly shoes.** Owner: "what's that silly jumping shoe? Why it's weird looking?"
+→ Never turn a body part into an object. Act it with the real body. Shoes need their own front and sole drawings.
+
+**M-146 · 2027-01-01 · The story feels like a children's video.** Owner: "You only chose Bitcoin. It's not fun. You didn't try other ideas... It feels a children video, not adults that gonna watch and benefit from the video."
+→ Several clever adult attempts at the goal, each with progress, a price and a turn, and something the viewer can use. See STORY_GUIDE "Written for adults".
