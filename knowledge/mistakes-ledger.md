@@ -677,3 +677,6 @@ The film had to be re-rendered and re-exported.
 
 **M-155 · 2027-01-01 · Finished videos belong in one folder on D, not on the Desktop.** Owner: "make a folder in D drive with everything about this project... I will go there, watch the videos from now on."
 → Long Video Stories: finals go to `D:\Work\Long Video Stories\WATCH HERE`, phone copies in `phone`. Leave nothing on the Desktop.
+
+**M-156 · 2027-01-01 · Big events must arrive gradually, not suddenly (guidance, near the end of the film).** Owner: "study them well and make the event happen gradually and smart, not just suddenly... If you already did, don't touch the script."
+→ Before each part, read all the scenes after it, list the big turns and check that each has two or three growing signs earlier. Script already has them: leave it alone, add signs in the pictures only (Long Video Stories, STORY_GUIDE section 9).
