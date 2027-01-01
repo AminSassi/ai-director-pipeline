@@ -656,3 +656,18 @@ The film had to be re-rendered and re-exported.
 
 **M-148 · 2027-01-01 · The ending stopped before the reward.** Owner: "you see your grandfather still alive, but much older. And you see your house better, your financial situation better... You fade out the video on a happy scene."
 → After the big turn, return to the present through a real event and show the better life, room by room. Childhood friends may be married only as adults.
+
+**M-149 · 2027-01-01 · A sad child drawn from behind on a kerb looked broken.** Owner: "Why Kyle turned like that? It feels weird."
+→ Show a seated child from the front. Hide the face with a cap and let him push it up; the camera moving away tells the loneliness.
+
+**M-150 · 2027-01-01 · Clothes were coloured blocks, and the umbrella floated.** Owner: "what the fuck is that outfit, bro? Is that the coat?... this is not how they hold an umbrella."
+→ Every garment is a real one, looked up: sleeves, collar, seams, boots, a wound scarf with an end. A tiny figure gets the same work as a big one. The umbrella shaft goes through the fist.
+
+**M-151 · 2027-01-01 · Paper held with a fist in front.** Owner: "that's not how you hold the paper."
+→ Palm and fingers behind, then the paper, then the thumb in front. Same order for a phone.
+
+**M-152 · 2027-01-01 · The dollar was a green card with a 1, and the ballpark was dots.** Owner: "why you didn't go up and search for the dollar bill in 2010?... the giant one, that's a very bad scene."
+→ Look up every real object and place in the right year before drawing it, also when it is on screen for one second.
+
+**M-153 · 2027-01-01 · The barber's shoulders, and Walt with something on his head.** Owner: "I don't like the barber's shoulders and his thing he's wearing... What is that thing above his head?"
+→ Work clothes from a photo. Before changing a character's situation, take off what he would take off (the work lamp under a hot towel). If a stranger can't name an object in one second, redraw it.
