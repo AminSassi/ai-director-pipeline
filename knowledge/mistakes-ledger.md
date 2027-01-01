@@ -707,3 +707,15 @@ The film had to be re-rendered and re-exported.
 
 **M-165 · 2027-01-01 · Dad's two long arms hanging from the top of the picture with no body.** Owner: "this wrong" (screenshot).
 → Hands never enter without their person. He now kneels, whole, arms out on both sides of the child.
+
+**M-166 · 2027-01-01 · A word heard twice and cut in the middle ("So you open them | them and every").** Owner: "it repeated twice and it got cut in the middle, which is so wrong."
+→ The end of a phrase and the start of the next were found separately, so both kept the same sound. One shared cut point, in a real silence, or two separate recordings. Run `joint_check.py` before every mix. Same fault found and removed in minutes 7 and 9.
+
+**M-167 · 2027-01-01 · People at a table without hands or proper legs; kids on the floor cut, Mom without a head.** Owner: "bad drawings, bad animations, mistakes all over the place."
+→ Draw the whole person. Arms crossed on the table with hands, lap, knees, shins, shoes. On the floor: knees up, arms round them. Count hands, feet and heads in every shot, large.
+
+**M-168 · 2027-01-01 · Objects and grips drawn from memory: empty boots, an arm through a truck roof, fists tearing letters, paper over the table, a wrong wall phone.**
+→ Real photo first, every time, then one clear action per shot.
+
+**M-169 · 2027-01-01 · Mom had two arms on one side; Walt's hands stacked.** Owner: "she put her hand on his head, she had two hands."
+→ When an arm is redrawn by hand, hide the automatic one completely.
