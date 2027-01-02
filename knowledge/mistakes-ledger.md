@@ -770,3 +770,21 @@ The film had to be re-rendered and re-exported.
 
 **M-186 · 2027-01-02 · The full film was joined while corrections were still coming.** Owner: "You don't assemble the movie, not yet."
 → Deliver corrected minutes only. Join once, after the owner says everything is 100% right.
+
+**M-187 · 2027-01-02 · Objects moved by nobody (audits of minutes 1-3).** Cash stacks appeared in the air over Walt's fingers, captured checkers flew off alone, the letter slid away without a hand.
+→ Every object that moves has a hand on it from start to end: fingers drawn in front of it, a flat palm under it, released only on contact.
+
+**M-188 · 2027-01-02 · People and props teleported between shots.** Seats changed in the ball game, the coffee can was missing from its shelf until the story needed it, the kitchen door changed its look.
+→ List per scene: seats, side of the table, shelf props, door (colour, glass, knob side). Draw them from one place for the whole scene, and plant a story prop from the first shot.
+
+**M-189 · 2027-01-02 · Bodies cut, floating or lying on a table.** A head with no neck from behind, a boy lying on the tabletop in an overhead spin, an arm too long across a board.
+→ From behind, draw the neck. From above, cut the body at the far table edge. If the arm does not reach, the body leans.
+
+**M-190 · 2027-01-02 · Frozen poses in action shots.** Footballers stood while the ball flew from their chests; the last second of a shot was a still.
+→ A kick is at least two drawings (leg back, leg through) and the ball leaves the foot. After the action ends, give the body something small to do until the cut.
+
+**M-191 · 2027-01-02 · Light, clock and number tag disagreed with the story.** Day light and 8:00 in an evening scene, a day counter that jumped on the first frame, a clock right behind a head mirror.
+→ Check hour, window light and counter on the first frame of each shot. No round object behind a round object.
+
+**M-192 · 2027-01-02 · Words on top of words.** A caption sat on a newspaper title; a caption faded in over a busy board.
+→ Look at every shot with printed words together with its caption. Move the print, not the caption.
