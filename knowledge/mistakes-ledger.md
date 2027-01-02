@@ -725,3 +725,27 @@ The film had to be re-rendered and re-exported.
 
 **M-171 · 2027-01-01 · A boy whose dad is gone never asked his mom about him.** Owner: "his dad been missing for years and he didn't even ask his mom. That's weird, that cannot be true."
 → He asked every night for a year and she told him everything. What stays hidden is the one thing neither says out loud. For every absence or secret: who would ask, when, and what were they told?
+
+**M-172 · 2027-01-01 · Voices cut in the middle of a word, three times in four minutes ("say so", "ten seconds", "worth more than").** Owner: "It cuts in say so. I don't know why you did that mistake." / "You did the same mistake."
+→ Cut positions came from the speech reader's word times, which are wrong by up to 0.3 s. Any line that cannot be cut in a clear silence is recorded again alone, and the whole file is used. The end of every phrase is checked by its sound level, never by word times.
+
+**M-173 · 2027-01-01 · Every sentence stopped dead the moment the last word ended.** Owner: "when he finished the sentence, you cut his voice immediately, which is so annoying, and it feels sloppy AI voice."
+→ Keep the natural tail (about 0.2 s after the last sound) and a soft fade. `endcheck.py` lists any phrase that is still loud just before its fade.
+
+**M-174 · 2027-01-01 · Annie was on screen with her mouth open and her voice came late.** Owner: "Annie's voice was too late. It appeared on the screen and she talked, but her voice was late."
+→ The cutter took breath and hiss before the words for speech. Measure the noise floor of each take and start at the first real sound, then check that the mouth opens on it.
+
+**M-175 · 2027-01-01 · 62 shots of four minutes came back as "basic"; the reference films were not visibly used.** Owner: "I don't see you using them. You are using just basic animations." / "It's like a lazy worker I have."
+→ Watch the reference again before every round, write down five ideas (camera, staging, transition) and mark the shot where each one is used. Flat front view, one person in the middle, no foreground = redo before showing.
+
+**M-176 · 2027-01-01 · Grandpa is 97 in the ending and looked the same as at 81.** Owner: "he doesn't look older. He looks the same. Make him look older."
+→ Age is drawn: thinner wisps of hair, spots, bigger ears and nose, sunk cheeks, glasses, stoop, smaller body. Put the two ages side by side before using them.
+
+**M-177 · 2027-01-01 · Pulling back from the house made the family tiny in the window.** Owner: "you make them look like ants inside the house."
+→ When the camera pulls out, people in a window keep real proportions: heads about a fifth of the window's height or more, table at window-sill height, house drawn round them.
+
+**M-178 · 2027-01-01 · The audit passed shots with plain faults.** Owner: "please be more strict in your audits, bro. Where are the legs of the woman and the men?"
+→ View EVERY shot of the finished frames, three across at most, also the ones nobody marked. For each person count heads, arms, hands, legs, feet; follow each arm from shoulder to hand; check that no sleeve is empty, no arm ends inside the picture, no head or hand is cut by the edge, and nothing crosses a face. A flag from a checker is never explained away. This pass found a mom with four arms, an empty sleeve, a lump on a shoulder and an arm with a visible rounded end.
+
+**M-179 · 2027-01-01 · Seasons flashed 13 times a second.** Found in the audit.
+→ Never more than three big changes of light per second. It is unpleasant and can be dangerous for some viewers.
