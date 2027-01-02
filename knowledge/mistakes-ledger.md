@@ -809,3 +809,6 @@ The film had to be re-rendered and re-exported.
 
 **M-199 · 2027-01-02 · Marks nobody could read, or read wrongly.** A tally that was right but too cramped to count; leftover click rings; white dots that looked like punctuation.
 → Look at phone size. Remove every mark without a reason.
+
+**M-200 · 2027-01-02 · A correction was fixed in one minute and left in another.** The owner had said the coat must not float on the chair. It was fixed in minute 2, but the same floating coat stayed in minute 1.
+→ When a prop is corrected, search the whole film for every shot that draws it and fix them all. After redrawing part of a minute, compare it with the old file: only the corrected frames may differ (a clock had moved).
