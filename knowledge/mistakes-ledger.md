@@ -749,3 +749,6 @@ The film had to be re-rendered and re-exported.
 
 **M-179 · 2027-01-01 · Seasons flashed 13 times a second.** Found in the audit.
 → Never more than three big changes of light per second. It is unpleasant and can be dangerous for some viewers.
+
+**M-180 · 2027-01-02 · Some words were quieter than the rest.** Owner: "some words said by characters or narrator that are a little bit quiet", "just raise the voice."
+→ Level every WORD, not only every line. Usual culprits: the last word of a sentence ("it.", "you.", "them."), a first "And", and whispered or radio lines. Lift them with one smooth gain line, hold the music back under them, then measure again: no word more than 7 dB under the film's middle. A word the speech reader misses is a warning that it is too quiet. Tool: `voice_lift.py` in threejs-joke-reels/long-video-stories/tools.
