@@ -761,3 +761,12 @@ The film had to be re-rendered and re-exported.
 
 **M-183 · 2027-01-02 · British words in an American story, and facts an expert would laugh at.** "Holiday", "flat", "queue"; a healthy old man kept in a hospital for a month "for tests".
 → Last pass: read the whole script once as a person from the place of the story, once as an expert (doctor, bank clerk), once adding up every number out loud.
+
+**M-184 · 2027-01-02 · An accident without a cause.** The hero looked at the radio and his elbow knocked over a coffee nobody had seen. Owner: "you had no reason to spill it", "silly", "not good camera movement, not good acting".
+→ Plant the object, give the mind a reason to leave it, show the slow mistake, then the late reaction. One camera idea per step. Ask "why now?" of every accident.
+
+**M-185 · 2027-01-02 · The opening flight passed plain boxes.** Buildings were walls with yellow squares, cars were blocks. Owner: "Can we make it more detailed?"
+→ The first seconds get the most detail of the film: roofs, walls, lives in windows, shops, people, real cars, things over the street. Look at each flight frame alone: is it a picture you would stop at?
+
+**M-186 · 2027-01-02 · The full film was joined while corrections were still coming.** Owner: "You don't assemble the movie, not yet."
+→ Deliver corrected minutes only. Join once, after the owner says everything is 100% right.
