@@ -752,3 +752,12 @@ The film had to be re-rendered and re-exported.
 
 **M-180 · 2027-01-02 · Some words were quieter than the rest.** Owner: "some words said by characters or narrator that are a little bit quiet", "just raise the voice."
 → Level every WORD, not only every line. Usual culprits: the last word of a sentence ("it.", "you.", "them."), a first "And", and whispered or radio lines. Lift them with one smooth gain line, hold the music back under them, then measure again: no word more than 7 dB under the film's middle. A word the speech reader misses is a warning that it is too quiet. Tool: `voice_lift.py` in threejs-joke-reels/long-video-stories/tools.
+
+**M-181 · 2027-01-02 · A confession was made twice.** From a script review the owner sent and asked to fix: the boy tells Walt "I've done this year before" near the end, but he had already told him in the first scenes.
+→ Keep a table "who knows what, since which scene". Before locking a script, read every line of the last third against it.
+
+**M-182 · 2027-01-02 · A prop was in two places, and a time-travel rule broke at the end.** The radio went to the hospital, then it was missing from the shelf with no reason. Coffee worked where the rules said it could not. Mom seemed to have travelled too, with only one trip left.
+→ Track every important prop scene by scene (where, who has it, who moved it). Write the magic rules in three lines and test every twist against them. If a twist breaks a rule, one short, funny line must say so out loud.
+
+**M-183 · 2027-01-02 · British words in an American story, and facts an expert would laugh at.** "Holiday", "flat", "queue"; a healthy old man kept in a hospital for a month "for tests".
+→ Last pass: read the whole script once as a person from the place of the story, once as an expert (doctor, bank clerk), once adding up every number out loud.
