@@ -788,3 +788,24 @@ The film had to be re-rendered and re-exported.
 
 **M-192 · 2027-01-02 · Words on top of words.** A caption sat on a newspaper title; a caption faded in over a busy board.
 → Look at every shot with printed words together with its caption. Move the print, not the caption.
+
+**M-193 · 2027-01-02 · Bodies that don't add up.** A third arm, a five-foot arm through a door, front rows and a background mother without legs, giant fingers on a monitor.
+→ Count arms, hands and legs for every person in every shot. Arms keep their length; move the body closer.
+
+**M-194 · 2027-01-02 · Props in the wrong place.** A paper over his eye like a patch, a $20 bill floating, a door knob that jumped.
+→ Every prop is in a hand or on a surface on every frame, and never across a face.
+
+**M-195 · 2027-01-02 · The boy 'checked the piano' without looking at it.** He faced us with a frozen fist.
+→ Turn the body to the thing. One hand on the lid, the torch in the other, both clear of the head.
+
+**M-196 · 2027-01-02 · A list on screen gave the plot away and contradicted the next minute.**
+→ Show only the line the story is on.
+
+**M-197 · 2027-01-02 · An imagined person looked real.**
+→ See-through, and fades where he sits.
+
+**M-198 · 2027-01-02 · Places and clothes changed between shots.** Kitchen walls, pajamas at school, five copies of one portrait, a counter wrong on the first frame.
+→ Shared kitchen walls in flat shots too; school hoodie outside; different pictures; check frame 0.
+
+**M-199 · 2027-01-02 · Marks nobody could read, or read wrongly.** A tally that was right but too cramped to count; leftover click rings; white dots that looked like punctuation.
+→ Look at phone size. Remove every mark without a reason.
